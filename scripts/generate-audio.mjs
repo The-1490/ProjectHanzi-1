@@ -10,14 +10,13 @@ const manifest = JSON.parse(fs.readFileSync(path.join(dataDir, 'manifest.json'),
 const vocab = JSON.parse(fs.readFileSync(path.join(dataDir, 'vocabulary.json'), 'utf-8'));
 
 function cleanForSpeech(text) {
-  return text.replace(/（.*?）/g, '').replace(/——/g, '，').trim();
+  return text.replace(/（.*?）/g, '').replace(/——/g, '，').replace(/……/g, '，').trim();
 }
 
 function hashText(text) {
   return crypto.createHash('sha1').update(text).digest('hex').slice(0, 12);
 }
 
-// Collect all unique texts from ready lessons (Bài 1–5 vocab + sentences)
 const readyLessonNumbers = new Set(
   manifest.lessons.filter((l) => l.status === 'ready').map((l) => l.lessonNumber)
 );
@@ -33,34 +32,33 @@ for (const item of vocab) {
 
 for (const lessonMeta of manifest.lessons) {
   if (lessonMeta.status !== 'ready') continue;
-  const lesson = JSON.parse(
-    fs.readFileSync(path.join(dataDir, lessonMeta.file), 'utf-8')
-  );
-  for (const sq of lesson.sentenceQuestions) {
+  const lesson = JSON.parse(fs.readFileSync(path.join(dataDir, lessonMeta.file), 'utf-8'));
+
+  for (const sq of lesson.sentenceQuestions || []) {
     const sentence = cleanForSpeech(sq.segments.map((s) => s.hanzi).join(''));
+    if (sentence) textSet.add(sentence);
+  }
+  for (const sp of lesson.speakingSentences || []) {
+    const sentence = cleanForSpeech(sp.segments.map((s) => s.hanzi).join(''));
+    if (sentence) textSet.add(sentence);
+  }
+  for (const line of lesson.readingPassage?.lines || []) {
+    const sentence = cleanForSpeech(line.segments.map((s) => s.hanzi).join(''));
     if (sentence) textSet.add(sentence);
   }
 }
 
 const texts = [...textSet];
-console.log(`Preparing audio for ${texts.length} Chinese words and sentences...`);
+console.log(`Preparing audio for ${texts.length} Chinese words, sentences, and reading lines...`);
 
 async function fetchMp3(text) {
   const url = `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=zh-CN&q=${encodeURIComponent(
     text
   )}`;
-  const res = await fetch(url, {
-    headers: {
-      'User-Agent': 'Mozilla/5.0',
-    },
-  });
-  if (!res.ok) {
-    throw new Error(`HTTP ${res.status} for "${text}"`);
-  }
+  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const buf = Buffer.from(await res.arrayBuffer());
-  if (buf.length < 256) {
-    throw new Error(`Empty audio (${buf.length} bytes) for "${text}"`);
-  }
+  if (buf.length < 256) throw new Error(`Empty audio (${buf.length} bytes)`);
   return buf;
 }
 
@@ -69,7 +67,7 @@ let downloaded = 0;
 let skipped = 0;
 let failed = 0;
 
-const CONCURRENCY = 8;
+const CONCURRENCY = 20;
 let cursor = 0;
 
 async function worker() {
@@ -90,9 +88,8 @@ async function worker() {
       fs.writeFileSync(filePath, buf);
       audioMap[text] = filename;
       downloaded++;
-    } catch (err) {
+    } catch {
       failed++;
-      console.error(`Failed "${text}":`, err.message);
     }
   }
 }
@@ -106,5 +103,5 @@ fs.writeFileSync(
 );
 
 console.log(
-  `Audio generation complete: ${downloaded} downloaded, ${skipped} cached, ${failed} failed. Total indexed: ${Object.keys(audioMap).length}.`
+  `Audio complete: ${downloaded} downloaded, ${skipped} cached, ${failed} failed. Total indexed: ${Object.keys(audioMap).length}.`
 );

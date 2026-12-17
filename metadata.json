@@ -1,6 +1,6 @@
 {
   "name": "ProjectHanzi",
-  "description": "Ứng dụng luyện tập Hán tự, Pinyin, hoàn chỉnh câu và nối từ tương tác theo giáo trình Luyện nói tiếng Trung Quốc cấp tốc — Tập 1 (Bài 1–5).",
-  "requestFramePermissions": [],
+  "description": "Ứng dụng luyện tập Hán tự, Pinyin, chọn Hán tự - phát âm, hoàn chỉnh câu đa chỗ trống, đọc hiểu văn bản, nói cả câu và viết từ khóa theo giáo trình Luyện nói tiếng Trung Quốc cấp tốc — Tập 1 (Bài 1–15).",
+  "requestFramePermissions": ["microphone"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

@@ -1,0 +1,1543 @@
+{
+  "lessonNumber": 11,
+  "id": "lesson-11",
+  "title": "Bài 11: Phương vị & Không gian",
+  "subtitle": "Phương vị từ (东/南/西/北, 前/后/左/右/上/下/里/对面/旁边) và câu tồn hiện",
+  "grammarHighlights": [
+    {
+      "pattern": "A 在 B 的 + Phương vị từ",
+      "explanation": "Chỉ vị trí của A so với B (超市在医院的对面、台灯在桌子上边)."
+    },
+    {
+      "pattern": "Địa điểm + 有 + Vật (桌子上边有一张照片)",
+      "explanation": "Câu tồn tại diễn tả ở đâu đó có vật gì."
+    },
+    {
+      "pattern": "Phó từ 还 (còn, vẫn còn)",
+      "explanation": "Dùng bổ sung thêm vật/địa điểm (抽屉里边还有巧克力)."
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "l11-q1",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "办公楼",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "bàngōnglóu",
+        "chāoshì",
+        "chōuti",
+        "diànyǐng"
+      ],
+      "answer": "bàngōnglóu",
+      "meaningVi": "Tòa nhà văn phòng",
+      "hanzi": "办公楼",
+      "pinyin": "bàngōnglóu"
+    },
+    {
+      "id": "l11-q2",
+      "direction": "hanzi-to-meaning",
+      "prompt": "电影",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Phim điện ảnh",
+        "Rạp chiếu phim",
+        "Phía đông",
+        "Đối diện"
+      ],
+      "answer": "Phim điện ảnh",
+      "meaningVi": "Phim điện ảnh",
+      "hanzi": "电影",
+      "pinyin": "diànyǐng"
+    },
+    {
+      "id": "l11-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Nhà hàng, quán ăn",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "饭馆",
+        "对面",
+        "附近",
+        "还"
+      ],
+      "answer": "饭馆",
+      "meaningVi": "Nhà hàng, quán ăn",
+      "hanzi": "饭馆",
+      "pinyin": "fànguǎn"
+    },
+    {
+      "id": "l11-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "jiàoxuélóu",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "教学楼",
+        "还",
+        "后边",
+        "办公楼"
+      ],
+      "answer": "教学楼",
+      "meaningVi": "Tòa nhà giảng đường",
+      "hanzi": "教学楼",
+      "pinyin": "jiàoxuélóu"
+    },
+    {
+      "id": "l11-q5",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "男",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "nán",
+        "běibian",
+        "chāoshì",
+        "chōuti"
+      ],
+      "answer": "nán",
+      "meaningVi": "Nam giới, đàn ông",
+      "hanzi": "男",
+      "pinyin": "nán"
+    },
+    {
+      "id": "l11-q6",
+      "direction": "hanzi-to-meaning",
+      "prompt": "旁边",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Bên cạnh",
+        "Phim điện ảnh",
+        "Rạp chiếu phim",
+        "Phía đông"
+      ],
+      "answer": "Bên cạnh",
+      "meaningVi": "Bên cạnh",
+      "hanzi": "旁边",
+      "pinyin": "pángbiān"
+    },
+    {
+      "id": "l11-q7",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Đèn bàn",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "台灯",
+        "对面",
+        "饭馆",
+        "附近"
+      ],
+      "answer": "台灯",
+      "meaningVi": "Đèn bàn",
+      "hanzi": "台灯",
+      "pinyin": "táidēng"
+    },
+    {
+      "id": "l11-q8",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "yǎnjìng",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "眼镜",
+        "还",
+        "后边",
+        "办公楼"
+      ],
+      "answer": "眼镜",
+      "meaningVi": "Kính mắt",
+      "hanzi": "眼镜",
+      "pinyin": "yǎnjìng"
+    }
+  ],
+  "sentenceQuestions": [
+    {
+      "id": "l11-s1",
+      "contextVi": "Rạp chiếu phim ở đối diện siêu thị (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "电影院",
+          "pinyin": "diànyǐngyuàn",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "超市",
+          "pinyin": "chāoshì",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "对面",
+          "pinyin": "duìmiàn",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "电影院",
+          "answerPinyin": "diànyǐngyuàn",
+          "acceptedInputs": [
+            "电影院",
+            "diànyǐngyuàn",
+            "dianyingyuan"
+          ],
+          "options": [
+            {
+              "hanzi": "电影院",
+              "pinyin": "diànyǐngyuàn"
+            },
+            {
+              "hanzi": "闹钟",
+              "pinyin": "nàozhōng"
+            },
+            {
+              "hanzi": "台灯",
+              "pinyin": "táidēng"
+            },
+            {
+              "hanzi": "抽屉",
+              "pinyin": "chōuti"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "超市",
+          "answerPinyin": "chāoshì",
+          "acceptedInputs": [
+            "超市",
+            "chāoshì",
+            "chaoshi"
+          ],
+          "options": [
+            {
+              "hanzi": "超市",
+              "pinyin": "chāoshì"
+            },
+            {
+              "hanzi": "眼镜",
+              "pinyin": "yǎnjìng"
+            },
+            {
+              "hanzi": "照片",
+              "pinyin": "zhàopiàn"
+            },
+            {
+              "hanzi": "巧克力",
+              "pinyin": "qiǎokèlì"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "对面",
+          "answerPinyin": "duìmiàn",
+          "acceptedInputs": [
+            "对面",
+            "duìmiàn",
+            "duimian"
+          ],
+          "options": [
+            {
+              "hanzi": "对面",
+              "pinyin": "duìmiàn"
+            },
+            {
+              "hanzi": "块",
+              "pinyin": "kuài"
+            },
+            {
+              "hanzi": "张",
+              "pinyin": "zhāng"
+            },
+            {
+              "hanzi": "还",
+              "pinyin": "hái"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "电影院",
+          "pinyin": "diànyǐngyuàn"
+        },
+        {
+          "hanzi": "闹钟",
+          "pinyin": "nàozhōng"
+        },
+        {
+          "hanzi": "台灯",
+          "pinyin": "táidēng"
+        },
+        {
+          "hanzi": "抽屉",
+          "pinyin": "chōuti"
+        }
+      ],
+      "answerHanzi": "电影院",
+      "answerPinyin": "diànyǐngyuàn",
+      "acceptedInputs": [
+        "电影院",
+        "diànyǐngyuàn",
+        "dianyingyuan"
+      ],
+      "translationVi": "Rạp chiếu phim ở đối diện siêu thị.",
+      "noteVi": "Cấu trúc: A 在 B 的 + phương vị từ."
+    },
+    {
+      "id": "l11-s2",
+      "contextVi": "Trên bàn có một chiếc đèn bàn và một tấm ảnh (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "桌子",
+          "pinyin": "zhuōzi",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "上边",
+          "pinyin": "shàngbian",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "méi (yǒu)"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "gè"
+        },
+        {
+          "hanzi": "台灯",
+          "pinyin": "táidēng"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "还",
+          "pinyin": "hái"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "méi (yǒu)"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "张",
+          "pinyin": "zhāng",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "照片",
+          "pinyin": "zhàopiàn"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "桌子",
+          "answerPinyin": "zhuōzi",
+          "acceptedInputs": [
+            "桌子",
+            "zhuōzi",
+            "zhuozi"
+          ],
+          "options": [
+            {
+              "hanzi": "桌子",
+              "pinyin": "zhuōzi"
+            },
+            {
+              "hanzi": "饭馆",
+              "pinyin": "fànguǎn"
+            },
+            {
+              "hanzi": "药店",
+              "pinyin": "yàodiàn"
+            },
+            {
+              "hanzi": "超市",
+              "pinyin": "chāoshì"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "上边",
+          "answerPinyin": "shàngbian",
+          "acceptedInputs": [
+            "上边",
+            "shàngbian",
+            "shangbian"
+          ],
+          "options": [
+            {
+              "hanzi": "上边",
+              "pinyin": "shàngbian"
+            },
+            {
+              "hanzi": "东边",
+              "pinyin": "dōngbian"
+            },
+            {
+              "hanzi": "南边",
+              "pinyin": "nánbian"
+            },
+            {
+              "hanzi": "西边",
+              "pinyin": "xībian"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "张",
+          "answerPinyin": "zhāng",
+          "acceptedInputs": [
+            "张",
+            "zhāng",
+            "zhang"
+          ],
+          "options": [
+            {
+              "hanzi": "张",
+              "pinyin": "zhāng"
+            },
+            {
+              "hanzi": "本",
+              "pinyin": "běn"
+            },
+            {
+              "hanzi": "瓶",
+              "pinyin": "píng"
+            },
+            {
+              "hanzi": "口",
+              "pinyin": "kǒu"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "桌子",
+          "pinyin": "zhuōzi"
+        },
+        {
+          "hanzi": "饭馆",
+          "pinyin": "fànguǎn"
+        },
+        {
+          "hanzi": "药店",
+          "pinyin": "yàodiàn"
+        },
+        {
+          "hanzi": "超市",
+          "pinyin": "chāoshì"
+        }
+      ],
+      "answerHanzi": "桌子",
+      "answerPinyin": "zhuōzi",
+      "acceptedInputs": [
+        "桌子",
+        "zhuōzi",
+        "zhuozi"
+      ],
+      "translationVi": "Trên bàn có một cái đèn bàn, còn có một tấm ảnh.",
+      "noteVi": "Lượng từ cho ảnh (照片) là 张."
+    },
+    {
+      "id": "l11-s3",
+      "contextVi": "Trong ngăn kéo có kính mắt và sô-cô-la (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "抽屉",
+          "pinyin": "chōuti",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "里边",
+          "pinyin": "lǐbian",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "méi (yǒu)"
+        },
+        {
+          "hanzi": "眼镜",
+          "pinyin": "yǎnjìng"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé"
+        },
+        {
+          "hanzi": "巧克力",
+          "pinyin": "qiǎokèlì"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "抽屉",
+          "answerPinyin": "chōuti",
+          "acceptedInputs": [
+            "抽屉",
+            "chōuti",
+            "chouti"
+          ],
+          "options": [
+            {
+              "hanzi": "抽屉",
+              "pinyin": "chōuti"
+            },
+            {
+              "hanzi": "办公楼",
+              "pinyin": "bàngōnglóu"
+            },
+            {
+              "hanzi": "教学楼",
+              "pinyin": "jiàoxuélóu"
+            },
+            {
+              "hanzi": "电影院",
+              "pinyin": "diànyǐngyuàn"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "里边",
+          "answerPinyin": "lǐbian",
+          "acceptedInputs": [
+            "里边",
+            "lǐbian",
+            "libian"
+          ],
+          "options": [
+            {
+              "hanzi": "里边",
+              "pinyin": "lǐbian"
+            },
+            {
+              "hanzi": "北边",
+              "pinyin": "běibian"
+            },
+            {
+              "hanzi": "南边",
+              "pinyin": "nánbian"
+            },
+            {
+              "hanzi": "对面",
+              "pinyin": "duìmiàn"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "抽屉",
+          "pinyin": "chōuti"
+        },
+        {
+          "hanzi": "办公楼",
+          "pinyin": "bàngōnglóu"
+        },
+        {
+          "hanzi": "教学楼",
+          "pinyin": "jiàoxuélóu"
+        },
+        {
+          "hanzi": "电影院",
+          "pinyin": "diànyǐngyuàn"
+        }
+      ],
+      "answerHanzi": "抽屉",
+      "answerPinyin": "chōuti",
+      "acceptedInputs": [
+        "抽屉",
+        "chōuti",
+        "chouti"
+      ],
+      "translationVi": "Trong ngăn kéo có kính mắt và sô-cô-la.",
+      "noteVi": "里边 nghĩa là bên trong."
+    },
+    {
+      "id": "l11-s4",
+      "contextVi": "Tòa nhà giảng đường nằm giữa thư viện và nhà văn phòng (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "教学楼",
+          "pinyin": "jiàoxuélóu",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "图书馆",
+          "pinyin": "túshūguǎn"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé"
+        },
+        {
+          "hanzi": "办公楼",
+          "pinyin": "bàngōnglóu"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "中间",
+          "pinyin": "zhōngjiān",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "教学楼",
+          "answerPinyin": "jiàoxuélóu",
+          "acceptedInputs": [
+            "教学楼",
+            "jiàoxuélóu",
+            "jiaoxuelou"
+          ],
+          "options": [
+            {
+              "hanzi": "教学楼",
+              "pinyin": "jiàoxuélóu"
+            },
+            {
+              "hanzi": "闹钟",
+              "pinyin": "nàozhōng"
+            },
+            {
+              "hanzi": "鞋",
+              "pinyin": "xié"
+            },
+            {
+              "hanzi": "眼镜",
+              "pinyin": "yǎnjìng"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "中间",
+          "answerPinyin": "zhōngjiān",
+          "acceptedInputs": [
+            "中间",
+            "zhōngjiān",
+            "zhongjian"
+          ],
+          "options": [
+            {
+              "hanzi": "中间",
+              "pinyin": "zhōngjiān"
+            },
+            {
+              "hanzi": "下边",
+              "pinyin": "xiàbian"
+            },
+            {
+              "hanzi": "里边",
+              "pinyin": "lǐbian"
+            },
+            {
+              "hanzi": "上边",
+              "pinyin": "shàngbian"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "教学楼",
+          "pinyin": "jiàoxuélóu"
+        },
+        {
+          "hanzi": "闹钟",
+          "pinyin": "nàozhōng"
+        },
+        {
+          "hanzi": "鞋",
+          "pinyin": "xié"
+        },
+        {
+          "hanzi": "眼镜",
+          "pinyin": "yǎnjìng"
+        }
+      ],
+      "answerHanzi": "教学楼",
+      "answerPinyin": "jiàoxuélóu",
+      "acceptedInputs": [
+        "教学楼",
+        "jiàoxuélóu",
+        "jiaoxuelou"
+      ],
+      "translationVi": "Tòa nhà giảng đường nằm giữa thư viện và tòa nhà văn phòng.",
+      "noteVi": "A 和 B 的中间: ở giữa A và B."
+    },
+    {
+      "id": "l11-s5",
+      "contextVi": "Gần đây có hiệu thuốc và quán ăn không? (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "附近",
+          "pinyin": "fùjìn",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "méi (yǒu)"
+        },
+        {
+          "hanzi": "药店",
+          "pinyin": "yàodiàn",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé"
+        },
+        {
+          "hanzi": "饭馆",
+          "pinyin": "fànguǎn"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "附近",
+          "answerPinyin": "fùjìn",
+          "acceptedInputs": [
+            "附近",
+            "fùjìn",
+            "fujin"
+          ],
+          "options": [
+            {
+              "hanzi": "附近",
+              "pinyin": "fùjìn"
+            },
+            {
+              "hanzi": "抽屉",
+              "pinyin": "chōuti"
+            },
+            {
+              "hanzi": "照片",
+              "pinyin": "zhàopiàn"
+            },
+            {
+              "hanzi": "台灯",
+              "pinyin": "táidēng"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "药店",
+          "answerPinyin": "yàodiàn",
+          "acceptedInputs": [
+            "药店",
+            "yàodiàn",
+            "yaodian"
+          ],
+          "options": [
+            {
+              "hanzi": "药店",
+              "pinyin": "yàodiàn"
+            },
+            {
+              "hanzi": "闹钟",
+              "pinyin": "nàozhōng"
+            },
+            {
+              "hanzi": "鞋",
+              "pinyin": "xié"
+            },
+            {
+              "hanzi": "眼镜",
+              "pinyin": "yǎnjìng"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "附近",
+          "pinyin": "fùjìn"
+        },
+        {
+          "hanzi": "抽屉",
+          "pinyin": "chōuti"
+        },
+        {
+          "hanzi": "照片",
+          "pinyin": "zhàopiàn"
+        },
+        {
+          "hanzi": "台灯",
+          "pinyin": "táidēng"
+        }
+      ],
+      "answerHanzi": "附近",
+      "answerPinyin": "fùjìn",
+      "acceptedInputs": [
+        "附近",
+        "fùjìn",
+        "fujin"
+      ],
+      "translationVi": "Gần đây có hiệu thuốc và quán ăn không?",
+      "noteVi": "附近 chỉ khu vực lân cận."
+    },
+    {
+      "id": "l11-s6",
+      "contextVi": "Phía bên trái quán ăn là hiệu sách, bên phải là ngân hàng (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "饭馆",
+          "pinyin": "fànguǎn"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "左边",
+          "pinyin": "zuǒbian",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "书店",
+          "pinyin": "shūdiàn"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "右边",
+          "pinyin": "yòubian",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "银行",
+          "pinyin": "yínháng"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "左边",
+          "answerPinyin": "zuǒbian",
+          "acceptedInputs": [
+            "左边",
+            "zuǒbian",
+            "zuobian"
+          ],
+          "options": [
+            {
+              "hanzi": "左边",
+              "pinyin": "zuǒbian"
+            },
+            {
+              "hanzi": "上边",
+              "pinyin": "shàngbian"
+            },
+            {
+              "hanzi": "下边",
+              "pinyin": "xiàbian"
+            },
+            {
+              "hanzi": "里边",
+              "pinyin": "lǐbian"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "右边",
+          "answerPinyin": "yòubian",
+          "acceptedInputs": [
+            "右边",
+            "yòubian",
+            "youbian"
+          ],
+          "options": [
+            {
+              "hanzi": "右边",
+              "pinyin": "yòubian"
+            },
+            {
+              "hanzi": "前边",
+              "pinyin": "qiánbian"
+            },
+            {
+              "hanzi": "后边",
+              "pinyin": "hòubian"
+            },
+            {
+              "hanzi": "中间",
+              "pinyin": "zhōngjiān"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "左边",
+          "pinyin": "zuǒbian"
+        },
+        {
+          "hanzi": "上边",
+          "pinyin": "shàngbian"
+        },
+        {
+          "hanzi": "下边",
+          "pinyin": "xiàbian"
+        },
+        {
+          "hanzi": "里边",
+          "pinyin": "lǐbian"
+        }
+      ],
+      "answerHanzi": "左边",
+      "answerPinyin": "zuǒbian",
+      "acceptedInputs": [
+        "左边",
+        "zuǒbian",
+        "zuobian"
+      ],
+      "translationVi": "Bên trái quán ăn là hiệu sách, bên phải là ngân hàng.",
+      "noteVi": "Cặp đối xứng: 左边 (bên trái) ↔ 右边 (bên phải)."
+    }
+  ],
+  "matchingSets": [
+    {
+      "id": "l11-m1",
+      "title": "Lượt 1: Phương vị & Vị trí",
+      "pairs": [
+        {
+          "id": "p1",
+          "hanzi": "办公楼",
+          "pinyin": "bàngōnglóu",
+          "meaningVi": "Tòa nhà văn phòng"
+        },
+        {
+          "id": "p2",
+          "hanzi": "北边",
+          "pinyin": "běibian",
+          "meaningVi": "Phía bắc"
+        },
+        {
+          "id": "p3",
+          "hanzi": "超市",
+          "pinyin": "chāoshì",
+          "meaningVi": "Siêu thị"
+        },
+        {
+          "id": "p4",
+          "hanzi": "抽屉",
+          "pinyin": "chōuti",
+          "meaningVi": "Ngăn kéo"
+        },
+        {
+          "id": "p5",
+          "hanzi": "电影",
+          "pinyin": "diànyǐng",
+          "meaningVi": "Phim điện ảnh"
+        }
+      ]
+    },
+    {
+      "id": "l11-m2",
+      "title": "Lượt 2: Đồ vật & Địa điểm",
+      "pairs": [
+        {
+          "id": "p6",
+          "hanzi": "电影院",
+          "pinyin": "diànyǐngyuàn",
+          "meaningVi": "Rạp chiếu phim"
+        },
+        {
+          "id": "p7",
+          "hanzi": "东边",
+          "pinyin": "dōngbian",
+          "meaningVi": "Phía đông"
+        },
+        {
+          "id": "p8",
+          "hanzi": "对面",
+          "pinyin": "duìmiàn",
+          "meaningVi": "Đối diện"
+        },
+        {
+          "id": "p9",
+          "hanzi": "饭馆",
+          "pinyin": "fànguǎn",
+          "meaningVi": "Nhà hàng, quán ăn"
+        },
+        {
+          "id": "p10",
+          "hanzi": "附近",
+          "pinyin": "fùjìn",
+          "meaningVi": "Gần đây, xung quanh"
+        }
+      ]
+    }
+  ],
+  "speakingSentences": [
+    {
+      "id": "l11-sp1",
+      "segments": [
+        {
+          "hanzi": "教学楼",
+          "pinyin": "jiàoxuélóu"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "图书馆",
+          "pinyin": "túshūguǎn"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé"
+        },
+        {
+          "hanzi": "办公楼",
+          "pinyin": "bàngōnglóu"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "中间",
+          "pinyin": "zhōngjiān"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Tòa nhà giảng đường ở giữa thư viện và tòa nhà văn phòng.",
+      "focusTipVi": "Đọc rõ 教学楼 (jiàoxuélóu) và 中间 (zhōngjiān)."
+    },
+    {
+      "id": "l11-sp2",
+      "segments": [
+        {
+          "hanzi": "桌子",
+          "pinyin": "zhuōzi"
+        },
+        {
+          "hanzi": "上边",
+          "pinyin": "shàngbian"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "méi (yǒu)"
+        },
+        {
+          "hanzi": "台灯",
+          "pinyin": "táidēng"
+        },
+        {
+          "hanzi": "、",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "闹钟",
+          "pinyin": "nàozhōng"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "还",
+          "pinyin": "hái"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "méi (yǒu)"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "张",
+          "pinyin": "zhāng"
+        },
+        {
+          "hanzi": "照片",
+          "pinyin": "zhàopiàn"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Trên bàn có đèn bàn, đồng hồ báo thức, còn có một tấm ảnh.",
+      "focusTipVi": "Chú ý thanh nhẹ ở 边 trong 上边 (shàngbian)."
+    },
+    {
+      "id": "l11-sp3",
+      "segments": [
+        {
+          "hanzi": "超市",
+          "pinyin": "chāoshì"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "饭馆",
+          "pinyin": "fànguǎn"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "对面",
+          "pinyin": "duìmiàn"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "药店",
+          "pinyin": "yàodiàn"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "旁边",
+          "pinyin": "pángbiān"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Siêu thị ở đối diện quán ăn, hiệu thuốc ở bên cạnh.",
+      "focusTipVi": "Phát âm rõ 对面 (duìmiàn) và 旁边 (pángbiān)."
+    }
+  ],
+  "readingPassage": {
+    "title": "Căn phòng và khu vực quanh trường (Đoạn văn Bài 11)",
+    "type": "narrative",
+    "lines": [
+      {
+        "speaker": "",
+        "segments": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "房间",
+            "pinyin": "fángjiān"
+          },
+          {
+            "hanzi": "里",
+            "pinyin": "li"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "méi (yǒu)"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "张",
+            "pinyin": "zhāng"
+          },
+          {
+            "hanzi": "桌子",
+            "pinyin": "zhuōzi"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "桌子",
+            "pinyin": "zhuōzi"
+          },
+          {
+            "hanzi": "上边",
+            "pinyin": "shàngbian"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "méi (yǒu)"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "个",
+            "pinyin": "gè"
+          },
+          {
+            "hanzi": "台灯",
+            "pinyin": "táidēng"
+          },
+          {
+            "hanzi": "和",
+            "pinyin": "hé"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "个",
+            "pinyin": "gè"
+          },
+          {
+            "hanzi": "闹钟",
+            "pinyin": "nàozhōng"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Trong phòng tôi có một cái bàn. Trên bàn có một chiếc đèn bàn và một đồng hồ báo thức."
+      },
+      {
+        "speaker": "",
+        "segments": [
+          {
+            "hanzi": "桌子",
+            "pinyin": "zhuōzi"
+          },
+          {
+            "hanzi": "下边",
+            "pinyin": "xiàbian"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "鞋",
+            "pinyin": "xié"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "抽屉",
+            "pinyin": "chōuti"
+          },
+          {
+            "hanzi": "里边",
+            "pinyin": "lǐbian"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "méi (yǒu)"
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "眼镜",
+            "pinyin": "yǎnjìng"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "还",
+            "pinyin": "hái"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "méi (yǒu)"
+          },
+          {
+            "hanzi": "两",
+            "pinyin": "liǎng"
+          },
+          {
+            "hanzi": "块",
+            "pinyin": "kuài"
+          },
+          {
+            "hanzi": "巧克力",
+            "pinyin": "qiǎokèlì"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Dưới bàn là giày của tôi. Trong ngăn kéo có kính mắt của tôi, còn có hai thanh sô-cô-la."
+      },
+      {
+        "speaker": "",
+        "segments": [
+          {
+            "hanzi": "学校",
+            "pinyin": "xuéxiào"
+          },
+          {
+            "hanzi": "附近",
+            "pinyin": "fùjìn"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "méi (yǒu)"
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn"
+          },
+          {
+            "hanzi": "多",
+            "pinyin": "duō"
+          },
+          {
+            "hanzi": "商店",
+            "pinyin": "shāngdiàn"
+          }
+        ],
+        "translationVi": "Xung quanh trường có rất nhiều cửa hàng."
+      },
+      {
+        "speaker": "",
+        "segments": [
+          {
+            "hanzi": "超市",
+            "pinyin": "chāoshì"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          {
+            "hanzi": "饭馆",
+            "pinyin": "fànguǎn"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "对面",
+            "pinyin": "duìmiàn"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "电影院",
+            "pinyin": "diànyǐngyuàn"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          {
+            "hanzi": "超市",
+            "pinyin": "chāoshì"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "左边",
+            "pinyin": "zuǒbian"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "晚上",
+            "pinyin": "wǎnshang"
+          },
+          {
+            "hanzi": "跟",
+            "pinyin": "gēn"
+          },
+          {
+            "hanzi": "男朋友",
+            "pinyin": "nánpéngyou"
+          },
+          {
+            "hanzi": "一起",
+            "pinyin": "yìqǐ"
+          },
+          {
+            "hanzi": "去",
+            "pinyin": "qù"
+          },
+          {
+            "hanzi": "看",
+            "pinyin": "kàn"
+          },
+          {
+            "hanzi": "电影",
+            "pinyin": "diànyǐng"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Siêu thị ở đối diện quán ăn, rạp chiếu phim ở bên trái siêu thị. Tối tôi cùng bạn trai đi xem phim."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l11-r1",
+        "question": "Đồ vật nào nằm ở TRONG ngăn kéo (抽屉里边)?",
+        "options": [
+          "Kính mắt và 2 thanh sô-cô-la",
+          "Đèn bàn và đồng hồ báo thức",
+          "Đôi giày",
+          "Tấm ảnh"
+        ],
+        "answer": "Kính mắt và 2 thanh sô-cô-la",
+        "explanation": "Câu 2: 抽屉里边有我的眼镜，还有两块巧克力。"
+      },
+      {
+        "id": "l11-r2",
+        "question": "Rạp chiếu phim nằm ở đâu?",
+        "options": [
+          "Ở bên trái siêu thị",
+          "Ở bên phải quán ăn",
+          "Ở trong tòa nhà văn phòng",
+          "Ở đối diện hiệu thuốc"
+        ],
+        "answer": "Ở bên trái siêu thị",
+        "explanation": "Câu cuối: 电影院在超市的左边。"
+      },
+      {
+        "id": "l11-r3",
+        "question": "Buổi tối nhân vật đi xem phim cùng ai?",
+        "options": [
+          "Bạn trai (男朋友)",
+          "Bạn cùng phòng",
+          "Anh trai",
+          "Thầy giáo"
+        ],
+        "answer": "Bạn trai (男朋友)",
+        "explanation": "Câu cuối: 我晚上跟男朋友一起去看电影。"
+      }
+    ]
+  }
+}

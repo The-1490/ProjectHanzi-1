@@ -1,0 +1,1536 @@
+{
+  "lessonNumber": 10,
+  "id": "lesson-10",
+  "title": "Bài 10: Thời gian & Lịch hẹn",
+  "subtitle": "Giờ giấc (点/分/刻/半/差), ngày tháng thứ và hẹn gặp với 咱们...吧",
+  "grammarHighlights": [
+    {
+      "pattern": "Cách đọc giờ: 点 / 分 / 刻 (15 phút) / 半 (rưỡi) / 差 (kém)",
+      "explanation": "Ví dụ: 八点一刻 (8:15), 九点半 (9:30), 差五分十点 (10 giờ kém 5)."
+    },
+    {
+      "pattern": "Từ... đến...: 从……到……",
+      "explanation": "Biểu thị khoảng thời gian từ mốc đầu đến mốc cuối (从八点到十二点)."
+    },
+    {
+      "pattern": "Đề nghị nhẹ nhàng với 咱们...吧",
+      "explanation": "咱们 bao gồm cả người nói và người nghe; 吧 ở cuối câu mang nghĩa \"nhé, đi\"."
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "l10-q1",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "啊",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "a",
+        "bàn",
+        "chà",
+        "chūfā"
+      ],
+      "answer": "a",
+      "meaningVi": "À, nhé, đấy (trợ từ ngữ khí)",
+      "hanzi": "啊",
+      "pinyin": "a"
+    },
+    {
+      "id": "l10-q2",
+      "direction": "hanzi-to-meaning",
+      "prompt": "出发",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Xuất phát",
+        "Giường",
+        "Từ... đến...",
+        "Ngày kia nữa (3 ngày sau)"
+      ],
+      "answer": "Xuất phát",
+      "meaningVi": "Xuất phát",
+      "hanzi": "出发",
+      "pinyin": "chūfā"
+    },
+    {
+      "id": "l10-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Hôm kia nữa (3 ngày trước)",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "大前天",
+        "大后天",
+        "等",
+        "点"
+      ],
+      "answer": "大前天",
+      "meaningVi": "Hôm kia nữa (3 ngày trước)",
+      "hanzi": "大前天",
+      "pinyin": "dàqiántiān"
+    },
+    {
+      "id": "l10-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "hào (rì)",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "号",
+        "点",
+        "分",
+        "啊"
+      ],
+      "answer": "号",
+      "meaningVi": "Ngày (trong tháng)",
+      "hanzi": "号",
+      "pinyin": "hào (rì)"
+    },
+    {
+      "id": "l10-q5",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "刻",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "kè",
+        "ba",
+        "bàn",
+        "chà"
+      ],
+      "answer": "kè",
+      "meaningVi": "Khắc (15 phút)",
+      "hanzi": "刻",
+      "pinyin": "kè"
+    },
+    {
+      "id": "l10-q6",
+      "direction": "hanzi-to-meaning",
+      "prompt": "起",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Dậy, thức dậy (起床)",
+        "Xuất phát",
+        "Giường",
+        "Từ... đến..."
+      ],
+      "answer": "Dậy, thức dậy (起床)",
+      "meaningVi": "Dậy, thức dậy (起床)",
+      "hanzi": "起",
+      "pinyin": "qǐ"
+    },
+    {
+      "id": "l10-q7",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Sinh nhật",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "生日",
+        "大后天",
+        "大前天",
+        "等"
+      ],
+      "answer": "生日",
+      "meaningVi": "Sinh nhật",
+      "hanzi": "生日",
+      "pinyin": "shēngrì"
+    },
+    {
+      "id": "l10-q8",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "xià kè",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "下课",
+        "点",
+        "分",
+        "啊"
+      ],
+      "answer": "下课",
+      "meaningVi": "Tan học",
+      "hanzi": "下课",
+      "pinyin": "xià kè"
+    }
+  ],
+  "sentenceQuestions": [
+    {
+      "id": "l10-s1",
+      "contextVi": "Hỏi giờ hiện tại: Bây giờ là mấy giờ? (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "现在",
+          "pinyin": "xiànzài",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "——",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn"
+        },
+        {
+          "hanzi": "半",
+          "pinyin": "bàn",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "现在",
+          "answerPinyin": "xiànzài",
+          "acceptedInputs": [
+            "现在",
+            "xiànzài",
+            "xianzai"
+          ],
+          "options": [
+            {
+              "hanzi": "现在",
+              "pinyin": "xiànzài"
+            },
+            {
+              "hanzi": "今天",
+              "pinyin": "jīntiān"
+            },
+            {
+              "hanzi": "明天",
+              "pinyin": "míngtiān"
+            },
+            {
+              "hanzi": "昨天",
+              "pinyin": "zuótiān"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "点",
+          "answerPinyin": "diǎn",
+          "acceptedInputs": [
+            "点",
+            "diǎn",
+            "dian"
+          ],
+          "options": [
+            {
+              "hanzi": "点",
+              "pinyin": "diǎn"
+            },
+            {
+              "hanzi": "年",
+              "pinyin": "nián"
+            },
+            {
+              "hanzi": "月",
+              "pinyin": "yuè"
+            },
+            {
+              "hanzi": "号",
+              "pinyin": "hào"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "半",
+          "answerPinyin": "bàn",
+          "acceptedInputs": [
+            "半",
+            "bàn",
+            "ban"
+          ],
+          "options": [
+            {
+              "hanzi": "半",
+              "pinyin": "bàn"
+            },
+            {
+              "hanzi": "差",
+              "pinyin": "chà"
+            },
+            {
+              "hanzi": "床",
+              "pinyin": "chuáng"
+            },
+            {
+              "hanzi": "行",
+              "pinyin": "xíng"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "现在",
+          "pinyin": "xiànzài"
+        },
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān"
+        },
+        {
+          "hanzi": "明天",
+          "pinyin": "míngtiān"
+        },
+        {
+          "hanzi": "昨天",
+          "pinyin": "zuótiān"
+        }
+      ],
+      "answerHanzi": "现在",
+      "answerPinyin": "xiànzài",
+      "acceptedInputs": [
+        "现在",
+        "xiànzài",
+        "xianzai"
+      ],
+      "translationVi": "Bây giờ là mấy giờ? — Tám giờ rưỡi.",
+      "noteVi": "现在几点？ là cách hỏi giờ chuẩn."
+    },
+    {
+      "id": "l10-s2",
+      "contextVi": "Chúng ta 7 giờ 15 xuất phát ở cổng nhé! (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "咱们",
+          "pinyin": "zánmen",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "七",
+          "pinyin": "qī"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "刻",
+          "pinyin": "kè",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "门口",
+          "pinyin": "ménkǒu"
+        },
+        {
+          "hanzi": "出发",
+          "pinyin": "chūfā",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "吧",
+          "pinyin": "ba"
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "咱们",
+          "answerPinyin": "zánmen",
+          "acceptedInputs": [
+            "咱们",
+            "zánmen",
+            "zanmen"
+          ],
+          "options": [
+            {
+              "hanzi": "咱们",
+              "pinyin": "zánmen"
+            },
+            {
+              "hanzi": "今天",
+              "pinyin": "jīntiān"
+            },
+            {
+              "hanzi": "生日",
+              "pinyin": "shēngrì"
+            },
+            {
+              "hanzi": "星期",
+              "pinyin": "xīngqī"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "刻",
+          "answerPinyin": "kè",
+          "acceptedInputs": [
+            "刻",
+            "kè",
+            "ke"
+          ],
+          "options": [
+            {
+              "hanzi": "刻",
+              "pinyin": "kè"
+            },
+            {
+              "hanzi": "年",
+              "pinyin": "nián"
+            },
+            {
+              "hanzi": "月",
+              "pinyin": "yuè"
+            },
+            {
+              "hanzi": "天",
+              "pinyin": "tiān"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "出发",
+          "answerPinyin": "chūfā",
+          "acceptedInputs": [
+            "出发",
+            "chūfā",
+            "chufa"
+          ],
+          "options": [
+            {
+              "hanzi": "出发",
+              "pinyin": "chūfā"
+            },
+            {
+              "hanzi": "起",
+              "pinyin": "qǐ"
+            },
+            {
+              "hanzi": "下课",
+              "pinyin": "xià kè"
+            },
+            {
+              "hanzi": "上课",
+              "pinyin": "shàng kè"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "咱们",
+          "pinyin": "zánmen"
+        },
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān"
+        },
+        {
+          "hanzi": "生日",
+          "pinyin": "shēngrì"
+        },
+        {
+          "hanzi": "星期",
+          "pinyin": "xīngqī"
+        }
+      ],
+      "answerHanzi": "咱们",
+      "answerPinyin": "zánmen",
+      "acceptedInputs": [
+        "咱们",
+        "zánmen",
+        "zanmen"
+      ],
+      "translationVi": "Chúng ta 7 giờ 15 xuất phát ở cổng nhé!",
+      "noteVi": "一刻 = 15 phút; 吧 cuối câu biểu thị lời rủ rê."
+    },
+    {
+      "id": "l10-s3",
+      "contextVi": "Buổi sáng 8 giờ vào học, 12 giờ tan học (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "hanzi": "上午",
+          "pinyin": "shàngwǔ"
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn"
+        },
+        {
+          "hanzi": "上课",
+          "pinyin": "shàng kè",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "shí"
+        },
+        {
+          "hanzi": "二",
+          "pinyin": "èr"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn"
+        },
+        {
+          "hanzi": "下课",
+          "pinyin": "xià kè",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "上课",
+          "answerPinyin": "shàng kè",
+          "acceptedInputs": [
+            "上课",
+            "shàng kè",
+            "shang ke",
+            "shangke"
+          ],
+          "options": [
+            {
+              "hanzi": "上课",
+              "pinyin": "shàng kè"
+            },
+            {
+              "hanzi": "见面",
+              "pinyin": "jiàn miàn"
+            },
+            {
+              "hanzi": "出发",
+              "pinyin": "chūfā"
+            },
+            {
+              "hanzi": "睡觉",
+              "pinyin": "shuì jiào"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "下课",
+          "answerPinyin": "xià kè",
+          "acceptedInputs": [
+            "下课",
+            "xià kè",
+            "xia ke",
+            "xiake"
+          ],
+          "options": [
+            {
+              "hanzi": "下课",
+              "pinyin": "xià kè"
+            },
+            {
+              "hanzi": "早饭",
+              "pinyin": "zǎofàn"
+            },
+            {
+              "hanzi": "午饭",
+              "pinyin": "wǔfàn"
+            },
+            {
+              "hanzi": "晚饭",
+              "pinyin": "wǎnfàn"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "上课",
+          "pinyin": "shàng kè"
+        },
+        {
+          "hanzi": "见面",
+          "pinyin": "jiàn miàn"
+        },
+        {
+          "hanzi": "出发",
+          "pinyin": "chūfā"
+        },
+        {
+          "hanzi": "睡觉",
+          "pinyin": "shuì jiào"
+        }
+      ],
+      "answerHanzi": "上课",
+      "answerPinyin": "shàng kè",
+      "acceptedInputs": [
+        "上课",
+        "shàng kè",
+        "shang ke",
+        "shangke"
+      ],
+      "translationVi": "Buổi sáng 8 giờ chúng tôi vào học, 12 giờ tan học.",
+      "noteVi": "上课 (vào học) ↔ 下课 (tan học)."
+    },
+    {
+      "id": "l10-s4",
+      "contextVi": "Hôm nay là thứ mấy, ngày mấy tháng mấy? (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "星期",
+          "pinyin": "xīngqī",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "——",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "星期天",
+          "pinyin": "xīngqītiān"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "今天",
+          "answerPinyin": "jīntiān",
+          "acceptedInputs": [
+            "今天",
+            "jīntiān",
+            "jintian"
+          ],
+          "options": [
+            {
+              "hanzi": "今天",
+              "pinyin": "jīntiān"
+            },
+            {
+              "hanzi": "现在",
+              "pinyin": "xiànzài"
+            },
+            {
+              "hanzi": "时候",
+              "pinyin": "shíhou"
+            },
+            {
+              "hanzi": "门口",
+              "pinyin": "ménkǒu"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "星期",
+          "answerPinyin": "xīngqī",
+          "acceptedInputs": [
+            "星期",
+            "xīngqī",
+            "xingqi"
+          ],
+          "options": [
+            {
+              "hanzi": "星期",
+              "pinyin": "xīngqī"
+            },
+            {
+              "hanzi": "生日",
+              "pinyin": "shēngrì"
+            },
+            {
+              "hanzi": "早饭",
+              "pinyin": "zǎofàn"
+            },
+            {
+              "hanzi": "晚饭",
+              "pinyin": "wǎnfàn"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān"
+        },
+        {
+          "hanzi": "现在",
+          "pinyin": "xiànzài"
+        },
+        {
+          "hanzi": "时候",
+          "pinyin": "shíhou"
+        },
+        {
+          "hanzi": "门口",
+          "pinyin": "ménkǒu"
+        }
+      ],
+      "answerHanzi": "今天",
+      "answerPinyin": "jīntiān",
+      "acceptedInputs": [
+        "今天",
+        "jīntiān",
+        "jintian"
+      ],
+      "translationVi": "Hôm nay là thứ mấy? — Chủ nhật.",
+      "noteVi": "星期几 dùng hỏi thứ trong tuần."
+    },
+    {
+      "id": "l10-s5",
+      "contextVi": "Ngày mai là sinh nhật của mẹ tôi (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "明天",
+          "pinyin": "míngtiān",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "妈妈",
+          "pinyin": "māma"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "生日",
+          "pinyin": "shēngrì",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "明天",
+          "answerPinyin": "míngtiān",
+          "acceptedInputs": [
+            "明天",
+            "míngtiān",
+            "mingtian"
+          ],
+          "options": [
+            {
+              "hanzi": "明天",
+              "pinyin": "míngtiān"
+            },
+            {
+              "hanzi": "现在",
+              "pinyin": "xiànzài"
+            },
+            {
+              "hanzi": "门口",
+              "pinyin": "ménkǒu"
+            },
+            {
+              "hanzi": "时候",
+              "pinyin": "shíhou"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "生日",
+          "answerPinyin": "shēngrì",
+          "acceptedInputs": [
+            "生日",
+            "shēngrì",
+            "shengri"
+          ],
+          "options": [
+            {
+              "hanzi": "生日",
+              "pinyin": "shēngrì"
+            },
+            {
+              "hanzi": "午饭",
+              "pinyin": "wǔfàn"
+            },
+            {
+              "hanzi": "早饭",
+              "pinyin": "zǎofàn"
+            },
+            {
+              "hanzi": "星期",
+              "pinyin": "xīngqī"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "明天",
+          "pinyin": "míngtiān"
+        },
+        {
+          "hanzi": "现在",
+          "pinyin": "xiànzài"
+        },
+        {
+          "hanzi": "门口",
+          "pinyin": "ménkǒu"
+        },
+        {
+          "hanzi": "时候",
+          "pinyin": "shíhou"
+        }
+      ],
+      "answerHanzi": "明天",
+      "answerPinyin": "míngtiān",
+      "acceptedInputs": [
+        "明天",
+        "míngtiān",
+        "mingtian"
+      ],
+      "translationVi": "Ngày mai là sinh nhật mẹ tôi.",
+      "noteVi": "生日: sinh nhật."
+    },
+    {
+      "id": "l10-s6",
+      "contextVi": "Tôi đợi bạn ở cổng trường, được không? (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "学校",
+          "pinyin": "xuéxiào"
+        },
+        {
+          "hanzi": "门口",
+          "pinyin": "ménkǒu"
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "行",
+          "pinyin": "xíng",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "等",
+          "answerPinyin": "děng",
+          "acceptedInputs": [
+            "等",
+            "děng",
+            "deng"
+          ],
+          "options": [
+            {
+              "hanzi": "等",
+              "pinyin": "děng"
+            },
+            {
+              "hanzi": "差",
+              "pinyin": "chà"
+            },
+            {
+              "hanzi": "起",
+              "pinyin": "qǐ"
+            },
+            {
+              "hanzi": "住",
+              "pinyin": "zhù"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "行",
+          "answerPinyin": "xíng",
+          "acceptedInputs": [
+            "行",
+            "xíng",
+            "xing"
+          ],
+          "options": [
+            {
+              "hanzi": "行",
+              "pinyin": "xíng"
+            },
+            {
+              "hanzi": "半",
+              "pinyin": "bàn"
+            },
+            {
+              "hanzi": "刻",
+              "pinyin": "kè"
+            },
+            {
+              "hanzi": "啊",
+              "pinyin": "a"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "等",
+          "pinyin": "děng"
+        },
+        {
+          "hanzi": "差",
+          "pinyin": "chà"
+        },
+        {
+          "hanzi": "起",
+          "pinyin": "qǐ"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù"
+        }
+      ],
+      "answerHanzi": "等",
+      "answerPinyin": "děng",
+      "acceptedInputs": [
+        "等",
+        "děng",
+        "deng"
+      ],
+      "translationVi": "Tôi đợi bạn ở cổng trường, được không?",
+      "noteVi": "行吗？ (Có được không?)."
+    }
+  ],
+  "matchingSets": [
+    {
+      "id": "l10-m1",
+      "title": "Lượt 1: Thời gian & Giờ giấc",
+      "pairs": [
+        {
+          "id": "p1",
+          "hanzi": "啊",
+          "pinyin": "a",
+          "meaningVi": "À, nhé, đấy (trợ từ ngữ khí)"
+        },
+        {
+          "id": "p2",
+          "hanzi": "吧",
+          "pinyin": "ba",
+          "meaningVi": "Nhé, đi, nhỉ (trợ từ ngữ khí)"
+        },
+        {
+          "id": "p3",
+          "hanzi": "半",
+          "pinyin": "bàn",
+          "meaningVi": "Một nửa, rưỡi"
+        },
+        {
+          "id": "p4",
+          "hanzi": "差",
+          "pinyin": "chà",
+          "meaningVi": "Kém, thiếu (giờ giấc)"
+        },
+        {
+          "id": "p5",
+          "hanzi": "出发",
+          "pinyin": "chūfā",
+          "meaningVi": "Xuất phát"
+        }
+      ]
+    },
+    {
+      "id": "l10-m2",
+      "title": "Lượt 2: Ngày tháng & Lịch trình",
+      "pairs": [
+        {
+          "id": "p6",
+          "hanzi": "床",
+          "pinyin": "chuáng",
+          "meaningVi": "Giường"
+        },
+        {
+          "id": "p7",
+          "hanzi": "从……到……",
+          "pinyin": "cóng……dào……",
+          "meaningVi": "Từ... đến..."
+        },
+        {
+          "id": "p8",
+          "hanzi": "大后天",
+          "pinyin": "dàhòutiān",
+          "meaningVi": "Ngày kia nữa (3 ngày sau)"
+        },
+        {
+          "id": "p9",
+          "hanzi": "大前天",
+          "pinyin": "dàqiántiān",
+          "meaningVi": "Hôm kia nữa (3 ngày trước)"
+        },
+        {
+          "id": "p10",
+          "hanzi": "等",
+          "pinyin": "děng",
+          "meaningVi": "Đợi, chờ"
+        }
+      ]
+    }
+  ],
+  "speakingSentences": [
+    {
+      "id": "l10-sp1",
+      "segments": [
+        {
+          "hanzi": "现在",
+          "pinyin": "xiànzài"
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "现在",
+          "pinyin": "xiànzài"
+        },
+        {
+          "hanzi": "差",
+          "pinyin": "chà"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "刻",
+          "pinyin": "kè"
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Bây giờ là mấy giờ? Bây giờ là 8 giờ kém 15.",
+      "focusTipVi": "Phát âm rõ 差一刻 (chà yí kè)."
+    },
+    {
+      "id": "l10-sp2",
+      "segments": [
+        {
+          "hanzi": "咱们",
+          "pinyin": "zánmen"
+        },
+        {
+          "hanzi": "明天",
+          "pinyin": "míngtiān"
+        },
+        {
+          "hanzi": "早上",
+          "pinyin": "zǎoshang"
+        },
+        {
+          "hanzi": "七",
+          "pinyin": "qī"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn"
+        },
+        {
+          "hanzi": "半",
+          "pinyin": "bàn"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "门口",
+          "pinyin": "ménkǒu"
+        },
+        {
+          "hanzi": "见面",
+          "pinyin": "jiàn miàn"
+        },
+        {
+          "hanzi": "吧",
+          "pinyin": "ba"
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Sáng mai 7 giờ rưỡi chúng ta gặp nhau ở cổng nhé!",
+      "focusTipVi": "Ngắt nhịp nhẹ giữa mốc thời gian và địa điểm."
+    },
+    {
+      "id": "l10-sp3",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "上午",
+          "pinyin": "shàngwǔ"
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn"
+        },
+        {
+          "hanzi": "上课",
+          "pinyin": "shàng kè"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "shí"
+        },
+        {
+          "hanzi": "二",
+          "pinyin": "èr"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn"
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī"
+        },
+        {
+          "hanzi": "午饭",
+          "pinyin": "wǔfàn"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Sáng 8 giờ tôi vào học, 12 giờ ăn trưa.",
+      "focusTipVi": "Phân biệt 上课 (shàngkè) và 午饭 (wǔfàn)."
+    }
+  ],
+  "readingPassage": {
+    "title": "Lịch trình một ngày thứ Hai (Đoạn văn Bài 10)",
+    "type": "narrative",
+    "lines": [
+      {
+        "speaker": "",
+        "segments": [
+          {
+            "hanzi": "今天",
+            "pinyin": "jīntiān"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "星期",
+            "pinyin": "xīngqī"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "早上",
+            "pinyin": "zǎoshang"
+          },
+          {
+            "hanzi": "六",
+            "pinyin": "liù"
+          },
+          {
+            "hanzi": "点",
+            "pinyin": "diǎn"
+          },
+          {
+            "hanzi": "半",
+            "pinyin": "bàn"
+          },
+          {
+            "hanzi": "起",
+            "pinyin": "qǐ"
+          },
+          {
+            "hanzi": "床",
+            "pinyin": "chuáng"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "七",
+            "pinyin": "qī"
+          },
+          {
+            "hanzi": "点",
+            "pinyin": "diǎn"
+          },
+          {
+            "hanzi": "吃",
+            "pinyin": "chī"
+          },
+          {
+            "hanzi": "早饭",
+            "pinyin": "zǎofàn"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Hôm nay là thứ Hai. Sáng 6 giờ rưỡi tôi thức dậy, 7 giờ ăn sáng."
+      },
+      {
+        "speaker": "",
+        "segments": [
+          {
+            "hanzi": "上午",
+            "pinyin": "shàngwǔ"
+          },
+          {
+            "hanzi": "八",
+            "pinyin": "bā"
+          },
+          {
+            "hanzi": "点",
+            "pinyin": "diǎn"
+          },
+          {
+            "hanzi": "上课",
+            "pinyin": "shàng kè"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "十",
+            "pinyin": "shí"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "点",
+            "pinyin": "diǎn"
+          },
+          {
+            "hanzi": "三",
+            "pinyin": "sān"
+          },
+          {
+            "hanzi": "刻",
+            "pinyin": "kè"
+          },
+          {
+            "hanzi": "下课",
+            "pinyin": "xià kè"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "十",
+            "pinyin": "shí"
+          },
+          {
+            "hanzi": "二",
+            "pinyin": "èr"
+          },
+          {
+            "hanzi": "点",
+            "pinyin": "diǎn"
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "跟",
+            "pinyin": "gēn"
+          },
+          {
+            "hanzi": "同屋",
+            "pinyin": "tóngwū"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          {
+            "hanzi": "食堂",
+            "pinyin": "shítáng"
+          },
+          {
+            "hanzi": "吃",
+            "pinyin": "chī"
+          },
+          {
+            "hanzi": "午饭",
+            "pinyin": "wǔfàn"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Buổi sáng 8 giờ vào học, 11 giờ 45 tan học. 12 giờ tôi cùng bạn cùng phòng ăn trưa ở nhà ăn."
+      },
+      {
+        "speaker": "",
+        "segments": [
+          {
+            "hanzi": "明天",
+            "pinyin": "míngtiān"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "朋友",
+            "pinyin": "péngyou"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "生日",
+            "pinyin": "shēngrì"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "咱们",
+            "pinyin": "zánmen"
+          },
+          {
+            "hanzi": "明天",
+            "pinyin": "míngtiān"
+          },
+          {
+            "hanzi": "晚上",
+            "pinyin": "wǎnshang"
+          },
+          {
+            "hanzi": "六",
+            "pinyin": "liù"
+          },
+          {
+            "hanzi": "点",
+            "pinyin": "diǎn"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          {
+            "hanzi": "学校",
+            "pinyin": "xuéxiào"
+          },
+          {
+            "hanzi": "门口",
+            "pinyin": "ménkǒu"
+          },
+          {
+            "hanzi": "见面",
+            "pinyin": "jiàn miàn"
+          },
+          {
+            "hanzi": "吧",
+            "pinyin": "ba"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Ngày mai là sinh nhật bạn tôi. Tối mai 6 giờ chúng ta gặp nhau ở cổng trường nhé!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l10-r1",
+        "question": "Nhân vật thức dậy lúc mấy giờ?",
+        "options": [
+          "6 giờ 30 sáng (六点半)",
+          "7 giờ sáng",
+          "8 giờ sáng",
+          "6 giờ 15 sáng"
+        ],
+        "answer": "6 giờ 30 sáng (六点半)",
+        "explanation": "Câu 1: 我早上六点半起床。"
+      },
+      {
+        "id": "l10-r2",
+        "question": "Buổi sáng mấy giờ tan học?",
+        "options": [
+          "11 giờ 45 (十一点三刻)",
+          "11 giờ 15",
+          "12 giờ đúng",
+          "11 giờ 30"
+        ],
+        "answer": "11 giờ 45 (十一点三刻)",
+        "explanation": "三刻 = 3 khắc = 45 phút (十一点三刻下课)."
+      },
+      {
+        "id": "l10-r3",
+        "question": "Họ hẹn gặp nhau lúc nào và ở đâu vào ngày mai?",
+        "options": [
+          "6 giờ tối ở cổng trường",
+          "7 giờ sáng ở nhà ăn",
+          "8 giờ sáng ở phòng học",
+          "12 giờ trưa ở thư viện"
+        ],
+        "answer": "6 giờ tối ở cổng trường",
+        "explanation": "Câu cuối: 咱们明天晚上六点在学校门口见面吧！"
+      }
+    ]
+  }
+}

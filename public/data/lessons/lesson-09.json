@@ -1,0 +1,1495 @@
+{
+  "lessonNumber": 9,
+  "id": "lesson-09",
+  "title": "Bài 9: Nghề nghiệp & Gia đình",
+  "subtitle": "Số người trong gia đình (几口人), hỏi tuổi (多大) và nghề nghiệp",
+  "grammarHighlights": [
+    {
+      "pattern": "你家有几口人？",
+      "explanation": "Lượng từ 口 dùng riêng khi đếm số nhân khẩu trong gia đình."
+    },
+    {
+      "pattern": "今年多大？ (Hỏi tuổi)",
+      "explanation": "Dùng 多大 hỏi tuổi người lớn/thanh niên, 几岁 hỏi trẻ nhỏ; câu trả lời không cần 是 (我今年二十岁)."
+    },
+    {
+      "pattern": "在 + Địa điểm + 工作",
+      "explanation": "Giới từ 在 + nơi làm việc đứng TRƯỚC động từ 工作 (他在医院工作)."
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "l9-q1",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "当然",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "dāngrán",
+        "duō",
+        "érzi",
+        "fùmǔ"
+      ],
+      "answer": "dāngrán",
+      "meaningVi": "Đương nhiên, tất nhiên",
+      "hanzi": "当然",
+      "pinyin": "dāngrán"
+    },
+    {
+      "id": "l9-q2",
+      "direction": "hanzi-to-meaning",
+      "prompt": "儿子",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Con trai",
+        "Cha, bố (trang trọng)",
+        "Làm việc, công việc",
+        "Công ty"
+      ],
+      "answer": "Con trai",
+      "meaningVi": "Con trai",
+      "hanzi": "儿子",
+      "pinyin": "érzi"
+    },
+    {
+      "id": "l9-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Làm việc, công việc",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "工作",
+        "孩子",
+        "记者",
+        "家"
+      ],
+      "answer": "工作",
+      "meaningVi": "Làm việc, công việc",
+      "hanzi": "工作",
+      "pinyin": "gōngzuò"
+    },
+    {
+      "id": "l9-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "jìzhě",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "记者",
+        "姐妹",
+        "今年",
+        "当然"
+      ],
+      "answer": "记者",
+      "meaningVi": "Phóng viên, nhà báo",
+      "hanzi": "记者",
+      "pinyin": "jìzhě"
+    },
+    {
+      "id": "l9-q5",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "今年",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "jīnnián",
+        "dúshēngnǚ",
+        "duō",
+        "érzi"
+      ],
+      "answer": "jīnnián",
+      "meaningVi": "Năm nay",
+      "hanzi": "今年",
+      "pinyin": "jīnnián"
+    },
+    {
+      "id": "l9-q6",
+      "direction": "hanzi-to-meaning",
+      "prompt": "秘密",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Bí mật",
+        "Bố mẹ, cha mẹ",
+        "Cha, bố (trang trọng)",
+        "Làm việc, công việc"
+      ],
+      "answer": "Bí mật",
+      "meaningVi": "Bí mật",
+      "hanzi": "秘密",
+      "pinyin": "mìmì"
+    },
+    {
+      "id": "l9-q7",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Bà nội",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "奶奶",
+        "公司",
+        "孩子",
+        "记者"
+      ],
+      "answer": "奶奶",
+      "meaningVi": "Bà nội",
+      "hanzi": "奶奶",
+      "pinyin": "nǎinai"
+    },
+    {
+      "id": "l9-q8",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "sījī",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "司机",
+        "家",
+        "姐妹",
+        "当然"
+      ],
+      "answer": "司机",
+      "meaningVi": "Tài xế, lái xe",
+      "hanzi": "司机",
+      "pinyin": "sījī"
+    }
+  ],
+  "sentenceQuestions": [
+    {
+      "id": "l9-s1",
+      "contextVi": "Nhà bạn có mấy người? (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "méi (yǒu)"
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "口",
+          "pinyin": "kǒu",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "人",
+          "pinyin": "rén"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "家",
+          "answerPinyin": "jiā",
+          "acceptedInputs": [
+            "家",
+            "jiā",
+            "jia"
+          ],
+          "options": [
+            {
+              "hanzi": "家",
+              "pinyin": "jiā"
+            },
+            {
+              "hanzi": "公司",
+              "pinyin": "gōngsī"
+            },
+            {
+              "hanzi": "医院",
+              "pinyin": "yīyuàn"
+            },
+            {
+              "hanzi": "学校",
+              "pinyin": "xuéxiào"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "几",
+          "answerPinyin": "jǐ",
+          "acceptedInputs": [
+            "几",
+            "jǐ",
+            "ji"
+          ],
+          "options": [
+            {
+              "hanzi": "几",
+              "pinyin": "jǐ"
+            },
+            {
+              "hanzi": "谁",
+              "pinyin": "shéi"
+            },
+            {
+              "hanzi": "哪",
+              "pinyin": "nǎ"
+            },
+            {
+              "hanzi": "每",
+              "pinyin": "měi"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "口",
+          "answerPinyin": "kǒu",
+          "acceptedInputs": [
+            "口",
+            "kǒu",
+            "kou"
+          ],
+          "options": [
+            {
+              "hanzi": "口",
+              "pinyin": "kǒu"
+            },
+            {
+              "hanzi": "本",
+              "pinyin": "běn"
+            },
+            {
+              "hanzi": "杯",
+              "pinyin": "bēi"
+            },
+            {
+              "hanzi": "瓶",
+              "pinyin": "píng"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "家",
+          "pinyin": "jiā"
+        },
+        {
+          "hanzi": "公司",
+          "pinyin": "gōngsī"
+        },
+        {
+          "hanzi": "医院",
+          "pinyin": "yīyuàn"
+        },
+        {
+          "hanzi": "学校",
+          "pinyin": "xuéxiào"
+        }
+      ],
+      "answerHanzi": "家",
+      "answerPinyin": "jiā",
+      "acceptedInputs": [
+        "家",
+        "jiā",
+        "jia"
+      ],
+      "translationVi": "Nhà bạn có mấy người?",
+      "noteVi": "Đếm người trong gia đình dùng lượng từ 口."
+    },
+    {
+      "id": "l9-s2",
+      "contextVi": "Bố tôi làm bác sĩ ở bệnh viện (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "父亲",
+          "pinyin": "fùqin",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "医院",
+          "pinyin": "yīyuàn"
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "他",
+          "pinyin": "tā"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "医生",
+          "pinyin": "yīshēng",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "父亲",
+          "answerPinyin": "fùqin",
+          "acceptedInputs": [
+            "父亲",
+            "fùqin",
+            "fuqin"
+          ],
+          "options": [
+            {
+              "hanzi": "父亲",
+              "pinyin": "fùqin"
+            },
+            {
+              "hanzi": "母亲",
+              "pinyin": "mǔqin"
+            },
+            {
+              "hanzi": "奶奶",
+              "pinyin": "nǎinai"
+            },
+            {
+              "hanzi": "姐妹",
+              "pinyin": "jiěmèi"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "工作",
+          "answerPinyin": "gōngzuò",
+          "acceptedInputs": [
+            "工作",
+            "gōngzuò",
+            "gongzuo"
+          ],
+          "options": [
+            {
+              "hanzi": "工作",
+              "pinyin": "gōngzuò"
+            },
+            {
+              "hanzi": "睡觉",
+              "pinyin": "shuì jiào"
+            },
+            {
+              "hanzi": "休息",
+              "pinyin": "xiūxi"
+            },
+            {
+              "hanzi": "学习",
+              "pinyin": "xuéxí"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "医生",
+          "answerPinyin": "yīshēng",
+          "acceptedInputs": [
+            "医生",
+            "yīshēng",
+            "yisheng"
+          ],
+          "options": [
+            {
+              "hanzi": "医生",
+              "pinyin": "yīshēng"
+            },
+            {
+              "hanzi": "司机",
+              "pinyin": "sījī"
+            },
+            {
+              "hanzi": "记者",
+              "pinyin": "jìzhě"
+            },
+            {
+              "hanzi": "经理",
+              "pinyin": "jīnglǐ"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "父亲",
+          "pinyin": "fùqin"
+        },
+        {
+          "hanzi": "母亲",
+          "pinyin": "mǔqin"
+        },
+        {
+          "hanzi": "奶奶",
+          "pinyin": "nǎinai"
+        },
+        {
+          "hanzi": "姐妹",
+          "pinyin": "jiěmèi"
+        }
+      ],
+      "answerHanzi": "父亲",
+      "answerPinyin": "fùqin",
+      "acceptedInputs": [
+        "父亲",
+        "fùqin",
+        "fuqin"
+      ],
+      "translationVi": "Bố tôi làm việc ở bệnh viện, ông là bác sĩ.",
+      "noteVi": "在 + địa điểm đứng trước động từ 工作."
+    },
+    {
+      "id": "l9-s3",
+      "contextVi": "Mẹ tôi là giám đốc công ty (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "母亲",
+          "pinyin": "mǔqin",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "公司",
+          "pinyin": "gōngsī"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "经理",
+          "pinyin": "jīnglǐ",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "母亲",
+          "answerPinyin": "mǔqin",
+          "acceptedInputs": [
+            "母亲",
+            "mǔqin",
+            "muqin"
+          ],
+          "options": [
+            {
+              "hanzi": "母亲",
+              "pinyin": "mǔqin"
+            },
+            {
+              "hanzi": "爷爷",
+              "pinyin": "yéye"
+            },
+            {
+              "hanzi": "兄弟",
+              "pinyin": "xiōngdì"
+            },
+            {
+              "hanzi": "儿子",
+              "pinyin": "érzi"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "经理",
+          "answerPinyin": "jīnglǐ",
+          "acceptedInputs": [
+            "经理",
+            "jīnglǐ",
+            "jingli"
+          ],
+          "options": [
+            {
+              "hanzi": "经理",
+              "pinyin": "jīnglǐ"
+            },
+            {
+              "hanzi": "名片",
+              "pinyin": "míngpiàn"
+            },
+            {
+              "hanzi": "秘密",
+              "pinyin": "mìmì"
+            },
+            {
+              "hanzi": "年纪",
+              "pinyin": "niánjì"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "母亲",
+          "pinyin": "mǔqin"
+        },
+        {
+          "hanzi": "爷爷",
+          "pinyin": "yéye"
+        },
+        {
+          "hanzi": "兄弟",
+          "pinyin": "xiōngdì"
+        },
+        {
+          "hanzi": "儿子",
+          "pinyin": "érzi"
+        }
+      ],
+      "answerHanzi": "母亲",
+      "answerPinyin": "mǔqin",
+      "acceptedInputs": [
+        "母亲",
+        "mǔqin",
+        "muqin"
+      ],
+      "translationVi": "Mẹ tôi là giám đốc của công ty.",
+      "noteVi": "公司经理: giám đốc công ty."
+    },
+    {
+      "id": "l9-s4",
+      "contextVi": "Hỏi tuổi năm nay (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "今年",
+          "pinyin": "jīnnián",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "大",
+          "pinyin": "dà"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "——",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "秘密",
+          "pinyin": "mìmì"
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "今年",
+          "answerPinyin": "jīnnián",
+          "acceptedInputs": [
+            "今年",
+            "jīnnián",
+            "jinnian"
+          ],
+          "options": [
+            {
+              "hanzi": "今年",
+              "pinyin": "jīnnián"
+            },
+            {
+              "hanzi": "最近",
+              "pinyin": "zuìjìn"
+            },
+            {
+              "hanzi": "下午",
+              "pinyin": "xiàwǔ"
+            },
+            {
+              "hanzi": "晚上",
+              "pinyin": "wǎnshang"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "多",
+          "answerPinyin": "duō",
+          "acceptedInputs": [
+            "多",
+            "duō",
+            "duo"
+          ],
+          "options": [
+            {
+              "hanzi": "多",
+              "pinyin": "duō"
+            },
+            {
+              "hanzi": "几",
+              "pinyin": "jǐ"
+            },
+            {
+              "hanzi": "谁",
+              "pinyin": "shéi"
+            },
+            {
+              "hanzi": "哪",
+              "pinyin": "nǎ"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "今年",
+          "pinyin": "jīnnián"
+        },
+        {
+          "hanzi": "最近",
+          "pinyin": "zuìjìn"
+        },
+        {
+          "hanzi": "下午",
+          "pinyin": "xiàwǔ"
+        },
+        {
+          "hanzi": "晚上",
+          "pinyin": "wǎnshang"
+        }
+      ],
+      "answerHanzi": "今年",
+      "answerPinyin": "jīnnián",
+      "acceptedInputs": [
+        "今年",
+        "jīnnián",
+        "jinnian"
+      ],
+      "translationVi": "Năm nay bạn bao nhiêu tuổi? — Đây là bí mật!",
+      "noteVi": "多大 dùng hỏi tuổi."
+    },
+    {
+      "id": "l9-s5",
+      "contextVi": "Cô ấy là con gái một, không có anh chị em (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "她",
+          "pinyin": "tā"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "独生女",
+          "pinyin": "dúshēngnǚ",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "没有",
+          "pinyin": "méiyǒu"
+        },
+        {
+          "hanzi": "兄弟",
+          "pinyin": "xiōngdì"
+        },
+        {
+          "hanzi": "姐妹",
+          "pinyin": "jiěmèi",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "独生女",
+          "answerPinyin": "dúshēngnǚ",
+          "acceptedInputs": [
+            "独生女",
+            "dúshēngnǚ",
+            "dushengnu"
+          ],
+          "options": [
+            {
+              "hanzi": "独生女",
+              "pinyin": "dúshēngnǚ"
+            },
+            {
+              "hanzi": "售货员",
+              "pinyin": "shòuhuòyuán"
+            },
+            {
+              "hanzi": "职员",
+              "pinyin": "zhíyuán"
+            },
+            {
+              "hanzi": "记者",
+              "pinyin": "jìzhě"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "姐妹",
+          "answerPinyin": "jiěmèi",
+          "acceptedInputs": [
+            "姐妹",
+            "jiěmèi",
+            "jiemei"
+          ],
+          "options": [
+            {
+              "hanzi": "姐妹",
+              "pinyin": "jiěmèi"
+            },
+            {
+              "hanzi": "父母",
+              "pinyin": "fùmǔ"
+            },
+            {
+              "hanzi": "爷爷",
+              "pinyin": "yéye"
+            },
+            {
+              "hanzi": "奶奶",
+              "pinyin": "nǎinai"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "独生女",
+          "pinyin": "dúshēngnǚ"
+        },
+        {
+          "hanzi": "售货员",
+          "pinyin": "shòuhuòyuán"
+        },
+        {
+          "hanzi": "职员",
+          "pinyin": "zhíyuán"
+        },
+        {
+          "hanzi": "记者",
+          "pinyin": "jìzhě"
+        }
+      ],
+      "answerHanzi": "独生女",
+      "answerPinyin": "dúshēngnǚ",
+      "acceptedInputs": [
+        "独生女",
+        "dúshēngnǚ",
+        "dushengnu"
+      ],
+      "translationVi": "Cô ấy là con gái một, không có anh chị em.",
+      "noteVi": "兄弟姐妹: anh chị em."
+    },
+    {
+      "id": "l9-s6",
+      "contextVi": "Tôi rất nhớ bố mẹ và ông bà nội",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "父母",
+          "pinyin": "fùmǔ"
+        },
+        {
+          "hanzi": "、",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "爷爷",
+          "pinyin": "yéye"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé"
+        },
+        {
+          "hanzi": "奶奶",
+          "pinyin": "nǎinai"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "想",
+          "answerPinyin": "xiǎng",
+          "acceptedInputs": [
+            "想",
+            "xiǎng",
+            "xiang"
+          ],
+          "options": [
+            {
+              "hanzi": "想",
+              "pinyin": "xiǎng"
+            },
+            {
+              "hanzi": "住",
+              "pinyin": "zhù"
+            },
+            {
+              "hanzi": "教",
+              "pinyin": "jiāo"
+            },
+            {
+              "hanzi": "换",
+              "pinyin": "huàn"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù"
+        },
+        {
+          "hanzi": "教",
+          "pinyin": "jiāo"
+        },
+        {
+          "hanzi": "换",
+          "pinyin": "huàn"
+        }
+      ],
+      "answerHanzi": "想",
+      "answerPinyin": "xiǎng",
+      "acceptedInputs": [
+        "想",
+        "xiǎng",
+        "xiang"
+      ],
+      "translationVi": "Tôi rất nhớ bố mẹ, ông nội và bà nội.",
+      "noteVi": "Động từ 想 (Bài 9) mang nghĩa nhớ nhung."
+    }
+  ],
+  "matchingSets": [
+    {
+      "id": "l9-m1",
+      "title": "Lượt 1: Thành viên & Gia đình",
+      "pairs": [
+        {
+          "id": "p1",
+          "hanzi": "当然",
+          "pinyin": "dāngrán",
+          "meaningVi": "Đương nhiên, tất nhiên"
+        },
+        {
+          "id": "p2",
+          "hanzi": "独生女",
+          "pinyin": "dúshēngnǚ",
+          "meaningVi": "Con gái một"
+        },
+        {
+          "id": "p3",
+          "hanzi": "多",
+          "pinyin": "duō",
+          "meaningVi": "Bao nhiêu (dùng trong 多大, hỏi tuổi/mức độ)"
+        },
+        {
+          "id": "p4",
+          "hanzi": "儿子",
+          "pinyin": "érzi",
+          "meaningVi": "Con trai"
+        },
+        {
+          "id": "p5",
+          "hanzi": "父母",
+          "pinyin": "fùmǔ",
+          "meaningVi": "Bố mẹ, cha mẹ"
+        }
+      ]
+    },
+    {
+      "id": "l9-m2",
+      "title": "Lượt 2: Nghề nghiệp & Công việc",
+      "pairs": [
+        {
+          "id": "p6",
+          "hanzi": "父亲",
+          "pinyin": "fùqin",
+          "meaningVi": "Cha, bố (trang trọng)"
+        },
+        {
+          "id": "p7",
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "meaningVi": "Làm việc, công việc"
+        },
+        {
+          "id": "p8",
+          "hanzi": "公司",
+          "pinyin": "gōngsī",
+          "meaningVi": "Công ty"
+        },
+        {
+          "id": "p9",
+          "hanzi": "孩子",
+          "pinyin": "háizi",
+          "meaningVi": "Con cái, trẻ em"
+        },
+        {
+          "id": "p10",
+          "hanzi": "记者",
+          "pinyin": "jìzhě",
+          "meaningVi": "Phóng viên, nhà báo"
+        }
+      ]
+    }
+  ],
+  "speakingSentences": [
+    {
+      "id": "l9-sp1",
+      "segments": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "家",
+          "pinyin": "jiā"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "méi (yǒu)"
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ"
+        },
+        {
+          "hanzi": "口",
+          "pinyin": "kǒu"
+        },
+        {
+          "hanzi": "人",
+          "pinyin": "rén"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "家",
+          "pinyin": "jiā"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "méi (yǒu)"
+        },
+        {
+          "hanzi": "四",
+          "pinyin": "sì"
+        },
+        {
+          "hanzi": "口",
+          "pinyin": "kǒu"
+        },
+        {
+          "hanzi": "人",
+          "pinyin": "rén"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Nhà bạn có mấy người? Nhà tôi có bốn người.",
+      "focusTipVi": "Biến điệu thanh 3: 有几口 đọc nhẹ nhàng, rõ nhịp."
+    },
+    {
+      "id": "l9-sp2",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "父亲",
+          "pinyin": "fùqin"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "医生",
+          "pinyin": "yīshēng"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "母亲",
+          "pinyin": "mǔqin"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "公司",
+          "pinyin": "gōngsī"
+        },
+        {
+          "hanzi": "职员",
+          "pinyin": "zhíyuán"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Bố tôi là bác sĩ, mẹ là nhân viên công ty.",
+      "focusTipVi": "Đọc chuẩn 职员 (zhíyuán) và 医生 (yīshēng)."
+    },
+    {
+      "id": "l9-sp3",
+      "segments": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "名片",
+          "pinyin": "míngpiàn"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "记者",
+          "pinyin": "jìzhě"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Đây là danh thiếp của tôi, tôi là phóng viên.",
+      "focusTipVi": "Phát âm rõ 记者 (jìzhě)."
+    }
+  ],
+  "readingPassage": {
+    "title": "Gia đình và nghề nghiệp (Đoạn văn Bài 9)",
+    "type": "narrative",
+    "lines": [
+      {
+        "speaker": "",
+        "segments": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "家",
+            "pinyin": "jiā"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "méi (yǒu)"
+          },
+          {
+            "hanzi": "五",
+            "pinyin": "wǔ"
+          },
+          {
+            "hanzi": "口",
+            "pinyin": "kǒu"
+          },
+          {
+            "hanzi": "人",
+            "pinyin": "rén"
+          },
+          {
+            "hanzi": "：",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "爷爷",
+            "pinyin": "yéye"
+          },
+          {
+            "hanzi": "、",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "奶奶",
+            "pinyin": "nǎinai"
+          },
+          {
+            "hanzi": "、",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "父母",
+            "pinyin": "fùmǔ"
+          },
+          {
+            "hanzi": "和",
+            "pinyin": "hé"
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "独生女",
+            "pinyin": "dúshēngnǚ"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "没有",
+            "pinyin": "méiyǒu"
+          },
+          {
+            "hanzi": "兄弟",
+            "pinyin": "xiōngdì"
+          },
+          {
+            "hanzi": "姐妹",
+            "pinyin": "jiěmèi"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Nhà tôi có 5 người: ông nội, bà nội, bố mẹ và tôi. Tôi là con gái một, không có anh chị em."
+      },
+      {
+        "speaker": "",
+        "segments": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "父亲",
+            "pinyin": "fùqin"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "医生",
+            "pinyin": "yīshēng"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          {
+            "hanzi": "医院",
+            "pinyin": "yīyuàn"
+          },
+          {
+            "hanzi": "工作",
+            "pinyin": "gōngzuò"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "母亲",
+            "pinyin": "mǔqin"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "公司",
+            "pinyin": "gōngsī"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "经理",
+            "pinyin": "jīnglǐ"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Bố tôi là bác sĩ, làm việc ở bệnh viện. Mẹ tôi là giám đốc công ty."
+      },
+      {
+        "speaker": "",
+        "segments": [
+          {
+            "hanzi": "爷爷",
+            "pinyin": "yéye"
+          },
+          {
+            "hanzi": "、",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "奶奶",
+            "pinyin": "nǎinai"
+          },
+          {
+            "hanzi": "年纪",
+            "pinyin": "niánjì"
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn"
+          },
+          {
+            "hanzi": "大",
+            "pinyin": "dà"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "他们",
+            "pinyin": "tāmen"
+          },
+          {
+            "hanzi": "不",
+            "pinyin": "bù"
+          },
+          {
+            "hanzi": "工作",
+            "pinyin": "gōngzuò"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "每",
+            "pinyin": "měi"
+          },
+          {
+            "hanzi": "天",
+            "pinyin": "tiān"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          {
+            "hanzi": "家",
+            "pinyin": "jiā"
+          },
+          {
+            "hanzi": "休息",
+            "pinyin": "xiūxi"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn"
+          },
+          {
+            "hanzi": "想",
+            "pinyin": "xiǎng"
+          },
+          {
+            "hanzi": "他们",
+            "pinyin": "tāmen"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Ông bà nội tuổi đã cao, ông bà không làm việc, hằng ngày ở nhà nghỉ ngơi. Tôi rất nhớ họ!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l9-r1",
+        "question": "Nhà nhân vật \"Tôi\" có bao nhiêu người?",
+        "options": [
+          "5 người (五口人)",
+          "4 người (四口人)",
+          "3 người (三口人)",
+          "6 người (六口人)"
+        ],
+        "answer": "5 người (五口人)",
+        "explanation": "Câu 1: 我家有五口人：爷爷、奶奶、父母和我。"
+      },
+      {
+        "id": "l9-r2",
+        "question": "Nghề nghiệp của bố và mẹ lần lượt là gì?",
+        "options": [
+          "Bố là bác sĩ, mẹ là giám đốc công ty",
+          "Bố là tài xế, mẹ là phóng viên",
+          "Bố là nhân viên bán hàng, mẹ là giáo viên",
+          "Cả hai đều là bác sĩ"
+        ],
+        "answer": "Bố là bác sĩ, mẹ là giám đốc công ty",
+        "explanation": "Câu 2: 我父亲是医生... 我母亲是公司的经理。"
+      },
+      {
+        "id": "l9-r3",
+        "question": "Ông bà nội hằng ngày làm gì?",
+        "options": [
+          "Nghỉ ngơi ở nhà",
+          "Làm việc ở công ty",
+          "Làm việc ở bệnh viện",
+          "Đi học tiếng Hán"
+        ],
+        "answer": "Nghỉ ngơi ở nhà",
+        "explanation": "Câu 3: 他们不工作，每天在家休息。"
+      }
+    ]
+  }
+}

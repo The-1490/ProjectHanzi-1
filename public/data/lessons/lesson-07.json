@@ -1,0 +1,1390 @@
+{
+  "lessonNumber": 7,
+  "id": "lesson-07",
+  "title": "Bài 7: Trường học & Sức khỏe",
+  "subtitle": "Hỏi thăm với 怎么样, sở hữu 有 / 没有 và khoảng cách với 离",
+  "grammarHighlights": [
+    {
+      "pattern": "A 离 B 很近 / 很远",
+      "explanation": "Giới từ 离 diễn tả khoảng cách giữa hai địa điểm (A cách B gần hay xa)."
+    },
+    {
+      "pattern": "有 (có) ↔ 没有 (không có)",
+      "explanation": "Phủ định của 有 luôn dùng 没 (没有), tuyệt đối không dùng 不有."
+    },
+    {
+      "pattern": "Phó từ mức độ: 比较、挺、非常、太",
+      "explanation": "Tăng dần sắc thái: 比较 (khá) → 挺 (rất/khá là) → 非常 (vô cùng) → 太 (quá)."
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "l7-q1",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "比较",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "bǐjiào",
+        "cháng",
+        "chéngjì",
+        "diànshì"
+      ],
+      "answer": "bǐjiào",
+      "meaningVi": "Tương đối, khá",
+      "hanzi": "比较",
+      "pinyin": "bǐjiào"
+    },
+    {
+      "id": "l7-q2",
+      "direction": "hanzi-to-meaning",
+      "prompt": "成绩",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Thành tích, điểm số",
+        "Nhiều",
+        "Vô cùng, rất",
+        "Cao"
+      ],
+      "answer": "Thành tích, điểm số",
+      "meaningVi": "Thành tích, điểm số",
+      "hanzi": "成绩",
+      "pinyin": "chéngjì"
+    },
+    {
+      "id": "l7-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Vô cùng, rất",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "非常",
+        "个子",
+        "近",
+        "空调"
+      ],
+      "answer": "非常",
+      "meaningVi": "Vô cùng, rất",
+      "hanzi": "非常",
+      "pinyin": "fēicháng"
+    },
+    {
+      "id": "l7-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "jìn",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "近",
+        "离",
+        "里",
+        "比较"
+      ],
+      "answer": "近",
+      "meaningVi": "Gần",
+      "hanzi": "近",
+      "pinyin": "jìn"
+    },
+    {
+      "id": "l7-q5",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "里",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "li",
+        "búcuò",
+        "cháng",
+        "chéngjì"
+      ],
+      "answer": "li",
+      "meaningVi": "Bên trong, trong",
+      "hanzi": "里",
+      "pinyin": "li"
+    },
+    {
+      "id": "l7-q6",
+      "direction": "hanzi-to-meaning",
+      "prompt": "努力",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Chăm chỉ, nỗ lực",
+        "Ti vi",
+        "Nhiều",
+        "Vô cùng, rất"
+      ],
+      "answer": "Chăm chỉ, nỗ lực",
+      "meaningVi": "Chăm chỉ, nỗ lực",
+      "hanzi": "努力",
+      "pinyin": "nǔlì"
+    },
+    {
+      "id": "l7-q7",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Khá là, rất",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "挺",
+        "高",
+        "个子",
+        "近"
+      ],
+      "answer": "挺",
+      "meaningVi": "Khá là, rất",
+      "hanzi": "挺",
+      "pinyin": "tǐng"
+    },
+    {
+      "id": "l7-q8",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "xuéxiào",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "学校",
+        "空调",
+        "离",
+        "比较"
+      ],
+      "answer": "学校",
+      "meaningVi": "Trường học",
+      "hanzi": "学校",
+      "pinyin": "xuéxiào"
+    }
+  ],
+  "sentenceQuestions": [
+    {
+      "id": "l7-s1",
+      "contextVi": "Hỏi thăm sức khỏe gần đây (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "最近",
+          "pinyin": "zuìjìn",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "身体",
+          "pinyin": "shēntǐ"
+        },
+        {
+          "hanzi": "怎么样",
+          "pinyin": "zěnmeyàng",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "最近",
+          "answerPinyin": "zuìjìn",
+          "acceptedInputs": [
+            "最近",
+            "zuìjìn",
+            "zuijin"
+          ],
+          "options": [
+            {
+              "hanzi": "最近",
+              "pinyin": "zuìjìn"
+            },
+            {
+              "hanzi": "学校",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "hanzi": "成绩",
+              "pinyin": "chéngjì"
+            },
+            {
+              "hanzi": "同屋",
+              "pinyin": "tóngwū"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "怎么样",
+          "answerPinyin": "zěnmeyàng",
+          "acceptedInputs": [
+            "怎么样",
+            "zěnmeyàng",
+            "zenmeyang"
+          ],
+          "options": [
+            {
+              "hanzi": "怎么样",
+              "pinyin": "zěnmeyàng"
+            },
+            {
+              "hanzi": "什么",
+              "pinyin": "shénme"
+            },
+            {
+              "hanzi": "多少",
+              "pinyin": "duōshao"
+            },
+            {
+              "hanzi": "哪儿",
+              "pinyin": "nǎr"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "最近",
+          "pinyin": "zuìjìn"
+        },
+        {
+          "hanzi": "学校",
+          "pinyin": "xuéxiào"
+        },
+        {
+          "hanzi": "成绩",
+          "pinyin": "chéngjì"
+        },
+        {
+          "hanzi": "同屋",
+          "pinyin": "tóngwū"
+        }
+      ],
+      "answerHanzi": "最近",
+      "answerPinyin": "zuìjìn",
+      "acceptedInputs": [
+        "最近",
+        "zuìjìn",
+        "zuijin"
+      ],
+      "translationVi": "Gần đây sức khỏe bạn thế nào?",
+      "noteVi": "怎么样 đặt cuối câu hỏi tình hình, trạng thái."
+    },
+    {
+      "id": "l7-s2",
+      "contextVi": "Ký túc xá cách trường học rất gần (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "宿舍",
+          "pinyin": "sùshè"
+        },
+        {
+          "hanzi": "离",
+          "pinyin": "lí",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "学校",
+          "pinyin": "xuéxiào",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "非常",
+          "pinyin": "fēicháng"
+        },
+        {
+          "hanzi": "近",
+          "pinyin": "jìn",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "离",
+          "answerPinyin": "lí",
+          "acceptedInputs": [
+            "离",
+            "lí",
+            "li"
+          ],
+          "options": [
+            {
+              "hanzi": "离",
+              "pinyin": "lí"
+            },
+            {
+              "hanzi": "在",
+              "pinyin": "zài"
+            },
+            {
+              "hanzi": "去",
+              "pinyin": "qù"
+            },
+            {
+              "hanzi": "有",
+              "pinyin": "méi (yǒu)"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "学校",
+          "answerPinyin": "xuéxiào",
+          "acceptedInputs": [
+            "学校",
+            "xuéxiào",
+            "xuexiao"
+          ],
+          "options": [
+            {
+              "hanzi": "学校",
+              "pinyin": "xuéxiào"
+            },
+            {
+              "hanzi": "头发",
+              "pinyin": "tóufa"
+            },
+            {
+              "hanzi": "眼睛",
+              "pinyin": "yǎnjing"
+            },
+            {
+              "hanzi": "成绩",
+              "pinyin": "chéngjì"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "近",
+          "answerPinyin": "jìn",
+          "acceptedInputs": [
+            "近",
+            "jìn",
+            "jin"
+          ],
+          "options": [
+            {
+              "hanzi": "近",
+              "pinyin": "jìn"
+            },
+            {
+              "hanzi": "长",
+              "pinyin": "cháng"
+            },
+            {
+              "hanzi": "高",
+              "pinyin": "gāo"
+            },
+            {
+              "hanzi": "多",
+              "pinyin": "duō"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "离",
+          "pinyin": "lí"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "méi (yǒu)"
+        }
+      ],
+      "answerHanzi": "离",
+      "answerPinyin": "lí",
+      "acceptedInputs": [
+        "离",
+        "lí",
+        "li"
+      ],
+      "translationVi": "Ký túc xá cách trường học vô cùng gần.",
+      "noteVi": "Cấu trúc khoảng cách: A 离 B + mức độ + 近/远."
+    },
+    {
+      "id": "l7-s3",
+      "contextVi": "Trong ký túc xá có điều hòa, không có ti vi (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "宿舍",
+          "pinyin": "sùshè"
+        },
+        {
+          "hanzi": "里",
+          "pinyin": "li",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "méi (yǒu)",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "空调",
+          "pinyin": "kōngtiáo"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "没有",
+          "pinyin": "méiyǒu",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "电视",
+          "pinyin": "diànshì"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "里",
+          "answerPinyin": "li",
+          "acceptedInputs": [
+            "里",
+            "li"
+          ],
+          "options": [
+            {
+              "hanzi": "里",
+              "pinyin": "li"
+            },
+            {
+              "hanzi": "离",
+              "pinyin": "lí"
+            },
+            {
+              "hanzi": "太",
+              "pinyin": "tài"
+            },
+            {
+              "hanzi": "挺",
+              "pinyin": "tǐng"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "有",
+          "answerPinyin": "méi (yǒu)",
+          "acceptedInputs": [
+            "有",
+            "méi (yǒu)",
+            "mei (you)",
+            "mei(you)"
+          ],
+          "options": [
+            {
+              "hanzi": "有",
+              "pinyin": "méi (yǒu)"
+            },
+            {
+              "hanzi": "是",
+              "pinyin": "shì"
+            },
+            {
+              "hanzi": "在",
+              "pinyin": "zài"
+            },
+            {
+              "hanzi": "去",
+              "pinyin": "qù"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "没有",
+          "answerPinyin": "méiyǒu",
+          "acceptedInputs": [
+            "没有",
+            "méiyǒu",
+            "meiyou"
+          ],
+          "options": [
+            {
+              "hanzi": "没有",
+              "pinyin": "méiyǒu"
+            },
+            {
+              "hanzi": "不",
+              "pinyin": "bù"
+            },
+            {
+              "hanzi": "很",
+              "pinyin": "hěn"
+            },
+            {
+              "hanzi": "都",
+              "pinyin": "dōu"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "里",
+          "pinyin": "li"
+        },
+        {
+          "hanzi": "离",
+          "pinyin": "lí"
+        },
+        {
+          "hanzi": "太",
+          "pinyin": "tài"
+        },
+        {
+          "hanzi": "挺",
+          "pinyin": "tǐng"
+        }
+      ],
+      "answerHanzi": "里",
+      "answerPinyin": "li",
+      "acceptedInputs": [
+        "里",
+        "li"
+      ],
+      "translationVi": "Trong ký túc xá có điều hòa, không có ti vi.",
+      "noteVi": "Phủ định của 有 là 没有."
+    },
+    {
+      "id": "l7-s4",
+      "contextVi": "Bạn cùng phòng vóc dáng cao, tóc dài (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "同屋",
+          "pinyin": "tóngwū",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "个子",
+          "pinyin": "gèzi"
+        },
+        {
+          "hanzi": "挺",
+          "pinyin": "tǐng"
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "头发",
+          "pinyin": "tóufa",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "比较",
+          "pinyin": "bǐjiào"
+        },
+        {
+          "hanzi": "长",
+          "pinyin": "cháng"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "同屋",
+          "answerPinyin": "tóngwū",
+          "acceptedInputs": [
+            "同屋",
+            "tóngwū",
+            "tongwu"
+          ],
+          "options": [
+            {
+              "hanzi": "同屋",
+              "pinyin": "tóngwū"
+            },
+            {
+              "hanzi": "空调",
+              "pinyin": "kōngtiáo"
+            },
+            {
+              "hanzi": "电视",
+              "pinyin": "diànshì"
+            },
+            {
+              "hanzi": "学校",
+              "pinyin": "xuéxiào"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "头发",
+          "answerPinyin": "tóufa",
+          "acceptedInputs": [
+            "头发",
+            "tóufa",
+            "toufa"
+          ],
+          "options": [
+            {
+              "hanzi": "头发",
+              "pinyin": "tóufa"
+            },
+            {
+              "hanzi": "成绩",
+              "pinyin": "chéngjì"
+            },
+            {
+              "hanzi": "身体",
+              "pinyin": "shēntǐ"
+            },
+            {
+              "hanzi": "宿舍",
+              "pinyin": "sùshè"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "同屋",
+          "pinyin": "tóngwū"
+        },
+        {
+          "hanzi": "空调",
+          "pinyin": "kōngtiáo"
+        },
+        {
+          "hanzi": "电视",
+          "pinyin": "diànshì"
+        },
+        {
+          "hanzi": "学校",
+          "pinyin": "xuéxiào"
+        }
+      ],
+      "answerHanzi": "同屋",
+      "answerPinyin": "tóngwū",
+      "acceptedInputs": [
+        "同屋",
+        "tóngwū",
+        "tongwu"
+      ],
+      "translationVi": "Bạn cùng phòng tôi dáng khá cao, tóc tương đối dài.",
+      "noteVi": "同屋 (bạn cùng phòng), 头发 (tóc)."
+    },
+    {
+      "id": "l7-s5",
+      "contextVi": "Cậu ấy học rất chăm chỉ, thành tích khá tốt (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "他",
+          "pinyin": "tā"
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí"
+        },
+        {
+          "hanzi": "非常",
+          "pinyin": "fēicháng"
+        },
+        {
+          "hanzi": "努力",
+          "pinyin": "nǔlì",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "成绩",
+          "pinyin": "chéngjì",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "不错",
+          "pinyin": "búcuò"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "努力",
+          "answerPinyin": "nǔlì",
+          "acceptedInputs": [
+            "努力",
+            "nǔlì",
+            "nuli"
+          ],
+          "options": [
+            {
+              "hanzi": "努力",
+              "pinyin": "nǔlì"
+            },
+            {
+              "hanzi": "远",
+              "pinyin": "yuǎn"
+            },
+            {
+              "hanzi": "长",
+              "pinyin": "cháng"
+            },
+            {
+              "hanzi": "高",
+              "pinyin": "gāo"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "成绩",
+          "answerPinyin": "chéngjì",
+          "acceptedInputs": [
+            "成绩",
+            "chéngjì",
+            "chengji"
+          ],
+          "options": [
+            {
+              "hanzi": "成绩",
+              "pinyin": "chéngjì"
+            },
+            {
+              "hanzi": "眼睛",
+              "pinyin": "yǎnjing"
+            },
+            {
+              "hanzi": "空调",
+              "pinyin": "kōngtiáo"
+            },
+            {
+              "hanzi": "电视",
+              "pinyin": "diànshì"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "努力",
+          "pinyin": "nǔlì"
+        },
+        {
+          "hanzi": "远",
+          "pinyin": "yuǎn"
+        },
+        {
+          "hanzi": "长",
+          "pinyin": "cháng"
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo"
+        }
+      ],
+      "answerHanzi": "努力",
+      "answerPinyin": "nǔlì",
+      "acceptedInputs": [
+        "努力",
+        "nǔlì",
+        "nuli"
+      ],
+      "translationVi": "Cậu ấy học vô cùng chăm chỉ, thành tích không tệ.",
+      "noteVi": "不错 mang nghĩa khen ngợi \"khá tốt, không tệ\"."
+    },
+    {
+      "id": "l7-s6",
+      "contextVi": "Học sinh trường tôi rất nhiều",
+      "segments": [
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "hanzi": "学校",
+          "pinyin": "xuéxiào"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "学生",
+          "pinyin": "xuésheng"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "多",
+          "answerPinyin": "duō",
+          "acceptedInputs": [
+            "多",
+            "duō",
+            "duo"
+          ],
+          "options": [
+            {
+              "hanzi": "多",
+              "pinyin": "duō"
+            },
+            {
+              "hanzi": "远",
+              "pinyin": "yuǎn"
+            },
+            {
+              "hanzi": "长",
+              "pinyin": "cháng"
+            },
+            {
+              "hanzi": "高",
+              "pinyin": "gāo"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "多",
+          "pinyin": "duō"
+        },
+        {
+          "hanzi": "远",
+          "pinyin": "yuǎn"
+        },
+        {
+          "hanzi": "长",
+          "pinyin": "cháng"
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo"
+        }
+      ],
+      "answerHanzi": "多",
+      "answerPinyin": "duō",
+      "acceptedInputs": [
+        "多",
+        "duō",
+        "duo"
+      ],
+      "translationVi": "Học sinh trường chúng tôi rất nhiều.",
+      "noteVi": "多 biểu thị số lượng lớn."
+    }
+  ],
+  "matchingSets": [
+    {
+      "id": "l7-m1",
+      "title": "Lượt 1: Trường học & Đồ vật",
+      "pairs": [
+        {
+          "id": "p1",
+          "hanzi": "比较",
+          "pinyin": "bǐjiào",
+          "meaningVi": "Tương đối, khá"
+        },
+        {
+          "id": "p2",
+          "hanzi": "不错",
+          "pinyin": "búcuò",
+          "meaningVi": "Không tệ, khá tốt"
+        },
+        {
+          "id": "p3",
+          "hanzi": "长",
+          "pinyin": "cháng",
+          "meaningVi": "Dài"
+        },
+        {
+          "id": "p4",
+          "hanzi": "成绩",
+          "pinyin": "chéngjì",
+          "meaningVi": "Thành tích, điểm số"
+        },
+        {
+          "id": "p5",
+          "hanzi": "电视",
+          "pinyin": "diànshì",
+          "meaningVi": "Ti vi"
+        }
+      ]
+    },
+    {
+      "id": "l7-m2",
+      "title": "Lượt 2: Phó từ & Miêu tả",
+      "pairs": [
+        {
+          "id": "p6",
+          "hanzi": "多",
+          "pinyin": "duō",
+          "meaningVi": "Nhiều"
+        },
+        {
+          "id": "p7",
+          "hanzi": "非常",
+          "pinyin": "fēicháng",
+          "meaningVi": "Vô cùng, rất"
+        },
+        {
+          "id": "p8",
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "meaningVi": "Cao"
+        },
+        {
+          "id": "p9",
+          "hanzi": "个子",
+          "pinyin": "gèzi",
+          "meaningVi": "Vóc dáng, chiều cao"
+        },
+        {
+          "id": "p10",
+          "hanzi": "近",
+          "pinyin": "jìn",
+          "meaningVi": "Gần"
+        }
+      ]
+    }
+  ],
+  "speakingSentences": [
+    {
+      "id": "l7-sp1",
+      "segments": [
+        {
+          "hanzi": "最近",
+          "pinyin": "zuìjìn"
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "身体",
+          "pinyin": "shēntǐ"
+        },
+        {
+          "hanzi": "怎么样",
+          "pinyin": "zěnmeyàng"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "挺",
+          "pinyin": "tǐng"
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Gần đây sức khỏe bạn thế nào? Khá tốt.",
+      "focusTipVi": "Đọc tự nhiên 怎么样 (zěnmeyàng)."
+    },
+    {
+      "id": "l7-sp2",
+      "segments": [
+        {
+          "hanzi": "宿舍",
+          "pinyin": "sùshè"
+        },
+        {
+          "hanzi": "离",
+          "pinyin": "lí"
+        },
+        {
+          "hanzi": "学校",
+          "pinyin": "xuéxiào"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "近",
+          "pinyin": "jìn"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "宿舍",
+          "pinyin": "sùshè"
+        },
+        {
+          "hanzi": "里",
+          "pinyin": "li"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "méi (yǒu)"
+        },
+        {
+          "hanzi": "空调",
+          "pinyin": "kōngtiáo"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Ký túc xá cách trường rất gần, trong ký túc xá có điều hòa.",
+      "focusTipVi": "Phân biệt âm l trong 离 (lí) và 里 (li)."
+    },
+    {
+      "id": "l7-sp3",
+      "segments": [
+        {
+          "hanzi": "她",
+          "pinyin": "tā"
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí"
+        },
+        {
+          "hanzi": "非常",
+          "pinyin": "fēicháng"
+        },
+        {
+          "hanzi": "努力",
+          "pinyin": "nǔlì"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "成绩",
+          "pinyin": "chéngjì"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "不错",
+          "pinyin": "búcuò"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Cô ấy học vô cùng chăm chỉ, thành tích rất tốt.",
+      "focusTipVi": "Chú ý biến điệu 不错 (búcuò)."
+    }
+  ],
+  "readingPassage": {
+    "title": "Bạn cùng phòng của tôi (Đoạn văn Bài 7)",
+    "type": "narrative",
+    "lines": [
+      {
+        "speaker": "",
+        "segments": [
+          {
+            "hanzi": "我们",
+            "pinyin": "wǒmen"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "宿舍",
+            "pinyin": "sùshè"
+          },
+          {
+            "hanzi": "离",
+            "pinyin": "lí"
+          },
+          {
+            "hanzi": "学校",
+            "pinyin": "xuéxiào"
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn"
+          },
+          {
+            "hanzi": "近",
+            "pinyin": "jìn"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "宿舍",
+            "pinyin": "sùshè"
+          },
+          {
+            "hanzi": "里",
+            "pinyin": "li"
+          },
+          {
+            "hanzi": "有",
+            "pinyin": "méi (yǒu)"
+          },
+          {
+            "hanzi": "空调",
+            "pinyin": "kōngtiáo"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "没有",
+            "pinyin": "méiyǒu"
+          },
+          {
+            "hanzi": "电视",
+            "pinyin": "diànshì"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Ký túc xá của chúng tôi cách trường rất gần. Trong ký túc xá có điều hòa, không có ti vi."
+      },
+      {
+        "speaker": "",
+        "segments": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "同屋",
+            "pinyin": "tóngwū"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "新",
+            "pinyin": "xīn"
+          },
+          {
+            "hanzi": "留学生",
+            "pinyin": "liúxuéshēng"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "他",
+            "pinyin": "tā"
+          },
+          {
+            "hanzi": "个子",
+            "pinyin": "gèzi"
+          },
+          {
+            "hanzi": "非常",
+            "pinyin": "fēicháng"
+          },
+          {
+            "hanzi": "高",
+            "pinyin": "gāo"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "眼睛",
+            "pinyin": "yǎnjing"
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn"
+          },
+          {
+            "hanzi": "大",
+            "pinyin": "dà"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Bạn cùng phòng tôi là lưu học sinh mới. Cậu ấy dáng vô cùng cao, đôi mắt rất to."
+      },
+      {
+        "speaker": "",
+        "segments": [
+          {
+            "hanzi": "他",
+            "pinyin": "tā"
+          },
+          {
+            "hanzi": "学习",
+            "pinyin": "xuéxí"
+          },
+          {
+            "hanzi": "汉语",
+            "pinyin": "Hànyǔ"
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn"
+          },
+          {
+            "hanzi": "努力",
+            "pinyin": "nǔlì"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "成绩",
+            "pinyin": "chéngjì"
+          },
+          {
+            "hanzi": "不错",
+            "pinyin": "búcuò"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "成绩",
+            "pinyin": "chéngjì"
+          },
+          {
+            "hanzi": "马马虎虎",
+            "pinyin": "mǎmǎhūhū"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Cậu ấy học tiếng Hán rất chăm chỉ, thành tích khá tốt. Thành tích của tôi tàm tạm."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l7-r1",
+        "question": "Trong ký túc xá có thiết bị nào?",
+        "options": [
+          "Có điều hòa, không có ti vi",
+          "Có ti vi, không có điều hòa",
+          "Có cả điều hòa và ti vi",
+          "Không có cả hai"
+        ],
+        "answer": "Có điều hòa, không có ti vi",
+        "explanation": "Câu 1: 宿舍里有空调，没有电视。"
+      },
+      {
+        "id": "l7-r2",
+        "question": "Ngoại hình của bạn cùng phòng được miêu tả ra sao?",
+        "options": [
+          "Dáng rất cao, mắt rất to",
+          "Tóc rất dài",
+          "Dáng nhỏ bé",
+          "Không miêu tả"
+        ],
+        "answer": "Dáng rất cao, mắt rất to",
+        "explanation": "Câu 2: 他个子非常高，眼睛很大。"
+      },
+      {
+        "id": "l7-r3",
+        "question": "Thành tích học tập của người viết (\"Tôi\") thế nào?",
+        "options": [
+          "Tàm tạm (马马虎虎)",
+          "Vô cùng xuất sắc",
+          "Khá tốt (不错)",
+          "Chưa thi"
+        ],
+        "answer": "Tàm tạm (马马虎虎)",
+        "explanation": "Câu cuối: 我的成绩马马虎虎。"
+      }
+    ]
+  }
+}

@@ -5,6 +5,7 @@ let audioIndex: Record<string, string> = {};
 let audioIndexLoadedFor = '';
 let activeAudio: HTMLAudioElement | null = null;
 let cachedVoices: SpeechSynthesisVoice[] = [];
+let sequenceToken = 0;
 
 if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
   const refreshVoices = () => {
@@ -15,7 +16,7 @@ if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
 }
 
 export function cleanChineseForSpeech(text: string): string {
-  return text.replace(/（.*?）/g, '').replace(/——/g, '，').trim();
+  return text.replace(/（.*?）/g, '').replace(/——/g, '，').replace(/……/g, '，').trim();
 }
 
 export async function preloadAudioIndex(baseUrl: string): Promise<void> {
@@ -45,7 +46,18 @@ function getAudioElement(): HTMLAudioElement {
   return activeAudio;
 }
 
-function playAudioUrl(url: string): Promise<void> {
+export function stopChineseSpeech(): void {
+  sequenceToken++;
+  if (activeAudio) {
+    activeAudio.pause();
+    activeAudio.currentTime = 0;
+  }
+  if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+  }
+}
+
+function playAudioUrl(url: string, rate = 1): Promise<void> {
   return new Promise((resolve, reject) => {
     const audio = getAudioElement();
     audio.pause();
@@ -66,6 +78,7 @@ function playAudioUrl(url: string): Promise<void> {
     };
 
     audio.src = url;
+    audio.playbackRate = rate;
     const playPromise = audio.play();
     if (playPromise && typeof playPromise.then === 'function') {
       playPromise.catch((err) => {
@@ -76,55 +89,48 @@ function playAudioUrl(url: string): Promise<void> {
   });
 }
 
-function speakWithWebSpeech(cleanText: string): void {
-  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-  const synth = window.speechSynthesis;
-
-  const triggerSpeak = () => {
-    const utterance = new SpeechSynthesisUtterance(cleanText);
-    utterance.lang = 'zh-CN';
-    utterance.rate = 0.88;
-
-    const voices = cachedVoices.length > 0 ? cachedVoices : synth.getVoices();
-    const zhVoice =
-      voices.find((v) => v.lang.toLowerCase() === 'zh-cn') ||
-      voices.find((v) => v.lang.toLowerCase().startsWith('zh'));
-    if (zhVoice) {
-      utterance.voice = zhVoice;
+function speakWithWebSpeech(cleanText: string, rate = 0.88): Promise<void> {
+  return new Promise((resolve) => {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
+      resolve();
+      return;
     }
+    const synth = window.speechSynthesis;
 
-    synth.resume();
-    synth.speak(utterance);
-  };
+    const triggerSpeak = () => {
+      const utterance = new SpeechSynthesisUtterance(cleanText);
+      utterance.lang = 'zh-CN';
+      utterance.rate = rate;
+      utterance.onend = () => resolve();
+      utterance.onerror = () => resolve();
 
-  // Avoid Chromium bug where cancel() + synchronous speak() silently drops the utterance
-  if (synth.speaking || synth.pending) {
-    synth.cancel();
-    window.setTimeout(triggerSpeak, 60);
-  } else {
-    triggerSpeak();
-  }
+      const voices = cachedVoices.length > 0 ? cachedVoices : synth.getVoices();
+      const zhVoice =
+        voices.find((v) => v.lang.toLowerCase() === 'zh-cn') ||
+        voices.find((v) => v.lang.toLowerCase().startsWith('zh'));
+      if (zhVoice) {
+        utterance.voice = zhVoice;
+      }
+
+      synth.resume();
+      synth.speak(utterance);
+    };
+
+    if (synth.speaking || synth.pending) {
+      synth.cancel();
+      window.setTimeout(triggerSpeak, 60);
+    } else {
+      triggerSpeak();
+    }
+  });
 }
 
-export function speakChinese(text: string): void {
-  if (typeof window === 'undefined') return;
-  const cleanText = cleanChineseForSpeech(text);
-  if (!cleanText) return;
-
-  // Cancel any ongoing Web Speech utterance
-  if ('speechSynthesis' in window && window.speechSynthesis.speaking) {
-    window.speechSynthesis.cancel();
-  }
-
+function getCandidateUrls(cleanText: string): string[] {
   const candidateUrls: string[] = [];
-
-  // Tier 1: Local bundled MP3 in public/data/audio/ (works offline, in preview iframe, and on GitHub Pages)
   const localFile = audioIndex[cleanText];
   if (localFile) {
     candidateUrls.push(`${audioBaseUrl}/audio/${localFile}`);
   }
-
-  // Tier 2: Online Mandarin MP3 fallback (for Lesson 6–15 words or newly imported JSON lessons)
   candidateUrls.push(
     `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=zh-CN&q=${encodeURIComponent(
       cleanText
@@ -135,24 +141,75 @@ export function speakChinese(text: string): void {
       `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(cleanText)}&le=zh`
     );
   }
-
-  // Start playing synchronously within the user click gesture to satisfy iframe/browser autoplay policies
-  const tryNext = (idx: number) => {
-    if (idx >= candidateUrls.length) {
-      speakWithWebSpeech(cleanText);
-      return;
-    }
-    playAudioUrl(candidateUrls[idx]).catch(() => {
-      tryNext(idx + 1);
-    });
-  };
-
-  tryNext(0);
+  return candidateUrls;
 }
 
-/**
- * Chuẩn hóa chuỗi người dùng nhập để so sánh linh hoạt với Hán tự hoặc Pinyin (có dấu hoặc không dấu).
- */
+export function speakChinese(text: string, options?: { rate?: number }): Promise<void> {
+  if (typeof window === 'undefined') return Promise.resolve();
+  const cleanText = cleanChineseForSpeech(text);
+  if (!cleanText) return Promise.resolve();
+
+  sequenceToken++;
+  const rate = options?.rate ?? 1;
+
+  if ('speechSynthesis' in window && window.speechSynthesis.speaking) {
+    window.speechSynthesis.cancel();
+  }
+
+  const candidateUrls = getCandidateUrls(cleanText);
+
+  return new Promise((resolve) => {
+    const tryNext = (idx: number) => {
+      if (idx >= candidateUrls.length) {
+        speakWithWebSpeech(cleanText, Math.min(rate, 0.92)).then(resolve);
+        return;
+      }
+      playAudioUrl(candidateUrls[idx], rate)
+        .then(resolve)
+        .catch(() => tryNext(idx + 1));
+    };
+    tryNext(0);
+  });
+}
+
+export async function speakChineseSequence(
+  texts: string[],
+  options?: { rate?: number; onLineStart?: (index: number) => void; onDone?: () => void }
+): Promise<void> {
+  const myToken = ++sequenceToken;
+  const rate = options?.rate ?? 1;
+
+  for (let i = 0; i < texts.length; i++) {
+    if (sequenceToken !== myToken) return;
+    const cleanText = cleanChineseForSpeech(texts[i]);
+    if (!cleanText) continue;
+    options?.onLineStart?.(i);
+    const candidateUrls = getCandidateUrls(cleanText);
+    await new Promise<void>((resolve) => {
+      const tryNext = (idx: number) => {
+        if (sequenceToken !== myToken) {
+          resolve();
+          return;
+        }
+        if (idx >= candidateUrls.length) {
+          speakWithWebSpeech(cleanText, Math.min(rate, 0.92)).then(resolve);
+          return;
+        }
+        playAudioUrl(candidateUrls[idx], rate)
+          .then(resolve)
+          .catch(() => tryNext(idx + 1));
+      };
+      tryNext(0);
+    });
+    if (sequenceToken !== myToken) return;
+    await new Promise((r) => window.setTimeout(r, 260));
+  }
+
+  if (sequenceToken === myToken) {
+    options?.onDone?.();
+  }
+}
+
 export function normalizeAnswerInput(value: string): string {
   return value
     .trim()

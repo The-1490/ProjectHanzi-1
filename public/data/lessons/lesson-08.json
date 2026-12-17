@@ -1,0 +1,1461 @@
+{
+  "lessonNumber": 8,
+  "id": "lesson-08",
+  "title": "Bài 8: Tên tuổi, Điện thoại & Sinh hoạt",
+  "subtitle": "Hỏi họ tên (贵姓/叫什么), quốc tịch, số điện thoại và sinh hoạt hằng ngày",
+  "grammarHighlights": [
+    {
+      "pattern": "您贵姓？ / 你叫什么名字？",
+      "explanation": "Dùng 您贵姓 hỏi họ trang trọng; trả lời bằng 我姓... (không nói 我贵姓)."
+    },
+    {
+      "pattern": "跟 + Ai đó + 一起 + Động từ",
+      "explanation": "Diễn tả cùng ai đó làm việc gì (我跟朋友一起学习)."
+    },
+    {
+      "pattern": "Số điện thoại & Phòng ở: 几号房间 / 电话号码",
+      "explanation": "Hỏi số phòng dùng 几号房间; hỏi số điện thoại dùng 电话号码是多少？"
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "l8-q1",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "常常",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "chángcháng",
+        "fángjiān",
+        "gēn",
+        "guì"
+      ],
+      "answer": "chángcháng",
+      "meaningVi": "Thường xuyên",
+      "hanzi": "常常",
+      "pinyin": "chángcháng"
+    },
+    {
+      "id": "l8-q2",
+      "direction": "hanzi-to-meaning",
+      "prompt": "跟",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Cùng với, với",
+        "Quý danh (họ của ngài)",
+        "Nước, quốc gia",
+        "Số (số điện thoại, số phòng)"
+      ],
+      "answer": "Cùng với, với",
+      "meaningVi": "Cùng với, với",
+      "hanzi": "跟",
+      "pinyin": "gēn"
+    },
+    {
+      "id": "l8-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Nước, quốc gia",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "国",
+        "几",
+        "教",
+        "叫"
+      ],
+      "answer": "国",
+      "meaningVi": "Nước, quốc gia",
+      "hanzi": "国",
+      "pinyin": "guó"
+    },
+    {
+      "id": "l8-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "jiāo",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "教",
+        "每",
+        "名字",
+        "常常"
+      ],
+      "answer": "教",
+      "meaningVi": "Dạy học",
+      "hanzi": "教",
+      "pinyin": "jiāo"
+    },
+    {
+      "id": "l8-q5",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "名字",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "míngzi",
+        "diànhuà",
+        "fángjiān",
+        "gēn"
+      ],
+      "answer": "míngzi",
+      "meaningVi": "Tên",
+      "hanzi": "名字",
+      "pinyin": "míngzi"
+    },
+    {
+      "id": "l8-q6",
+      "direction": "hanzi-to-meaning",
+      "prompt": "睡觉",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Ngủ",
+        "Đắt, quý",
+        "Quý danh (họ của ngài)",
+        "Nước, quốc gia"
+      ],
+      "answer": "Ngủ",
+      "meaningVi": "Ngủ",
+      "hanzi": "睡觉",
+      "pinyin": "shuì jiào"
+    },
+    {
+      "id": "l8-q7",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Vị (lượng từ kính trọng cho người)",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "位",
+        "号码",
+        "几",
+        "教"
+      ],
+      "answer": "位",
+      "meaningVi": "Vị (lượng từ kính trọng cho người)",
+      "hanzi": "位",
+      "pinyin": "wèi"
+    },
+    {
+      "id": "l8-q8",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "xiūxi",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "休息",
+        "叫",
+        "每",
+        "常常"
+      ],
+      "answer": "休息",
+      "meaningVi": "Nghỉ ngơi",
+      "hanzi": "休息",
+      "pinyin": "xiūxi"
+    }
+  ],
+  "sentenceQuestions": [
+    {
+      "id": "l8-s1",
+      "contextVi": "Hỏi họ trang trọng và tên gọi (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "请问",
+          "pinyin": "qǐngwèn"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "您",
+          "pinyin": "nín"
+        },
+        {
+          "hanzi": "贵姓",
+          "pinyin": "guìxìng",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "您",
+          "pinyin": "nín"
+        },
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme"
+        },
+        {
+          "hanzi": "名字",
+          "pinyin": "míngzi",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "贵姓",
+          "answerPinyin": "guìxìng",
+          "acceptedInputs": [
+            "贵姓",
+            "guìxìng",
+            "guixing"
+          ],
+          "options": [
+            {
+              "hanzi": "贵姓",
+              "pinyin": "guìxìng"
+            },
+            {
+              "hanzi": "号码",
+              "pinyin": "hàomǎ"
+            },
+            {
+              "hanzi": "房间",
+              "pinyin": "fángjiān"
+            },
+            {
+              "hanzi": "晚上",
+              "pinyin": "wǎnshang"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "叫",
+          "answerPinyin": "jiào",
+          "acceptedInputs": [
+            "叫",
+            "jiào",
+            "jiao"
+          ],
+          "options": [
+            {
+              "hanzi": "叫",
+              "pinyin": "jiào"
+            },
+            {
+              "hanzi": "住",
+              "pinyin": "zhù"
+            },
+            {
+              "hanzi": "教",
+              "pinyin": "jiāo"
+            },
+            {
+              "hanzi": "做",
+              "pinyin": "zuò"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "名字",
+          "answerPinyin": "míngzi",
+          "acceptedInputs": [
+            "名字",
+            "míngzi",
+            "mingzi"
+          ],
+          "options": [
+            {
+              "hanzi": "名字",
+              "pinyin": "míngzi"
+            },
+            {
+              "hanzi": "电话",
+              "pinyin": "diànhuà"
+            },
+            {
+              "hanzi": "国",
+              "pinyin": "guó"
+            },
+            {
+              "hanzi": "天",
+              "pinyin": "tiān"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "贵姓",
+          "pinyin": "guìxìng"
+        },
+        {
+          "hanzi": "号码",
+          "pinyin": "hàomǎ"
+        },
+        {
+          "hanzi": "房间",
+          "pinyin": "fángjiān"
+        },
+        {
+          "hanzi": "晚上",
+          "pinyin": "wǎnshang"
+        }
+      ],
+      "answerHanzi": "贵姓",
+      "answerPinyin": "guìxìng",
+      "acceptedInputs": [
+        "贵姓",
+        "guìxìng",
+        "guixing"
+      ],
+      "translationVi": "Xin hỏi, quý danh của ngài là gì? Ngài tên là gì?",
+      "noteVi": "您贵姓 là cách hỏi họ lịch sự nhất."
+    },
+    {
+      "id": "l8-s2",
+      "contextVi": "Hỏi quốc tịch: Bạn là người nước nào? (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "哪",
+          "pinyin": "nǎ",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "国",
+          "pinyin": "guó",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "人",
+          "pinyin": "rén"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "哪",
+          "answerPinyin": "nǎ",
+          "acceptedInputs": [
+            "哪",
+            "nǎ",
+            "na"
+          ],
+          "options": [
+            {
+              "hanzi": "哪",
+              "pinyin": "nǎ"
+            },
+            {
+              "hanzi": "谁",
+              "pinyin": "shéi"
+            },
+            {
+              "hanzi": "几",
+              "pinyin": "jǐ"
+            },
+            {
+              "hanzi": "每",
+              "pinyin": "měi"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "国",
+          "answerPinyin": "guó",
+          "acceptedInputs": [
+            "国",
+            "guó",
+            "guo"
+          ],
+          "options": [
+            {
+              "hanzi": "国",
+              "pinyin": "guó"
+            },
+            {
+              "hanzi": "位",
+              "pinyin": "wèi"
+            },
+            {
+              "hanzi": "天",
+              "pinyin": "tiān"
+            },
+            {
+              "hanzi": "号",
+              "pinyin": "hào"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "哪",
+          "pinyin": "nǎ"
+        },
+        {
+          "hanzi": "谁",
+          "pinyin": "shéi"
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ"
+        },
+        {
+          "hanzi": "每",
+          "pinyin": "měi"
+        }
+      ],
+      "answerHanzi": "哪",
+      "answerPinyin": "nǎ",
+      "acceptedInputs": [
+        "哪",
+        "nǎ",
+        "na"
+      ],
+      "translationVi": "Bạn là người nước nào?",
+      "noteVi": "哪国人: người nước nào."
+    },
+    {
+      "id": "l8-s3",
+      "contextVi": "Vị này là ai? Cô ấy dạy chúng tôi tiếng Hán (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "位",
+          "pinyin": "wèi",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "谁",
+          "pinyin": "shéi",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "——",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "她",
+          "pinyin": "tā"
+        },
+        {
+          "hanzi": "教",
+          "pinyin": "jiāo"
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "hanzi": "汉语",
+          "pinyin": "Hànyǔ"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "位",
+          "answerPinyin": "wèi",
+          "acceptedInputs": [
+            "位",
+            "wèi",
+            "wei"
+          ],
+          "options": [
+            {
+              "hanzi": "位",
+              "pinyin": "wèi"
+            },
+            {
+              "hanzi": "个",
+              "pinyin": "gè"
+            },
+            {
+              "hanzi": "本",
+              "pinyin": "běn"
+            },
+            {
+              "hanzi": "杯",
+              "pinyin": "bēi"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "谁",
+          "answerPinyin": "shéi",
+          "acceptedInputs": [
+            "谁",
+            "shéi",
+            "shei"
+          ],
+          "options": [
+            {
+              "hanzi": "谁",
+              "pinyin": "shéi"
+            },
+            {
+              "hanzi": "哪",
+              "pinyin": "nǎ"
+            },
+            {
+              "hanzi": "几",
+              "pinyin": "jǐ"
+            },
+            {
+              "hanzi": "什么",
+              "pinyin": "shénme"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "位",
+          "pinyin": "wèi"
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "gè"
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn"
+        },
+        {
+          "hanzi": "杯",
+          "pinyin": "bēi"
+        }
+      ],
+      "answerHanzi": "位",
+      "answerPinyin": "wèi",
+      "acceptedInputs": [
+        "位",
+        "wèi",
+        "wei"
+      ],
+      "translationVi": "Vị này là ai? — Cô ấy dạy chúng tôi tiếng Hán.",
+      "noteVi": "Lượng từ 位 biểu thị sự kính trọng."
+    },
+    {
+      "id": "l8-s4",
+      "contextVi": "Tôi thường cùng bạn học buổi tối học bài (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "常常",
+          "pinyin": "chángcháng",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "跟",
+          "pinyin": "gēn",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "同学",
+          "pinyin": "tóngxué"
+        },
+        {
+          "hanzi": "一起",
+          "pinyin": "yìqǐ",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "常常",
+          "answerPinyin": "chángcháng",
+          "acceptedInputs": [
+            "常常",
+            "chángcháng",
+            "changchang"
+          ],
+          "options": [
+            {
+              "hanzi": "常常",
+              "pinyin": "chángcháng"
+            },
+            {
+              "hanzi": "有时候",
+              "pinyin": "yǒu shíhou"
+            },
+            {
+              "hanzi": "很",
+              "pinyin": "hěn"
+            },
+            {
+              "hanzi": "不",
+              "pinyin": "bù"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "跟",
+          "answerPinyin": "gēn",
+          "acceptedInputs": [
+            "跟",
+            "gēn",
+            "gen"
+          ],
+          "options": [
+            {
+              "hanzi": "跟",
+              "pinyin": "gēn"
+            },
+            {
+              "hanzi": "离",
+              "pinyin": "lí"
+            },
+            {
+              "hanzi": "在",
+              "pinyin": "zài"
+            },
+            {
+              "hanzi": "去",
+              "pinyin": "qù"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "一起",
+          "answerPinyin": "yìqǐ",
+          "acceptedInputs": [
+            "一起",
+            "yìqǐ",
+            "yiqi"
+          ],
+          "options": [
+            {
+              "hanzi": "一起",
+              "pinyin": "yìqǐ"
+            },
+            {
+              "hanzi": "多少",
+              "pinyin": "duōshao"
+            },
+            {
+              "hanzi": "极了",
+              "pinyin": "jí le"
+            },
+            {
+              "hanzi": "一下儿",
+              "pinyin": "yíxiàr"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "常常",
+          "pinyin": "chángcháng"
+        },
+        {
+          "hanzi": "有时候",
+          "pinyin": "yǒu shíhou"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù"
+        }
+      ],
+      "answerHanzi": "常常",
+      "answerPinyin": "chángcháng",
+      "acceptedInputs": [
+        "常常",
+        "chángcháng",
+        "changchang"
+      ],
+      "translationVi": "Tôi thường xuyên cùng bạn học học tập.",
+      "noteVi": "Cấu trúc: 跟 + người + 一起 + động từ."
+    },
+    {
+      "id": "l8-s5",
+      "contextVi": "Bạn ở phòng số mấy? Số điện thoại là bao nhiêu? (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ"
+        },
+        {
+          "hanzi": "号",
+          "pinyin": "hào"
+        },
+        {
+          "hanzi": "房间",
+          "pinyin": "fángjiān",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "电话",
+          "pinyin": "diànhuà"
+        },
+        {
+          "hanzi": "号码",
+          "pinyin": "hàomǎ"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "住",
+          "answerPinyin": "zhù",
+          "acceptedInputs": [
+            "住",
+            "zhù",
+            "zhu"
+          ],
+          "options": [
+            {
+              "hanzi": "住",
+              "pinyin": "zhù"
+            },
+            {
+              "hanzi": "教",
+              "pinyin": "jiāo"
+            },
+            {
+              "hanzi": "叫",
+              "pinyin": "jiào"
+            },
+            {
+              "hanzi": "做",
+              "pinyin": "zuò"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "房间",
+          "answerPinyin": "fángjiān",
+          "acceptedInputs": [
+            "房间",
+            "fángjiān",
+            "fangjian"
+          ],
+          "options": [
+            {
+              "hanzi": "房间",
+              "pinyin": "fángjiān"
+            },
+            {
+              "hanzi": "名字",
+              "pinyin": "míngzi"
+            },
+            {
+              "hanzi": "下午",
+              "pinyin": "xiàwǔ"
+            },
+            {
+              "hanzi": "晚上",
+              "pinyin": "wǎnshang"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "住",
+          "pinyin": "zhù"
+        },
+        {
+          "hanzi": "教",
+          "pinyin": "jiāo"
+        },
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào"
+        },
+        {
+          "hanzi": "做",
+          "pinyin": "zuò"
+        }
+      ],
+      "answerHanzi": "住",
+      "answerPinyin": "zhù",
+      "acceptedInputs": [
+        "住",
+        "zhù",
+        "zhu"
+      ],
+      "translationVi": "Bạn ở phòng số mấy? Số điện thoại là bao nhiêu?",
+      "noteVi": "住几号房间: sống ở phòng số mấy."
+    },
+    {
+      "id": "l8-s6",
+      "contextVi": "Buổi chiều đôi khi tôi nghỉ ngơi, buổi tối ngủ",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "下午",
+          "pinyin": "xiàwǔ"
+        },
+        {
+          "hanzi": "有时候",
+          "pinyin": "yǒu shíhou"
+        },
+        {
+          "hanzi": "休息",
+          "pinyin": "xiūxi",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "晚上",
+          "pinyin": "wǎnshang"
+        },
+        {
+          "hanzi": "睡觉",
+          "pinyin": "shuì jiào"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "休息",
+          "answerPinyin": "xiūxi",
+          "acceptedInputs": [
+            "休息",
+            "xiūxi",
+            "xiuxi"
+          ],
+          "options": [
+            {
+              "hanzi": "休息",
+              "pinyin": "xiūxi"
+            },
+            {
+              "hanzi": "贵姓",
+              "pinyin": "guìxìng"
+            },
+            {
+              "hanzi": "号码",
+              "pinyin": "hàomǎ"
+            },
+            {
+              "hanzi": "房间",
+              "pinyin": "fángjiān"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "休息",
+          "pinyin": "xiūxi"
+        },
+        {
+          "hanzi": "贵姓",
+          "pinyin": "guìxìng"
+        },
+        {
+          "hanzi": "号码",
+          "pinyin": "hàomǎ"
+        },
+        {
+          "hanzi": "房间",
+          "pinyin": "fángjiān"
+        }
+      ],
+      "answerHanzi": "休息",
+      "answerPinyin": "xiūxi",
+      "acceptedInputs": [
+        "休息",
+        "xiūxi",
+        "xiuxi"
+      ],
+      "translationVi": "Buổi chiều đôi khi tôi nghỉ ngơi, buổi tối ngủ.",
+      "noteVi": "休息 là nghỉ ngơi; 睡觉 là ngủ."
+    }
+  ],
+  "matchingSets": [
+    {
+      "id": "l8-m1",
+      "title": "Lượt 1: Thông tin cá nhân",
+      "pairs": [
+        {
+          "id": "p1",
+          "hanzi": "常常",
+          "pinyin": "chángcháng",
+          "meaningVi": "Thường xuyên"
+        },
+        {
+          "id": "p2",
+          "hanzi": "电话",
+          "pinyin": "diànhuà",
+          "meaningVi": "Điện thoại"
+        },
+        {
+          "id": "p3",
+          "hanzi": "房间",
+          "pinyin": "fángjiān",
+          "meaningVi": "Căn phòng"
+        },
+        {
+          "id": "p4",
+          "hanzi": "跟",
+          "pinyin": "gēn",
+          "meaningVi": "Cùng với, với"
+        },
+        {
+          "id": "p5",
+          "hanzi": "贵",
+          "pinyin": "guì",
+          "meaningVi": "Đắt, quý"
+        }
+      ]
+    },
+    {
+      "id": "l8-m2",
+      "title": "Lượt 2: Sinh hoạt hằng ngày",
+      "pairs": [
+        {
+          "id": "p6",
+          "hanzi": "贵姓",
+          "pinyin": "guìxìng",
+          "meaningVi": "Quý danh (họ của ngài)"
+        },
+        {
+          "id": "p7",
+          "hanzi": "国",
+          "pinyin": "guó",
+          "meaningVi": "Nước, quốc gia"
+        },
+        {
+          "id": "p8",
+          "hanzi": "号码",
+          "pinyin": "hàomǎ",
+          "meaningVi": "Số (số điện thoại, số phòng)"
+        },
+        {
+          "id": "p9",
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "meaningVi": "Mấy, vài"
+        },
+        {
+          "id": "p10",
+          "hanzi": "教",
+          "pinyin": "jiāo",
+          "meaningVi": "Dạy học"
+        }
+      ]
+    }
+  ],
+  "speakingSentences": [
+    {
+      "id": "l8-sp1",
+      "segments": [
+        {
+          "hanzi": "请问",
+          "pinyin": "qǐngwèn"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "您",
+          "pinyin": "nín"
+        },
+        {
+          "hanzi": "贵姓",
+          "pinyin": "guìxìng"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme"
+        },
+        {
+          "hanzi": "名字",
+          "pinyin": "míngzi"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Xin hỏi, quý danh ngài là gì? Bạn tên gì?",
+      "focusTipVi": "Đọc rõ 贵姓 (guìxìng) hai thanh 4 liên tiếp."
+    },
+    {
+      "id": "l8-sp2",
+      "segments": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "电话",
+          "pinyin": "diànhuà"
+        },
+        {
+          "hanzi": "号码",
+          "pinyin": "hàomǎ"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Số điện thoại của bạn là bao nhiêu?",
+      "focusTipVi": "Đọc đều nhịp 电话号码 (diànhuà hàomǎ)."
+    },
+    {
+      "id": "l8-sp3",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "常常",
+          "pinyin": "chángcháng"
+        },
+        {
+          "hanzi": "跟",
+          "pinyin": "gēn"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou"
+        },
+        {
+          "hanzi": "一起",
+          "pinyin": "yìqǐ"
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí"
+        },
+        {
+          "hanzi": "汉语",
+          "pinyin": "Hànyǔ"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Tôi thường cùng bạn bè học tiếng Hán.",
+      "focusTipVi": "Ngắt nhịp nhẹ sau 朋友 để câu tự nhiên."
+    }
+  ],
+  "readingPassage": {
+    "title": "Hỏi thăm phòng ở và sinh hoạt (Hội thoại Bài 8)",
+    "type": "dialogue",
+    "lines": [
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "这",
+            "pinyin": "zhè"
+          },
+          {
+            "hanzi": "位",
+            "pinyin": "wèi"
+          },
+          {
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "谁",
+            "pinyin": "shéi"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "他",
+            "pinyin": "tā"
+          },
+          {
+            "hanzi": "教",
+            "pinyin": "jiāo"
+          },
+          {
+            "hanzi": "什么",
+            "pinyin": "shénme"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Vị thầy giáo này là ai? Thầy ấy dạy môn gì?"
+      },
+      {
+        "speaker": "B",
+        "segments": [
+          {
+            "hanzi": "他",
+            "pinyin": "tā"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "我们",
+            "pinyin": "wǒmen"
+          },
+          {
+            "hanzi": "班",
+            "pinyin": "bān"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "他",
+            "pinyin": "tā"
+          },
+          {
+            "hanzi": "教",
+            "pinyin": "jiāo"
+          },
+          {
+            "hanzi": "我们",
+            "pinyin": "wǒmen"
+          },
+          {
+            "hanzi": "汉语",
+            "pinyin": "Hànyǔ"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Thầy ấy là thầy giáo lớp mình, thầy dạy chúng ta tiếng Hán."
+      },
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ"
+          },
+          {
+            "hanzi": "住",
+            "pinyin": "zhù"
+          },
+          {
+            "hanzi": "几",
+            "pinyin": "jǐ"
+          },
+          {
+            "hanzi": "号",
+            "pinyin": "hào"
+          },
+          {
+            "hanzi": "房间",
+            "pinyin": "fángjiān"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "电话",
+            "pinyin": "diànhuà"
+          },
+          {
+            "hanzi": "号码",
+            "pinyin": "hàomǎ"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "多少",
+            "pinyin": "duōshao"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Bạn ở phòng số mấy? Số điện thoại của bạn là bao nhiêu?"
+      },
+      {
+        "speaker": "B",
+        "segments": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "住",
+            "pinyin": "zhù"
+          },
+          {
+            "hanzi": "三",
+            "pinyin": "sān"
+          },
+          {
+            "hanzi": "号",
+            "pinyin": "hào"
+          },
+          {
+            "hanzi": "楼",
+            "pinyin": "lóu"
+          },
+          {
+            "hanzi": "二",
+            "pinyin": "èr"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "五",
+            "pinyin": "wǔ"
+          },
+          {
+            "hanzi": "号",
+            "pinyin": "hào"
+          },
+          {
+            "hanzi": "房间",
+            "pinyin": "fángjiān"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "每",
+            "pinyin": "měi"
+          },
+          {
+            "hanzi": "天",
+            "pinyin": "tiān"
+          },
+          {
+            "hanzi": "下午",
+            "pinyin": "xiàwǔ"
+          },
+          {
+            "hanzi": "休息",
+            "pinyin": "xiūxi"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "晚上",
+            "pinyin": "wǎnshang"
+          },
+          {
+            "hanzi": "跟",
+            "pinyin": "gēn"
+          },
+          {
+            "hanzi": "同屋",
+            "pinyin": "tóngwū"
+          },
+          {
+            "hanzi": "一起",
+            "pinyin": "yìqǐ"
+          },
+          {
+            "hanzi": "学习",
+            "pinyin": "xuéxí"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Tôi ở phòng 215 tòa nhà số 3. Mỗi buổi chiều tôi nghỉ ngơi, buổi tối cùng bạn cùng phòng học bài."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l8-r1",
+        "question": "Vị thầy giáo được nhắc đến dạy môn gì?",
+        "options": [
+          "Dạy tiếng Hán (汉语)",
+          "Dạy toán",
+          "Không rõ",
+          "Là sinh viên mới"
+        ],
+        "answer": "Dạy tiếng Hán (汉语)",
+        "explanation": "B trả lời: 他教我们汉语。"
+      },
+      {
+        "id": "l8-r2",
+        "question": "Người B ở phòng số bao nhiêu?",
+        "options": [
+          "Phòng 215, tòa nhà số 3",
+          "Phòng 315, tòa nhà số 2",
+          "Phòng 5, tòa nhà số 1",
+          "Phòng 125, tòa nhà số 3"
+        ],
+        "answer": "Phòng 215, tòa nhà số 3",
+        "explanation": "B nói: 我住三号楼二一五号房间。"
+      },
+      {
+        "id": "l8-r3",
+        "question": "Buổi tối hằng ngày người B làm gì?",
+        "options": [
+          "Học bài cùng bạn cùng phòng",
+          "Đi ngủ ngay",
+          "Đi ngân hàng",
+          "Mua từ điển"
+        ],
+        "answer": "Học bài cùng bạn cùng phòng",
+        "explanation": "Câu cuối: 晚上跟同屋一起学习。"
+      }
+    ]
+  }
+}

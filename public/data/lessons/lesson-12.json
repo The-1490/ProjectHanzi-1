@@ -1,0 +1,1729 @@
+{
+  "lessonNumber": 12,
+  "id": "lesson-12",
+  "title": "Bài 12: Mua hoa quả & Văn phòng phẩm",
+  "subtitle": "Hỏi giá theo cân (斤), câu hỏi lựa chọn 还是, lượng từ 支/辆/听 và tính tiền (一共/找钱)",
+  "grammarHighlights": [
+    {
+      "pattern": "Câu hỏi lựa chọn: A 还是 B？",
+      "explanation": "Dùng 还是 trong câu hỏi lựa chọn (你要红的还是蓝的？), không thêm 吗 cuối câu."
+    },
+    {
+      "pattern": "怎么卖？ (Bán như thế nào?)",
+      "explanation": "Dùng hỏi đơn giá khi mua hoa quả, hàng hóa (苹果怎么卖？)."
+    },
+    {
+      "pattern": "一共 (tổng cộng) & 找钱 (trả lại tiền thừa)",
+      "explanation": "一共二十块，找您五块零钱 (Tổng cộng 20 tệ, gửi lại ngài 5 tệ tiền lẻ)."
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "l12-q1",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "别的",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "bié de",
+        "dōngxi",
+        "duǎn",
+        "gěi"
+      ],
+      "answer": "bié de",
+      "meaningVi": "Cái khác, thứ khác",
+      "hanzi": "别的",
+      "pinyin": "bié de"
+    },
+    {
+      "id": "l12-q2",
+      "direction": "hanzi-to-meaning",
+      "prompt": "给",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Đưa cho, tặng cho",
+        "Hay là (câu hỏi lựa chọn)",
+        "Đỏ",
+        "Cân Trung Quốc (0,5 kg)"
+      ],
+      "answer": "Đưa cho, tặng cho",
+      "meaningVi": "Đưa cho, tặng cho",
+      "hanzi": "给",
+      "pinyin": "gěi"
+    },
+    {
+      "id": "l12-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Quả quýt",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "橘子",
+        "斤",
+        "蓝",
+        "了"
+      ],
+      "answer": "橘子",
+      "meaningVi": "Quả quýt",
+      "hanzi": "橘子",
+      "pinyin": "júzi"
+    },
+    {
+      "id": "l12-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "liàng",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "辆",
+        "了",
+        "凉",
+        "别的"
+      ],
+      "answer": "辆",
+      "meaningVi": "Chiếc (lượng từ cho xe cộ)",
+      "hanzi": "辆",
+      "pinyin": "liàng"
+    },
+    {
+      "id": "l12-q5",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "苹果",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "píngguǒ",
+        "cháng",
+        "dōngxi",
+        "duǎn"
+      ],
+      "answer": "píngguǒ",
+      "meaningVi": "Quả táo",
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ"
+    },
+    {
+      "id": "l12-q6",
+      "direction": "hanzi-to-meaning",
+      "prompt": "酸",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Chua",
+        "Đưa cho, tặng cho",
+        "Hay là (câu hỏi lựa chọn)",
+        "Đỏ"
+      ],
+      "answer": "Chua",
+      "meaningVi": "Chua",
+      "hanzi": "酸",
+      "pinyin": "suān"
+    },
+    {
+      "id": "l12-q7",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Tươi mới",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "新鲜",
+        "斤",
+        "橘子",
+        "蓝"
+      ],
+      "answer": "新鲜",
+      "meaningVi": "Tươi mới",
+      "hanzi": "新鲜",
+      "pinyin": "xīnxiān"
+    },
+    {
+      "id": "l12-q8",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "zài",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "再",
+        "了",
+        "凉",
+        "别的"
+      ],
+      "answer": "再",
+      "meaningVi": "Lại, thêm nữa",
+      "hanzi": "再",
+      "pinyin": "zài"
+    }
+  ],
+  "sentenceQuestions": [
+    {
+      "id": "l12-s1",
+      "contextVi": "Táo bán thế nào? — Ba tệ một cân (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "怎么",
+          "pinyin": "zěnme",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "卖",
+          "pinyin": "mài",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "——",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "sān"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "斤",
+          "pinyin": "jīn"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "苹果",
+          "answerPinyin": "píngguǒ",
+          "acceptedInputs": [
+            "苹果",
+            "píngguǒ",
+            "pingguo"
+          ],
+          "options": [
+            {
+              "hanzi": "苹果",
+              "pinyin": "píngguǒ"
+            },
+            {
+              "hanzi": "零钱",
+              "pinyin": "língqián"
+            },
+            {
+              "hanzi": "铅笔",
+              "pinyin": "qiānbǐ"
+            },
+            {
+              "hanzi": "自行车",
+              "pinyin": "zìxíngchē"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "怎么",
+          "answerPinyin": "zěnme",
+          "acceptedInputs": [
+            "怎么",
+            "zěnme",
+            "zenme"
+          ],
+          "options": [
+            {
+              "hanzi": "怎么",
+              "pinyin": "zěnme"
+            },
+            {
+              "hanzi": "什么",
+              "pinyin": "shénme"
+            },
+            {
+              "hanzi": "谁",
+              "pinyin": "shéi"
+            },
+            {
+              "hanzi": "哪",
+              "pinyin": "nǎ"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "卖",
+          "answerPinyin": "mài",
+          "acceptedInputs": [
+            "卖",
+            "mài",
+            "mai"
+          ],
+          "options": [
+            {
+              "hanzi": "卖",
+              "pinyin": "mài"
+            },
+            {
+              "hanzi": "买",
+              "pinyin": "mǎi"
+            },
+            {
+              "hanzi": "尝",
+              "pinyin": "cháng"
+            },
+            {
+              "hanzi": "数",
+              "pinyin": "shǔ"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ"
+        },
+        {
+          "hanzi": "零钱",
+          "pinyin": "língqián"
+        },
+        {
+          "hanzi": "铅笔",
+          "pinyin": "qiānbǐ"
+        },
+        {
+          "hanzi": "自行车",
+          "pinyin": "zìxíngchē"
+        }
+      ],
+      "answerHanzi": "苹果",
+      "answerPinyin": "píngguǒ",
+      "acceptedInputs": [
+        "苹果",
+        "píngguǒ",
+        "pingguo"
+      ],
+      "translationVi": "Táo bán thế nào? — Ba tệ một cân.",
+      "noteVi": "怎么卖？ là mẫu câu chuẩn hỏi giá bán."
+    },
+    {
+      "id": "l12-s2",
+      "contextVi": "Bạn muốn mua táo hay là mua quýt? (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi"
+        },
+        {
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ"
+        },
+        {
+          "hanzi": "还是",
+          "pinyin": "háishi",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi"
+        },
+        {
+          "hanzi": "橘子",
+          "pinyin": "júzi",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "还是",
+          "answerPinyin": "háishi",
+          "acceptedInputs": [
+            "还是",
+            "háishi",
+            "haishi"
+          ],
+          "options": [
+            {
+              "hanzi": "还是",
+              "pinyin": "háishi"
+            },
+            {
+              "hanzi": "和",
+              "pinyin": "hé"
+            },
+            {
+              "hanzi": "也",
+              "pinyin": "yě"
+            },
+            {
+              "hanzi": "都",
+              "pinyin": "dōu"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "橘子",
+          "answerPinyin": "júzi",
+          "acceptedInputs": [
+            "橘子",
+            "júzi",
+            "juzi"
+          ],
+          "options": [
+            {
+              "hanzi": "橘子",
+              "pinyin": "júzi"
+            },
+            {
+              "hanzi": "零钱",
+              "pinyin": "língqián"
+            },
+            {
+              "hanzi": "铅笔",
+              "pinyin": "qiānbǐ"
+            },
+            {
+              "hanzi": "圆珠笔",
+              "pinyin": "yuánzhūbǐ"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "还是",
+          "pinyin": "háishi"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé"
+        },
+        {
+          "hanzi": "也",
+          "pinyin": "yě"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu"
+        }
+      ],
+      "answerHanzi": "还是",
+      "answerPinyin": "háishi",
+      "acceptedInputs": [
+        "还是",
+        "háishi",
+        "haishi"
+      ],
+      "translationVi": "Bạn muốn mua táo hay là mua quýt?",
+      "noteVi": "Câu hỏi lựa chọn dùng 还是."
+    },
+    {
+      "id": "l12-s3",
+      "contextVi": "Quýt này rất tươi, nếm thử xem ngọt hay chua (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "橘子",
+          "pinyin": "júzi"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "新鲜",
+          "pinyin": "xīnxiān",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "尝",
+          "pinyin": "cháng",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "一下儿",
+          "pinyin": "yíxiàr"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "甜",
+          "pinyin": "tián",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù"
+        },
+        {
+          "hanzi": "甜",
+          "pinyin": "tián"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "新鲜",
+          "answerPinyin": "xīnxiān",
+          "acceptedInputs": [
+            "新鲜",
+            "xīnxiān",
+            "xinxian"
+          ],
+          "options": [
+            {
+              "hanzi": "新鲜",
+              "pinyin": "xīnxiān"
+            },
+            {
+              "hanzi": "短",
+              "pinyin": "duǎn"
+            },
+            {
+              "hanzi": "蓝",
+              "pinyin": "lán"
+            },
+            {
+              "hanzi": "热",
+              "pinyin": "rè"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "尝",
+          "answerPinyin": "cháng",
+          "acceptedInputs": [
+            "尝",
+            "cháng",
+            "chang"
+          ],
+          "options": [
+            {
+              "hanzi": "尝",
+              "pinyin": "cháng"
+            },
+            {
+              "hanzi": "数",
+              "pinyin": "shǔ"
+            },
+            {
+              "hanzi": "摘",
+              "pinyin": "zhāi"
+            },
+            {
+              "hanzi": "卖",
+              "pinyin": "mài"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "甜",
+          "answerPinyin": "tián",
+          "acceptedInputs": [
+            "甜",
+            "tián",
+            "tian"
+          ],
+          "options": [
+            {
+              "hanzi": "甜",
+              "pinyin": "tián"
+            },
+            {
+              "hanzi": "红",
+              "pinyin": "hóng"
+            },
+            {
+              "hanzi": "凉",
+              "pinyin": "liáng"
+            },
+            {
+              "hanzi": "零",
+              "pinyin": "líng"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "新鲜",
+          "pinyin": "xīnxiān"
+        },
+        {
+          "hanzi": "短",
+          "pinyin": "duǎn"
+        },
+        {
+          "hanzi": "蓝",
+          "pinyin": "lán"
+        },
+        {
+          "hanzi": "热",
+          "pinyin": "rè"
+        }
+      ],
+      "answerHanzi": "新鲜",
+      "answerPinyin": "xīnxiān",
+      "acceptedInputs": [
+        "新鲜",
+        "xīnxiān",
+        "xinxian"
+      ],
+      "translationVi": "Quýt này rất tươi, bạn nếm thử chút xem có ngọt không?",
+      "noteVi": "尝一下儿: nếm thử một chút."
+    },
+    {
+      "id": "l12-s4",
+      "contextVi": "Tổng cộng bao nhiêu tiền? Còn mua thứ khác không? (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "还",
+          "pinyin": "hái"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "别的",
+          "pinyin": "bié de",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "——",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "一共",
+          "pinyin": "yígòng",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao"
+        },
+        {
+          "hanzi": "钱",
+          "pinyin": "qián"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "别的",
+          "answerPinyin": "bié de",
+          "acceptedInputs": [
+            "别的",
+            "bié de",
+            "bie de",
+            "biede"
+          ],
+          "options": [
+            {
+              "hanzi": "别的",
+              "pinyin": "bié de"
+            },
+            {
+              "hanzi": "新鲜",
+              "pinyin": "xīnxiān"
+            },
+            {
+              "hanzi": "零钱",
+              "pinyin": "língqián"
+            },
+            {
+              "hanzi": "东西",
+              "pinyin": "dōngxi"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "一共",
+          "answerPinyin": "yígòng",
+          "acceptedInputs": [
+            "一共",
+            "yígòng",
+            "yigong"
+          ],
+          "options": [
+            {
+              "hanzi": "一共",
+              "pinyin": "yígòng"
+            },
+            {
+              "hanzi": "还是",
+              "pinyin": "háishi"
+            },
+            {
+              "hanzi": "怎么",
+              "pinyin": "zěnme"
+            },
+            {
+              "hanzi": "再",
+              "pinyin": "zài"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "别的",
+          "pinyin": "bié de"
+        },
+        {
+          "hanzi": "新鲜",
+          "pinyin": "xīnxiān"
+        },
+        {
+          "hanzi": "零钱",
+          "pinyin": "língqián"
+        },
+        {
+          "hanzi": "东西",
+          "pinyin": "dōngxi"
+        }
+      ],
+      "answerHanzi": "别的",
+      "answerPinyin": "bié de",
+      "acceptedInputs": [
+        "别的",
+        "bié de",
+        "bie de",
+        "biede"
+      ],
+      "translationVi": "Còn muốn thứ khác không? — Không cần nữa, tổng cộng bao nhiêu tiền?",
+      "noteVi": "一共 + 多少钱: tổng cộng bao nhiêu tiền."
+    },
+    {
+      "id": "l12-s5",
+      "contextVi": "Tôi mua hai cây bút chì, một cây bút bi và một chiếc xe đạp (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi"
+        },
+        {
+          "hanzi": "两",
+          "pinyin": "liǎng"
+        },
+        {
+          "hanzi": "支",
+          "pinyin": "zhī",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "铅笔",
+          "pinyin": "qiānbǐ"
+        },
+        {
+          "hanzi": "、",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "支",
+          "pinyin": "zhī"
+        },
+        {
+          "hanzi": "圆珠笔",
+          "pinyin": "yuánzhūbǐ",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "还",
+          "pinyin": "hái"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "辆",
+          "pinyin": "liàng",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "自行车",
+          "pinyin": "zìxíngchē"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "支",
+          "answerPinyin": "zhī",
+          "acceptedInputs": [
+            "支",
+            "zhī",
+            "zhi"
+          ],
+          "options": [
+            {
+              "hanzi": "支",
+              "pinyin": "zhī"
+            },
+            {
+              "hanzi": "辆",
+              "pinyin": "liàng"
+            },
+            {
+              "hanzi": "听",
+              "pinyin": "tīng"
+            },
+            {
+              "hanzi": "斤",
+              "pinyin": "jīn"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "圆珠笔",
+          "answerPinyin": "yuánzhūbǐ",
+          "acceptedInputs": [
+            "圆珠笔",
+            "yuánzhūbǐ",
+            "yuanzhubi"
+          ],
+          "options": [
+            {
+              "hanzi": "圆珠笔",
+              "pinyin": "yuánzhūbǐ"
+            },
+            {
+              "hanzi": "西红柿",
+              "pinyin": "xīhóngshì"
+            },
+            {
+              "hanzi": "苹果",
+              "pinyin": "píngguǒ"
+            },
+            {
+              "hanzi": "橘子",
+              "pinyin": "júzi"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "辆",
+          "answerPinyin": "liàng",
+          "acceptedInputs": [
+            "辆",
+            "liàng",
+            "liang"
+          ],
+          "options": [
+            {
+              "hanzi": "辆",
+              "pinyin": "liàng"
+            },
+            {
+              "hanzi": "支",
+              "pinyin": "zhī"
+            },
+            {
+              "hanzi": "斤",
+              "pinyin": "jīn"
+            },
+            {
+              "hanzi": "样",
+              "pinyin": "yàng"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "支",
+          "pinyin": "zhī"
+        },
+        {
+          "hanzi": "辆",
+          "pinyin": "liàng"
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng"
+        },
+        {
+          "hanzi": "斤",
+          "pinyin": "jīn"
+        }
+      ],
+      "answerHanzi": "支",
+      "answerPinyin": "zhī",
+      "acceptedInputs": [
+        "支",
+        "zhī",
+        "zhi"
+      ],
+      "translationVi": "Tôi mua hai cây bút chì, một cây bút bi, còn mua một chiếc xe đạp.",
+      "noteVi": "Lượng từ: 支 (bút), 辆 (xe cộ)."
+    },
+    {
+      "id": "l12-s6",
+      "contextVi": "Đưa bạn tiền, trả lại tôi 5 tệ tiền lẻ (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "钱",
+          "pinyin": "qián"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài"
+        },
+        {
+          "hanzi": "零钱",
+          "pinyin": "língqián"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "给",
+          "answerPinyin": "gěi",
+          "acceptedInputs": [
+            "给",
+            "gěi",
+            "gei"
+          ],
+          "options": [
+            {
+              "hanzi": "给",
+              "pinyin": "gěi"
+            },
+            {
+              "hanzi": "卖",
+              "pinyin": "mài"
+            },
+            {
+              "hanzi": "尝",
+              "pinyin": "cháng"
+            },
+            {
+              "hanzi": "摘",
+              "pinyin": "zhāi"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "找",
+          "answerPinyin": "zhǎo",
+          "acceptedInputs": [
+            "找",
+            "zhǎo",
+            "zhao"
+          ],
+          "options": [
+            {
+              "hanzi": "找",
+              "pinyin": "zhǎo"
+            },
+            {
+              "hanzi": "数",
+              "pinyin": "shǔ"
+            },
+            {
+              "hanzi": "买",
+              "pinyin": "mǎi"
+            },
+            {
+              "hanzi": "换",
+              "pinyin": "huàn"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "给",
+          "pinyin": "gěi"
+        },
+        {
+          "hanzi": "卖",
+          "pinyin": "mài"
+        },
+        {
+          "hanzi": "尝",
+          "pinyin": "cháng"
+        },
+        {
+          "hanzi": "摘",
+          "pinyin": "zhāi"
+        }
+      ],
+      "answerHanzi": "给",
+      "answerPinyin": "gěi",
+      "acceptedInputs": [
+        "给",
+        "gěi",
+        "gei"
+      ],
+      "translationVi": "Đưa bạn tiền, trả lại tôi 5 tệ tiền lẻ.",
+      "noteVi": "找钱 mang nghĩa thối lại tiền thừa."
+    }
+  ],
+  "matchingSets": [
+    {
+      "id": "l12-m1",
+      "title": "Lượt 1: Hoa quả & Mùi vị",
+      "pairs": [
+        {
+          "id": "p1",
+          "hanzi": "别的",
+          "pinyin": "bié de",
+          "meaningVi": "Cái khác, thứ khác"
+        },
+        {
+          "id": "p2",
+          "hanzi": "尝",
+          "pinyin": "cháng",
+          "meaningVi": "Nếm thử"
+        },
+        {
+          "id": "p3",
+          "hanzi": "东西",
+          "pinyin": "dōngxi",
+          "meaningVi": "Đồ đạc, đồ vật"
+        },
+        {
+          "id": "p4",
+          "hanzi": "短",
+          "pinyin": "duǎn",
+          "meaningVi": "Ngắn"
+        },
+        {
+          "id": "p5",
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "meaningVi": "Đưa cho, tặng cho"
+        }
+      ]
+    },
+    {
+      "id": "l12-m2",
+      "title": "Lượt 2: Mua sắm & Thanh toán",
+      "pairs": [
+        {
+          "id": "p6",
+          "hanzi": "还是",
+          "pinyin": "háishi",
+          "meaningVi": "Hay là (câu hỏi lựa chọn)"
+        },
+        {
+          "id": "p7",
+          "hanzi": "红",
+          "pinyin": "hóng",
+          "meaningVi": "Đỏ"
+        },
+        {
+          "id": "p8",
+          "hanzi": "斤",
+          "pinyin": "jīn",
+          "meaningVi": "Cân Trung Quốc (0,5 kg)"
+        },
+        {
+          "id": "p9",
+          "hanzi": "橘子",
+          "pinyin": "júzi",
+          "meaningVi": "Quả quýt"
+        },
+        {
+          "id": "p10",
+          "hanzi": "蓝",
+          "pinyin": "lán",
+          "meaningVi": "Xanh lam"
+        }
+      ]
+    }
+  ],
+  "speakingSentences": [
+    {
+      "id": "l12-sp1",
+      "segments": [
+        {
+          "hanzi": "请问",
+          "pinyin": "qǐngwèn"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ"
+        },
+        {
+          "hanzi": "怎么",
+          "pinyin": "zěnme"
+        },
+        {
+          "hanzi": "卖",
+          "pinyin": "mài"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "sān"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "斤",
+          "pinyin": "jīn"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Xin hỏi, táo bán thế nào? Ba tệ rưỡi một cân.",
+      "focusTipVi": "Phân biệt thanh 3 của 买 (mǎi - mua) và thanh 4 của 卖 (mài - bán)."
+    },
+    {
+      "id": "l12-sp2",
+      "segments": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "红",
+          "pinyin": "hóng"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "还是",
+          "pinyin": "háishi"
+        },
+        {
+          "hanzi": "蓝",
+          "pinyin": "lán"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Bạn muốn cái màu đỏ hay màu xanh lam?",
+      "focusTipVi": "Đọc rõ 还是 (háishi)."
+    },
+    {
+      "id": "l12-sp3",
+      "segments": [
+        {
+          "hanzi": "一共",
+          "pinyin": "yígòng"
+        },
+        {
+          "hanzi": "二",
+          "pinyin": "èr"
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "shí"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo"
+        },
+        {
+          "hanzi": "您",
+          "pinyin": "nín"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài"
+        },
+        {
+          "hanzi": "零钱",
+          "pinyin": "língqián"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Tổng cộng 25 tệ, gửi lại ngài 5 tệ tiền lẻ.",
+      "focusTipVi": "Đọc liền mạch 一共 (yígòng) và 零钱 (língqián)."
+    }
+  ],
+  "readingPassage": {
+    "title": "Đi mua hoa quả và nước giải khát (Hội thoại Bài 12)",
+    "type": "dialogue",
+    "lines": [
+      {
+        "speaker": "售货员",
+        "segments": [
+          {
+            "hanzi": "你好",
+            "pinyin": "nǐ hǎo"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào"
+          },
+          {
+            "hanzi": "买",
+            "pinyin": "mǎi"
+          },
+          {
+            "hanzi": "什么",
+            "pinyin": "shénme"
+          },
+          {
+            "hanzi": "东西",
+            "pinyin": "dōngxi"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "苹果",
+            "pinyin": "píngguǒ"
+          },
+          {
+            "hanzi": "和",
+            "pinyin": "hé"
+          },
+          {
+            "hanzi": "橘子",
+            "pinyin": "júzi"
+          },
+          {
+            "hanzi": "都",
+            "pinyin": "dōu"
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn"
+          },
+          {
+            "hanzi": "新鲜",
+            "pinyin": "xīnxiān"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Xin chào! Muốn mua đồ gì? Táo và quýt đều rất tươi!"
+      },
+      {
+        "speaker": "顾客",
+        "segments": [
+          {
+            "hanzi": "苹果",
+            "pinyin": "píngguǒ"
+          },
+          {
+            "hanzi": "怎么",
+            "pinyin": "zěnme"
+          },
+          {
+            "hanzi": "卖",
+            "pinyin": "mài"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "橘子",
+            "pinyin": "júzi"
+          },
+          {
+            "hanzi": "甜",
+            "pinyin": "tián"
+          },
+          {
+            "hanzi": "不",
+            "pinyin": "bù"
+          },
+          {
+            "hanzi": "甜",
+            "pinyin": "tián"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Táo bán thế nào? Quýt có ngọt không?"
+      },
+      {
+        "speaker": "售货员",
+        "segments": [
+          {
+            "hanzi": "苹果",
+            "pinyin": "píngguǒ"
+          },
+          {
+            "hanzi": "四",
+            "pinyin": "sì"
+          },
+          {
+            "hanzi": "块",
+            "pinyin": "kuài"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "斤",
+            "pinyin": "jīn"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "橘子",
+            "pinyin": "júzi"
+          },
+          {
+            "hanzi": "三",
+            "pinyin": "sān"
+          },
+          {
+            "hanzi": "块",
+            "pinyin": "kuài"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "斤",
+            "pinyin": "jīn"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ"
+          },
+          {
+            "hanzi": "尝",
+            "pinyin": "cháng"
+          },
+          {
+            "hanzi": "一下儿",
+            "pinyin": "yíxiàr"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "非常",
+            "pinyin": "fēicháng"
+          },
+          {
+            "hanzi": "甜",
+            "pinyin": "tián"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "不",
+            "pinyin": "bù"
+          },
+          {
+            "hanzi": "酸",
+            "pinyin": "suān"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Táo 4 tệ một cân, quýt 3 tệ một cân. Bạn nếm thử chút đi, vô cùng ngọt, không chua!"
+      },
+      {
+        "speaker": "顾客",
+        "segments": [
+          {
+            "hanzi": "好",
+            "pinyin": "hǎo"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào"
+          },
+          {
+            "hanzi": "两",
+            "pinyin": "liǎng"
+          },
+          {
+            "hanzi": "斤",
+            "pinyin": "jīn"
+          },
+          {
+            "hanzi": "苹果",
+            "pinyin": "píngguǒ"
+          },
+          {
+            "hanzi": "、",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "三",
+            "pinyin": "sān"
+          },
+          {
+            "hanzi": "斤",
+            "pinyin": "jīn"
+          },
+          {
+            "hanzi": "橘子",
+            "pinyin": "júzi"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "再",
+            "pinyin": "zài"
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào"
+          },
+          {
+            "hanzi": "两",
+            "pinyin": "liǎng"
+          },
+          {
+            "hanzi": "听",
+            "pinyin": "tīng"
+          },
+          {
+            "hanzi": "凉",
+            "pinyin": "liáng"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "啤酒",
+            "pinyin": "píjiǔ"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Được, tôi lấy 2 cân táo, 3 cân quýt, thêm 2 lon bia lạnh nữa."
+      },
+      {
+        "speaker": "售货员",
+        "segments": [
+          {
+            "hanzi": "还",
+            "pinyin": "hái"
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào"
+          },
+          {
+            "hanzi": "别的",
+            "pinyin": "bié de"
+          },
+          {
+            "hanzi": "吗",
+            "pinyin": "ma"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "一共",
+            "pinyin": "yígòng"
+          },
+          {
+            "hanzi": "二",
+            "pinyin": "èr"
+          },
+          {
+            "hanzi": "十",
+            "pinyin": "shí"
+          },
+          {
+            "hanzi": "五",
+            "pinyin": "wǔ"
+          },
+          {
+            "hanzi": "块",
+            "pinyin": "kuài"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "给",
+            "pinyin": "gěi"
+          },
+          {
+            "hanzi": "您",
+            "pinyin": "nín"
+          },
+          {
+            "hanzi": "找",
+            "pinyin": "zhǎo"
+          },
+          {
+            "hanzi": "五",
+            "pinyin": "wǔ"
+          },
+          {
+            "hanzi": "块",
+            "pinyin": "kuài"
+          },
+          {
+            "hanzi": "零钱",
+            "pinyin": "língqián"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Còn lấy gì khác không? Tổng cộng 25 tệ. Gửi lại ngài 5 tệ tiền lẻ."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l12-r1",
+        "question": "Giá của 1 cân táo và 1 cân quýt là bao nhiêu?",
+        "options": [
+          "Táo 4 tệ/cân, quýt 3 tệ/cân",
+          "Táo 3 tệ/cân, quýt 4 tệ/cân",
+          "Cả hai đều 5 tệ/cân",
+          "Táo 2 tệ/cân, quýt 3 tệ/cân"
+        ],
+        "answer": "Táo 4 tệ/cân, quýt 3 tệ/cân",
+        "explanation": "Nhân viên nói: 苹果四块一斤，橘子三块一斤。"
+      },
+      {
+        "id": "l12-r2",
+        "question": "Khách hàng mua thêm loại đồ uống nào?",
+        "options": [
+          "2 lon bia lạnh (两听凉的啤酒)",
+          "3 chai nước khoáng nóng",
+          "2 cốc cà phê",
+          "1 chai sữa bò"
+        ],
+        "answer": "2 lon bia lạnh (两听凉的啤酒)",
+        "explanation": "Khách nói: 再要两听凉的啤酒。"
+      },
+      {
+        "id": "l12-r3",
+        "question": "Tổng số tiền phải trả là bao nhiêu?",
+        "options": [
+          "25 tệ (二十五块)",
+          "30 tệ",
+          "5 tệ",
+          "17 tệ"
+        ],
+        "answer": "25 tệ (二十五块)",
+        "explanation": "Câu cuối: 一共二十五块。"
+      }
+    ]
+  }
+}

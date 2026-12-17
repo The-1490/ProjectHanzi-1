@@ -1,16 +1,30 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { ArrowRight, CheckCircle2, RotateCcw, Shuffle, Volume2, XCircle } from 'lucide-react';
-import type { QuizDirection, QuizQuestion, VocabEntry } from '../../types/hanzi';
+import type { AnswerOrderMode, QuizDirection, QuizQuestion, VocabEntry } from '../../types/hanzi';
+import { orderOptions } from '../../utils/optionsOrder';
 import { isChineseSpeechSupported, speakChinese } from '../../utils/speech';
 
 interface VocabQuizModuleProps {
   lessonNumber: number;
   curatedQuestions: QuizQuestion[];
   lessonVocab: VocabEntry[];
+  answerOrderMode: AnswerOrderMode;
+  onChangeAnswerOrderMode: (mode: AnswerOrderMode) => void;
   onComplete?: (correct: number, total: number) => void;
 }
 
-function buildRandomQuiz(lessonVocab: VocabEntry[], count = 10): QuizQuestion[] {
+function applyOptionOrder(list: QuizQuestion[], mode: AnswerOrderMode): QuizQuestion[] {
+  return list.map((q) => ({
+    ...q,
+    options: orderOptions(q.options, (opt) => opt === q.answer, mode),
+  }));
+}
+
+function buildRandomQuiz(
+  lessonVocab: VocabEntry[],
+  mode: AnswerOrderMode,
+  count = 10
+): QuizQuestion[] {
   const pool = [...lessonVocab];
   for (let i = pool.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -30,45 +44,47 @@ function buildRandomQuiz(lessonVocab: VocabEntry[], count = 10): QuizQuestion[] 
       .filter((w) => w.id !== word.id)
       .sort(() => Math.random() - 0.5)
       .slice(0, 3);
+    const cleanW = word.hanzi.replace(/（.*?）/g, '').trim();
 
-    let prompt = word.hanzi;
+    let prompt = cleanW;
     let promptSub = 'Chọn phiên âm Pinyin đúng cho chữ Hán';
     let answer = word.pinyin;
-    let options: string[] = [];
+    let rawOptions: string[] = [];
 
     if (direction === 'hanzi-to-pinyin') {
-      prompt = word.hanzi;
+      prompt = cleanW;
       promptSub = 'Chọn phiên âm Pinyin đúng cho chữ Hán';
       answer = word.pinyin;
-      options = [word.pinyin, ...distractors.map((d) => d.pinyin)];
+      rawOptions = [word.pinyin, ...distractors.map((d) => d.pinyin)];
     } else if (direction === 'hanzi-to-meaning') {
-      prompt = word.hanzi;
+      prompt = cleanW;
       promptSub = 'Chọn nghĩa tiếng Việt đúng';
       answer = word.meaningVi;
-      options = [word.meaningVi, ...distractors.map((d) => d.meaningVi)];
+      rawOptions = [word.meaningVi, ...distractors.map((d) => d.meaningVi)];
     } else if (direction === 'meaning-to-hanzi') {
       prompt = word.meaningVi;
       promptSub = 'Chọn chữ Hán tương ứng';
-      answer = word.hanzi;
-      options = [word.hanzi, ...distractors.map((d) => d.hanzi)];
+      answer = cleanW;
+      rawOptions = [cleanW, ...distractors.map((d) => d.hanzi.replace(/（.*?）/g, '').trim())];
     } else {
       prompt = word.pinyin;
       promptSub = 'Chọn chữ Hán khớp với phiên âm Pinyin';
-      answer = word.hanzi;
-      options = [word.hanzi, ...distractors.map((d) => d.hanzi)];
+      answer = cleanW;
+      rawOptions = [cleanW, ...distractors.map((d) => d.hanzi.replace(/（.*?）/g, '').trim())];
     }
 
-    const uniqueOptions = Array.from(new Set(options)).sort(() => Math.random() - 0.5);
+    const uniqueOptions = Array.from(new Set(rawOptions));
+    const ordered = orderOptions(uniqueOptions, (opt) => opt === answer, mode);
 
     return {
-      id: `rand-${word.id}-${idx}`,
+      id: `rand-${word.id}-${idx}-${Math.random().toString(36).slice(2, 5)}`,
       direction,
       prompt,
       promptSub,
-      options: uniqueOptions,
+      options: ordered,
       answer,
       meaningVi: word.meaningVi,
-      hanzi: word.hanzi,
+      hanzi: cleanW,
       pinyin: word.pinyin,
     };
   });
@@ -78,10 +94,14 @@ export function VocabQuizModule({
   lessonNumber,
   curatedQuestions,
   lessonVocab,
+  answerOrderMode,
+  onChangeAnswerOrderMode,
   onComplete,
 }: VocabQuizModuleProps) {
   const [sourceMode, setSourceMode] = useState<'curated' | 'random'>('curated');
-  const [questions, setQuestions] = useState<QuizQuestion[]>(curatedQuestions);
+  const [questions, setQuestions] = useState<QuizQuestion[]>(() =>
+    applyOptionOrder(curatedQuestions, answerOrderMode)
+  );
   const [currentIdx, setCurrentIdx] = useState(0);
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -89,32 +109,40 @@ export function VocabQuizModule({
 
   const speechAvailable = useMemo(() => isChineseSpeechSupported(), []);
 
+  const startCurated = useCallback(
+    (orderMode = answerOrderMode) => {
+      setSourceMode('curated');
+      setQuestions(applyOptionOrder(curatedQuestions, orderMode));
+      setCurrentIdx(0);
+      setSelectedOption(null);
+      setAnswers({});
+      setFinished(false);
+    },
+    [curatedQuestions, answerOrderMode]
+  );
+
+  const startRandom = useCallback(
+    (orderMode = answerOrderMode) => {
+      setSourceMode('random');
+      setQuestions(
+        buildRandomQuiz(lessonVocab, orderMode, Math.min(10, lessonVocab.length))
+      );
+      setCurrentIdx(0);
+      setSelectedOption(null);
+      setAnswers({});
+      setFinished(false);
+    },
+    [lessonVocab, answerOrderMode]
+  );
+
   useEffect(() => {
     setSourceMode('curated');
-    setQuestions(curatedQuestions);
+    setQuestions(applyOptionOrder(curatedQuestions, answerOrderMode));
     setCurrentIdx(0);
     setSelectedOption(null);
     setAnswers({});
     setFinished(false);
-  }, [lessonNumber, curatedQuestions]);
-
-  const startCurated = () => {
-    setSourceMode('curated');
-    setQuestions(curatedQuestions);
-    setCurrentIdx(0);
-    setSelectedOption(null);
-    setAnswers({});
-    setFinished(false);
-  };
-
-  const startRandom = () => {
-    setSourceMode('random');
-    setQuestions(buildRandomQuiz(lessonVocab, Math.min(10, lessonVocab.length)));
-    setCurrentIdx(0);
-    setSelectedOption(null);
-    setAnswers({});
-    setFinished(false);
-  };
+  }, [lessonNumber, curatedQuestions, answerOrderMode]);
 
   const currentQ = questions[currentIdx];
 
@@ -145,7 +173,7 @@ export function VocabQuizModule({
   const retryMissed = () => {
     const missed = questions.filter((q) => answers[q.id] !== q.answer);
     if (missed.length === 0) return;
-    setQuestions(missed);
+    setQuestions(applyOptionOrder(missed, answerOrderMode));
     setCurrentIdx(0);
     setSelectedOption(null);
     setAnswers({});
@@ -161,30 +189,57 @@ export function VocabQuizModule({
     <div className="space-y-6">
       {/* Mode bar */}
       <div className="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-[#E7E5E4]">
-        <div className="flex items-center gap-1 p-1 bg-[#F5F5F4] rounded-lg">
-          <button
-            type="button"
-            onClick={startCurated}
-            className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-              sourceMode === 'curated'
-                ? 'bg-white text-[#1C1917] shadow-xs'
-                : 'text-[#57534E] hover:text-[#1C1917]'
-            }`}
-          >
-            Bộ câu chuẩn ({curatedQuestions.length} câu)
-          </button>
-          <button
-            type="button"
-            onClick={startRandom}
-            className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-              sourceMode === 'random'
-                ? 'bg-white text-[#1C1917] shadow-xs'
-                : 'text-[#57534E] hover:text-[#1C1917]'
-            }`}
-          >
-            <Shuffle className="w-3.5 h-3.5" aria-hidden="true" />
-            Luyện đề ngẫu nhiên
-          </button>
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="flex items-center gap-1 p-1 bg-[#F5F5F4] rounded-lg">
+            <button
+              type="button"
+              onClick={() => startCurated()}
+              className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                sourceMode === 'curated'
+                  ? 'bg-white text-[#1C1917] shadow-xs'
+                  : 'text-[#57534E] hover:text-[#1C1917]'
+              }`}
+            >
+              Bộ câu chuẩn ({curatedQuestions.length} câu)
+            </button>
+            <button
+              type="button"
+              onClick={() => startRandom()}
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                sourceMode === 'random'
+                  ? 'bg-white text-[#1C1917] shadow-xs'
+                  : 'text-[#57534E] hover:text-[#1C1917]'
+              }`}
+            >
+              <Shuffle className="w-3.5 h-3.5" aria-hidden="true" />
+              Đề ngẫu nhiên
+            </button>
+          </div>
+
+          <div className="flex items-center gap-1 p-1 bg-[#F5F5F4] rounded-lg">
+            <button
+              type="button"
+              onClick={() => onChangeAnswerOrderMode('shuffle')}
+              className={`px-2.5 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                answerOrderMode === 'shuffle'
+                  ? 'bg-white text-[#1C1917] shadow-xs'
+                  : 'text-[#57534E] hover:text-[#1C1917]'
+              }`}
+            >
+              Đáp án A–D ngẫu nhiên
+            </button>
+            <button
+              type="button"
+              onClick={() => onChangeAnswerOrderMode('default-a')}
+              className={`px-2.5 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                answerOrderMode === 'default-a'
+                  ? 'bg-white text-[#1C1917] shadow-xs'
+                  : 'text-[#57534E] hover:text-[#1C1917]'
+              }`}
+            >
+              Mặc định câu A
+            </button>
+          </div>
         </div>
 
         <div className="text-sm text-[#57534E] tabular-nums">
@@ -276,7 +331,7 @@ export function VocabQuizModule({
             )}
             <button
               type="button"
-              onClick={startRandom}
+              onClick={() => startRandom()}
               className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-[#1C1917] bg-white border border-[#D6D3D1] hover:bg-[#F5F5F4] rounded-lg transition-colors cursor-pointer whitespace-nowrap"
             >
               <Shuffle className="w-4 h-4" aria-hidden="true" />
@@ -284,7 +339,7 @@ export function VocabQuizModule({
             </button>
             <button
               type="button"
-              onClick={startCurated}
+              onClick={() => startCurated()}
               className="px-4 py-2.5 text-sm font-medium text-[#57534E] hover:text-[#1C1917] transition-colors cursor-pointer whitespace-nowrap"
             >
               Làm lại bộ chuẩn
@@ -338,7 +393,7 @@ export function VocabQuizModule({
 
               return (
                 <button
-                  key={opt}
+                  key={`${currentQ.id}-${opt}`}
                   type="button"
                   disabled={revealed}
                   onClick={() => handleSelect(opt)}

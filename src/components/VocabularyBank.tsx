@@ -16,16 +16,29 @@ export function VocabularyBank({
   vocabulary,
   activeLessonNumber,
 }: VocabularyBankProps) {
-  const [lessonFilter, setLessonFilter] = useState<string>('trial');
+  const [lessonFilter, setLessonFilter] = useState<string>('active');
   const [searchQuery, setSearchQuery] = useState('');
 
   const speechAvailable = useMemo(() => isChineseSpeechSupported(), []);
 
+  const availableLessons = useMemo(() => {
+    const nums = new Set<number>();
+    for (const item of vocabulary) {
+      for (const l of item.lessons) nums.add(l);
+    }
+    return Array.from(nums).sort((a, b) => a - b);
+  }, [vocabulary]);
+
+  const activeLessonCount = useMemo(
+    () => vocabulary.filter((w) => w.lessons.includes(activeLessonNumber)).length,
+    [vocabulary, activeLessonNumber]
+  );
+
   const filtered = useMemo(() => {
     const q = normalizeAnswerInput(searchQuery);
     return vocabulary.filter((item) => {
-      if (lessonFilter === 'trial') {
-        if (!item.lessons.some((l) => l >= 1 && l <= 5)) return false;
+      if (lessonFilter === 'active') {
+        if (!item.lessons.includes(activeLessonNumber)) return false;
       } else if (lessonFilter !== 'all') {
         const target = Number(lessonFilter);
         if (!item.lessons.includes(target)) return false;
@@ -38,33 +51,19 @@ export function VocabularyBank({
         normalizeAnswerInput(item.meaningVi).includes(q)
       );
     });
-  }, [vocabulary, lessonFilter, searchQuery]);
+  }, [vocabulary, lessonFilter, activeLessonNumber, searchQuery]);
 
-  const filterButtons = [
-    { id: 'trial', label: 'Bài 1–5 (102 từ)' },
-    { id: String(activeLessonNumber), label: `Bài ${activeLessonNumber} đang học` },
-    { id: '1', label: 'Bài 1' },
-    { id: '2', label: 'Bài 2' },
-    { id: '3', label: 'Bài 3' },
-    { id: '4', label: 'Bài 4' },
-    { id: '5', label: 'Bài 5' },
-    { id: 'all', label: `Toàn bộ (${vocabulary.length})` },
-  ];
-
-  // Deduplicate activeLessonNumber button if it is already 1..5
-  const uniqueButtons = filterButtons.filter(
-    (btn, idx, arr) => arr.findIndex((b) => b.id === btn.id) === idx
-  );
+  const isSpecificLesson = lessonFilter !== 'active' && lessonFilter !== 'all';
 
   return (
     <section id="vocab" className="pt-14 border-t border-[#E7E5E4]">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#1C1917]">
-            Bảng từ vựng giáo trình
+            Bảng từ vựng giáo trình (Bài 1–15)
           </h2>
           <p className="mt-1.5 text-sm text-[#57534E]">
-            Toàn bộ từ vựng dùng trong các câu hỏi đều được đối chiếu nghiêm ngặt từ bảng này.
+            Toàn bộ từ vựng dùng trong các câu hỏi, bài đọc và luyện nói đều được đối chiếu nghiêm ngặt từ bảng {vocabulary.length} từ này.
           </p>
         </div>
         <p className="text-sm text-[#57534E] tabular-nums">
@@ -74,21 +73,51 @@ export function VocabularyBank({
 
       {/* Filter & Search controls */}
       <div className="mt-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-        <div className="flex flex-wrap items-center gap-1 p-1 bg-[#F5F5F4] rounded-lg">
-          {uniqueButtons.map((btn) => (
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="inline-flex items-center gap-1 p-1 bg-[#F5F5F4] rounded-lg">
             <button
-              key={btn.id}
               type="button"
-              onClick={() => setLessonFilter(btn.id)}
+              onClick={() => setLessonFilter('active')}
               className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                lessonFilter === btn.id
+                lessonFilter === 'active'
                   ? 'bg-white text-[#1C1917] shadow-xs'
                   : 'text-[#57534E] hover:text-[#1C1917]'
               }`}
             >
-              {btn.label}
+              Bài {activeLessonNumber} đang học ({activeLessonCount})
             </button>
-          ))}
+            <button
+              type="button"
+              onClick={() => setLessonFilter('all')}
+              className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                lessonFilter === 'all'
+                  ? 'bg-white text-[#1C1917] shadow-xs'
+                  : 'text-[#57534E] hover:text-[#1C1917]'
+              }`}
+            >
+              Toàn bộ ({vocabulary.length})
+            </button>
+          </div>
+
+          <select
+            value={isSpecificLesson ? lessonFilter : ''}
+            onChange={(e) => {
+              if (e.target.value) setLessonFilter(e.target.value);
+            }}
+            aria-label="Lọc từ vựng theo bài học"
+            className={`px-3 py-2 text-xs font-medium rounded-lg border transition-colors cursor-pointer focus:outline-none focus:border-[#B91C1C] ${
+              isSpecificLesson
+                ? 'bg-white border-[#B91C1C] text-[#1C1917]'
+                : 'bg-white border-[#D6D3D1] text-[#57534E]'
+            }`}
+          >
+            <option value="">Chọn nhanh từng bài (1–{availableLessons[availableLessons.length - 1] ?? 15})...</option>
+            {availableLessons.map((num) => (
+              <option key={num} value={String(num)}>
+                Bài {num} ({vocabulary.filter((w) => w.lessons.includes(num)).length} từ)
+              </option>
+            ))}
+          </select>
         </div>
 
         <div className="relative w-full lg:w-80">

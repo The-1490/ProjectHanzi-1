@@ -1,15 +1,19 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   BookOpen,
+  BookOpenText,
   CheckCircle2,
   ClipboardCheck,
   FileText,
+  Headphones,
   Layers,
   Link2,
   ListChecks,
   Lock,
+  Mic,
 } from 'lucide-react';
 import type {
+  AnswerOrderMode,
   LessonData,
   LessonSessionSummary,
   ManifestData,
@@ -22,15 +26,29 @@ import {
   loadManifest,
   loadVocabulary,
 } from './services/dataProvider';
-import { preloadAudioIndex } from './utils/speech';
+import { preloadAudioIndex, stopChineseSpeech } from './utils/speech';
 import { activeProgressAdapter } from './services/progressAdapter';
 import { FlashcardDeck } from './components/practice/FlashcardDeck';
 import { VocabQuizModule } from './components/practice/VocabQuizModule';
+import { AudioHanziModule } from './components/practice/AudioHanziModule';
 import { SentenceCompletionModule } from './components/practice/SentenceCompletionModule';
 import { WordMatchingModule } from './components/practice/WordMatchingModule';
+import { SpeakingWritingModule } from './components/practice/SpeakingWritingModule';
+import { ReadingComprehensionModule } from './components/practice/ReadingComprehensionModule';
 import { LessonExamModule } from './components/practice/LessonExamModule';
 import { VocabularyBank } from './components/VocabularyBank';
 import { DataExtensibilityPanel } from './components/DataExtensibilityPanel';
+
+const MODE_LABELS_VI: Record<PracticeMode, string> = {
+  flashcards: 'Flashcard',
+  quiz: 'Trắc nghiệm',
+  'audio-hanzi': 'Chọn Hán tự',
+  sentence: 'Hoàn chỉnh câu',
+  matching: 'Nối từ',
+  'speaking-writing': 'Nói & Viết',
+  reading: 'Đọc hiểu',
+  exam: 'Đề tổng hợp',
+};
 
 export default function App() {
   const [dataBaseUrl, setDataBaseUrl] = useState<string>(() => getDefaultDataBaseUrl());
@@ -41,6 +59,7 @@ export default function App() {
 
   const [activeLessonId, setActiveLessonId] = useState<string>('lesson-01');
   const [activeMode, setActiveMode] = useState<PracticeMode>('flashcards');
+  const [answerOrderMode, setAnswerOrderMode] = useState<AnswerOrderMode>('shuffle');
   const [showPlannedLessons, setShowPlannedLessons] = useState(false);
 
   const [masteredByLesson, setMasteredByLesson] = useState<Record<number, string[]>>({});
@@ -89,6 +108,7 @@ export default function App() {
 
   const selectLesson = useCallback(
     async (lessonId: string) => {
+      stopChineseSpeech();
       setActiveLessonId(lessonId);
       if (customLessons[lessonId] || lessonsCache[lessonId] || !manifest) return;
       const meta = manifest.lessons.find((l) => l.id === lessonId);
@@ -169,8 +189,11 @@ export default function App() {
   const practiceTabs: { id: PracticeMode; label: string; icon: typeof Layers }[] = [
     { id: 'flashcards', label: 'Flashcard', icon: Layers },
     { id: 'quiz', label: 'Trắc nghiệm', icon: ListChecks },
+    { id: 'audio-hanzi', label: 'Chọn Hán tự - Phát âm', icon: Headphones },
     { id: 'sentence', label: 'Hoàn chỉnh câu', icon: FileText },
-    { id: 'matching', label: 'Nối từ Hán tự', icon: Link2 },
+    { id: 'matching', label: 'Nối từ', icon: Link2 },
+    { id: 'speaking-writing', label: 'Nói & Viết từ khóa', icon: Mic },
+    { id: 'reading', label: 'Đọc hiểu', icon: BookOpenText },
     { id: 'exam', label: 'Đề tổng hợp', icon: ClipboardCheck },
   ];
 
@@ -178,8 +201,9 @@ export default function App() {
   const activeTotalQuestions = activeLesson
     ? activeLesson.quizQuestions.length +
       activeLesson.sentenceQuestions.length +
-      activeLesson.matchingSets.length
-    : 16;
+      activeLesson.matchingSets.length +
+      (activeLesson.readingPassage?.questions.length ?? 0)
+    : 19;
 
   return (
     <div id="top" className="min-h-screen flex flex-col bg-[#FAFAF9] text-[#1C1917]">
@@ -246,10 +270,10 @@ export default function App() {
               Giáo trình Luyện nói tiếng Trung Quốc cấp tốc — Tập 1
             </p>
             <h1 className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-[#1C1917] [text-wrap:balance]">
-              Luyện tập Hán tự, Pinyin &amp; Hoàn chỉnh câu (Bài 1–5)
+              Luyện tập Hán tự, Phát âm, Đọc hiểu &amp; Hoàn chỉnh câu (Bài 1–15)
             </h1>
             <p className="mt-3 text-base text-[#57534E] leading-relaxed">
-              Bản dùng thử tương tác cho 5 bài học đầu tiên với thẻ ghi nhớ, trắc nghiệm từ vựng, điền câu có chú thích Pinyin và nối từ Hán tự. Mọi từ ngữ trong câu đều trích từ bảng từ vựng chuẩn.
+              Trọn bộ 15 bài học tương tác với Flashcard, trắc nghiệm đảo đáp án, chọn Hán tự theo phát âm, điền câu nhiều chỗ trống, nối từ, luyện nói cả câu — viết từ khóa và đọc hiểu văn bản theo bảng từ vựng chuẩn.
             </p>
           </div>
 
@@ -259,7 +283,7 @@ export default function App() {
             </span>
             <span aria-hidden="true">·</span>
             <span>
-              <strong className="text-[#1C1917]">102</strong> từ vựng Bài 1–5
+              <strong className="text-[#1C1917]">{vocabulary.length || 432}</strong> từ vựng chuẩn
             </span>
             <span aria-hidden="true">·</span>
             <span>
@@ -293,10 +317,12 @@ export default function App() {
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <h2 className="text-sm font-semibold text-[#1C1917]">Danh sách bài học</h2>
-                  <span className="text-xs text-[#78716C] tabular-nums">Bài 1–5</span>
+                  <span className="text-xs text-[#78716C] tabular-nums">
+                    Bài 1–{readyLessons.length || 15}
+                  </span>
                 </div>
 
-                <div className="space-y-2">
+                <div className="space-y-2 max-h-[560px] overflow-y-auto pr-1">
                   {readyLessons.map((item) => {
                     const isActive = item.id === activeLessonId;
                     const masteredCount = (masteredByLesson[item.lessonNumber] ?? []).length;
@@ -305,7 +331,7 @@ export default function App() {
                         key={item.id}
                         type="button"
                         onClick={() => selectLesson(item.id)}
-                        className={`w-full text-left px-4 py-3.5 rounded-xl border transition-colors cursor-pointer ${
+                        className={`w-full text-left px-3.5 py-3 rounded-xl border transition-colors cursor-pointer ${
                           isActive
                             ? 'bg-white border-[#B91C1C] ring-1 ring-[#B91C1C]/20'
                             : 'bg-white border-[#E7E5E4] hover:border-[#A8A29E]'
@@ -313,17 +339,17 @@ export default function App() {
                       >
                         <div className="flex items-center justify-between gap-2">
                           <span
-                            className={`text-sm font-semibold ${
+                            className={`text-sm font-semibold leading-snug ${
                               isActive ? 'text-[#B91C1C]' : 'text-[#1C1917]'
                             }`}
                           >
                             {item.title}
                           </span>
                         </div>
-                        <p className="mt-1 text-xs text-[#57534E] line-clamp-2">
+                        <p className="mt-0.5 text-xs text-[#57534E] line-clamp-1">
                           {item.subtitle}
                         </p>
-                        <div className="mt-2 text-xs text-[#78716C] tabular-nums flex items-center gap-2">
+                        <div className="mt-1.5 text-xs text-[#78716C] tabular-nums flex items-center gap-2">
                           <span>{item.wordCount} từ</span>
                           <span aria-hidden="true">·</span>
                           <span>{item.questionCount} câu</span>
@@ -346,13 +372,14 @@ export default function App() {
                     const qCount =
                       lesson.quizQuestions.length +
                       lesson.sentenceQuestions.length +
-                      lesson.matchingSets.length;
+                      lesson.matchingSets.length +
+                      (lesson.readingPassage?.questions.length ?? 0);
                     return (
                       <button
                         key={lesson.id}
                         type="button"
                         onClick={() => selectLesson(lesson.id)}
-                        className={`w-full text-left px-4 py-3.5 rounded-xl border transition-colors cursor-pointer ${
+                        className={`w-full text-left px-3.5 py-3 rounded-xl border transition-colors cursor-pointer ${
                           isActive
                             ? 'bg-white border-[#B91C1C] ring-1 ring-[#B91C1C]/20'
                             : 'bg-white border-[#E7E5E4] hover:border-[#A8A29E]'
@@ -421,7 +448,7 @@ export default function App() {
                       >
                         <span className="inline-flex items-center gap-1.5 truncate">
                           <CheckCircle2 className="w-3.5 h-3.5 text-[#047857] shrink-0" aria-hidden="true" />
-                          {s.lessonId.replace('lesson-0', 'Bài ')} · {s.mode}
+                          {s.lessonId.replace(/^lesson-0?/, 'Bài ')} · {MODE_LABELS_VI[s.mode] ?? s.mode}
                         </span>
                         <span className="font-medium text-[#1C1917] shrink-0">
                           {s.correct}/{s.total}
@@ -457,7 +484,7 @@ export default function App() {
                       <div
                         role="tablist"
                         aria-label="Chế độ luyện tập"
-                        className="mt-5 inline-flex flex-wrap items-center gap-1 p-1 bg-[#EFECE8] rounded-lg"
+                        className="mt-5 flex flex-wrap items-center gap-1 p-1 bg-[#EFECE8] rounded-lg"
                       >
                         {practiceTabs.map((tab) => {
                           const Icon = tab.icon;
@@ -468,14 +495,17 @@ export default function App() {
                               type="button"
                               role="tab"
                               aria-selected={active}
-                              onClick={() => setActiveMode(tab.id)}
-                              className={`inline-flex items-center gap-2 px-3.5 py-2 text-xs sm:text-sm font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                              onClick={() => {
+                                stopChineseSpeech();
+                                setActiveMode(tab.id);
+                              }}
+                              className={`inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                                 active
                                   ? 'bg-white text-[#1C1917] shadow-xs'
                                   : 'text-[#57534E] hover:text-[#1C1917]'
                               }`}
                             >
-                              <Icon className="w-4 h-4" aria-hidden="true" />
+                              <Icon className="w-3.5 h-3.5" aria-hidden="true" />
                               {tab.label}
                             </button>
                           );
@@ -499,7 +529,19 @@ export default function App() {
                           lessonNumber={activeLesson.lessonNumber}
                           curatedQuestions={activeLesson.quizQuestions}
                           lessonVocab={activeLessonVocab}
+                          answerOrderMode={answerOrderMode}
+                          onChangeAnswerOrderMode={setAnswerOrderMode}
                           onComplete={(c, t) => handleRecordSummary('quiz', c, t)}
+                        />
+                      )}
+
+                      {activeMode === 'audio-hanzi' && (
+                        <AudioHanziModule
+                          lessonNumber={activeLesson.lessonNumber}
+                          lessonVocab={activeLessonVocab}
+                          answerOrderMode={answerOrderMode}
+                          onChangeAnswerOrderMode={setAnswerOrderMode}
+                          onComplete={(c, t) => handleRecordSummary('audio-hanzi', c, t)}
                         />
                       )}
 
@@ -507,6 +549,8 @@ export default function App() {
                         <SentenceCompletionModule
                           lessonNumber={activeLesson.lessonNumber}
                           questions={activeLesson.sentenceQuestions}
+                          answerOrderMode={answerOrderMode}
+                          onChangeAnswerOrderMode={setAnswerOrderMode}
                           onComplete={(c, t) => handleRecordSummary('sentence', c, t)}
                         />
                       )}
@@ -520,9 +564,35 @@ export default function App() {
                         />
                       )}
 
+                      {activeMode === 'speaking-writing' && (
+                        <SpeakingWritingModule
+                          lessonNumber={activeLesson.lessonNumber}
+                          speakingSentences={activeLesson.speakingSentences ?? []}
+                          lessonVocab={activeLessonVocab}
+                        />
+                      )}
+
+                      {activeMode === 'reading' && activeLesson.readingPassage && (
+                        <ReadingComprehensionModule
+                          lessonNumber={activeLesson.lessonNumber}
+                          passage={activeLesson.readingPassage}
+                          answerOrderMode={answerOrderMode}
+                          onChangeAnswerOrderMode={setAnswerOrderMode}
+                          onComplete={(c, t) => handleRecordSummary('reading', c, t)}
+                        />
+                      )}
+
+                      {activeMode === 'reading' && !activeLesson.readingPassage && (
+                        <div className="bg-white border border-[#E7E5E4] rounded-xl p-10 text-center text-sm text-[#57534E]">
+                          Bài học này chưa có đoạn văn đọc hiểu trong tệp JSON.
+                        </div>
+                      )}
+
                       {activeMode === 'exam' && (
                         <LessonExamModule
                           lesson={activeLesson}
+                          answerOrderMode={answerOrderMode}
+                          onChangeAnswerOrderMode={setAnswerOrderMode}
                           onCompleteExam={(c, t) => handleRecordSummary('exam', c, t)}
                         />
                       )}
@@ -580,7 +650,7 @@ export default function App() {
       <footer className="mt-16 border-t border-[#E7E5E4] bg-white">
         <div className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#78716C]">
           <span>
-            ProjectHanzi · Giáo trình Luyện nói tiếng Trung Quốc cấp tốc — Tập 1 (Bản dùng thử Bài 1–5)
+            ProjectHanzi · Giáo trình Luyện nói tiếng Trung Quốc cấp tốc — Tập 1 (Trọn bộ Bài 1–15)
           </span>
           {manifest && (
             <div className="flex items-center gap-5">

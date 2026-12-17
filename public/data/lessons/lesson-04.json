@@ -6,261 +6,955 @@
   "grammarHighlights": [
     {
       "pattern": "Phân biệt 两 (liǎng) và 二 (èr)",
-      "explanation": "Dùng 两 trước lượng từ khi đếm số lượng 2 (两本书、两个包子、两杯茶); dùng 二 khi đọc số thứ tự hoặc số ghép (十二、二十)."
+      "explanation": "Dùng 两 trước lượng từ (两本书、两杯茶); dùng 二 khi đọc số đếm, số ghép (十二、二十)."
     },
     {
       "pattern": "Số từ + Lượng từ + Danh từ",
-      "explanation": "Lượng từ phổ biến: 本 (sách, từ điển), 杯 (cốc cà phê/trà), 瓶 (chai nước/bia), 个 (bánh bao, bánh mì, cặp sách)."
+      "explanation": "本 (sách, từ điển), 杯 (cốc cà phê/trà), 瓶 (chai nước/bia), 个 (bánh bao, bánh mì)."
     },
     {
-      "pattern": "Hỏi giá tiền: 多少钱？ & Đơn vị 块 (元) / 毛 (角) / 分",
-      "explanation": "Trong khẩu ngữ dùng 块 (tệ) và 毛 (hào); văn viết dùng 元 và 角. Ví dụ: 六块五毛 (6,5 tệ)."
+      "pattern": "多少钱？ & 块 (元) / 毛 (角) / 分",
+      "explanation": "Khẩu ngữ dùng 块 (tệ) và 毛 (hào); văn viết dùng 元 và 角."
     }
   ],
   "quizQuestions": [
     {
       "id": "l4-q1",
-      "direction": "hanzi-to-meaning",
-      "prompt": "多少",
-      "promptSub": "Chọn nghĩa tiếng Việt đúng",
-      "options": ["Bao nhiêu", "Cái gì", "Đổi tiền", "Muốn, cần"],
-      "answer": "Bao nhiêu",
-      "meaningVi": "Bao nhiêu",
-      "hanzi": "多少",
-      "pinyin": "duōshao"
+      "direction": "hanzi-to-pinyin",
+      "prompt": "八",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "bā",
+        "bēi",
+        "běn",
+        "duōshao"
+      ],
+      "answer": "bā",
+      "meaningVi": "Số tám (8)",
+      "hanzi": "八",
+      "pinyin": "bā"
     },
     {
       "id": "l4-q2",
-      "direction": "hanzi-to-pinyin",
-      "prompt": "美元",
-      "promptSub": "Chọn phiên âm Pinyin đúng",
-      "options": ["měiyuán", "duōshao", "kuài", "liǎng"],
-      "answer": "měiyuán",
-      "meaningVi": "Đô la Mỹ (USD)",
-      "hanzi": "美元",
-      "pinyin": "měiyuán"
-    },
-    {
-      "id": "l4-q3",
-      "direction": "meaning-to-hanzi",
-      "prompt": "Đổi (tiền, đồ vật)",
-      "promptSub": "Chọn chữ Hán tương ứng",
-      "options": ["换", "要", "买", "钱"],
-      "answer": "换",
-      "meaningVi": "Đổi (tiền, đồ vật)",
-      "hanzi": "换",
-      "pinyin": "huàn"
-    },
-    {
-      "id": "l4-q4",
-      "direction": "pinyin-to-hanzi",
-      "prompt": "píng",
-      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
-      "options": ["瓶", "杯", "本", "个"],
-      "answer": "瓶",
-      "meaningVi": "Chai, bình, lọ",
-      "hanzi": "瓶",
-      "pinyin": "píng"
-    },
-    {
-      "id": "l4-q5",
       "direction": "hanzi-to-meaning",
       "prompt": "本",
       "promptSub": "Chọn nghĩa tiếng Việt đúng",
-      "options": ["Quyển, cuốn (lượng từ sách, vở)", "Cốc, ly, tách", "Chai, lọ", "Đồng, tệ"],
-      "answer": "Quyển, cuốn (lượng từ sách, vở)",
+      "options": [
+        "Quyển, cuốn (lượng từ cho sách, vở)",
+        "Số hai (2)",
+        "Xu (đơn vị tiền tệ) / Phút",
+        "Cái, chiếc, người (lượng từ chung)"
+      ],
+      "answer": "Quyển, cuốn (lượng từ cho sách, vở)",
       "meaningVi": "Quyển, cuốn (lượng từ cho sách, vở)",
       "hanzi": "本",
       "pinyin": "běn"
     },
     {
-      "id": "l4-q6",
+      "id": "l4-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Xu (đơn vị tiền tệ) / Phút",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "分",
+        "换",
+        "九",
+        "块"
+      ],
+      "answer": "分",
+      "meaningVi": "Xu (đơn vị tiền tệ) / Phút",
+      "hanzi": "分",
+      "pinyin": "fēn"
+    },
+    {
+      "id": "l4-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "jiǔ",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "九",
+        "两",
+        "六",
+        "八"
+      ],
+      "answer": "九",
+      "meaningVi": "Số chín (9)",
+      "hanzi": "九",
+      "pinyin": "jiǔ"
+    },
+    {
+      "id": "l4-q5",
       "direction": "hanzi-to-pinyin",
-      "prompt": "百",
-      "promptSub": "Chọn phiên âm Pinyin đúng",
-      "options": ["bǎi", "bā", "bēi", "běn"],
-      "answer": "bǎi",
-      "meaningVi": "Trăm (100)",
-      "hanzi": "百",
-      "pinyin": "bǎi"
+      "prompt": "六",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "liù",
+        "bǎi",
+        "bēi",
+        "běn"
+      ],
+      "answer": "liù",
+      "meaningVi": "Số sáu (6)",
+      "hanzi": "六",
+      "pinyin": "liù"
+    },
+    {
+      "id": "l4-q6",
+      "direction": "hanzi-to-meaning",
+      "prompt": "瓶",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Chai, bình, lọ",
+        "Bao nhiêu",
+        "Số hai (2)",
+        "Xu (đơn vị tiền tệ) / Phút"
+      ],
+      "answer": "Chai, bình, lọ",
+      "meaningVi": "Chai, bình, lọ",
+      "hanzi": "瓶",
+      "pinyin": "píng"
     },
     {
       "id": "l4-q7",
       "direction": "meaning-to-hanzi",
-      "prompt": "Hai (dùng trước lượng từ)",
+      "prompt": "Số ba (3)",
       "promptSub": "Chọn chữ Hán tương ứng",
-      "options": ["两", "二", "七", "九"],
-      "answer": "两",
-      "meaningVi": "Hai (dùng trước lượng từ)",
-      "hanzi": "两",
-      "pinyin": "liǎng"
+      "options": [
+        "三",
+        "个",
+        "换",
+        "九"
+      ],
+      "answer": "三",
+      "meaningVi": "Số ba (3)",
+      "hanzi": "三",
+      "pinyin": "sān"
     },
     {
       "id": "l4-q8",
-      "direction": "hanzi-to-meaning",
-      "prompt": "钱",
-      "promptSub": "Chọn nghĩa tiếng Việt đúng",
-      "options": ["Tiền", "Trăm", "Muốn", "Xu"],
-      "answer": "Tiền",
-      "meaningVi": "Tiền",
-      "hanzi": "钱",
-      "pinyin": "qián"
+      "direction": "pinyin-to-hanzi",
+      "prompt": "wǔ",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "五",
+        "块",
+        "两",
+        "八"
+      ],
+      "answer": "五",
+      "meaningVi": "Số năm (5)",
+      "hanzi": "五",
+      "pinyin": "wǔ"
     }
   ],
   "sentenceQuestions": [
     {
       "id": "l4-s1",
-      "contextVi": "Hỏi giá tiền: Từ điển bao nhiêu tiền? — Năm mươi tệ",
+      "contextVi": "Hỏi giá từ điển: Bao nhiêu tiền? — 50 tệ (2 chỗ trống)",
       "segments": [
-        { "hanzi": "词典", "pinyin": "cídiǎn" },
-        { "hanzi": "多少", "pinyin": "duōshao", "isBlank": true },
-        { "hanzi": "钱", "pinyin": "qián" },
-        { "hanzi": "？", "pinyin": "" },
-        { "hanzi": "——", "pinyin": "" },
-        { "hanzi": "五", "pinyin": "wǔ" },
-        { "hanzi": "十", "pinyin": "shí" },
-        { "hanzi": "块", "pinyin": "kuài" },
-        { "hanzi": "。", "pinyin": "" }
+        {
+          "hanzi": "词典",
+          "pinyin": "cídiǎn"
+        },
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "钱",
+          "pinyin": "qián",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "——",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ"
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "shí"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "多少",
+          "answerPinyin": "duōshao",
+          "acceptedInputs": [
+            "多少",
+            "duōshao",
+            "duoshao"
+          ],
+          "options": [
+            {
+              "hanzi": "多少",
+              "pinyin": "duōshao"
+            },
+            {
+              "hanzi": "什么",
+              "pinyin": "shénme"
+            },
+            {
+              "hanzi": "吗",
+              "pinyin": "ma"
+            },
+            {
+              "hanzi": "呢",
+              "pinyin": "ne"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "钱",
+          "answerPinyin": "qián",
+          "acceptedInputs": [
+            "钱",
+            "qián",
+            "qian"
+          ],
+          "options": [
+            {
+              "hanzi": "钱",
+              "pinyin": "qián"
+            },
+            {
+              "hanzi": "美元",
+              "pinyin": "měiyuán"
+            },
+            {
+              "hanzi": "本",
+              "pinyin": "běn"
+            },
+            {
+              "hanzi": "杯",
+              "pinyin": "bēi"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "多少", "pinyin": "duōshao" },
-        { "hanzi": "什么", "pinyin": "shénme" },
-        { "hanzi": "吗", "pinyin": "ma" },
-        { "hanzi": "呢", "pinyin": "ne" }
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma"
+        },
+        {
+          "hanzi": "呢",
+          "pinyin": "ne"
+        }
       ],
       "answerHanzi": "多少",
       "answerPinyin": "duōshao",
-      "acceptedInputs": ["多少", "duōshao", "duoshao"],
+      "acceptedInputs": [
+        "多少",
+        "duōshao",
+        "duoshao"
+      ],
       "translationVi": "Từ điển bao nhiêu tiền? — Năm mươi tệ.",
-      "noteVi": "多少钱？ (duōshao qián?) là mẫu câu chuẩn để hỏi giá."
+      "noteVi": "多少钱？ là mẫu câu chuẩn hỏi giá tiền."
     },
     {
       "id": "l4-s2",
-      "contextVi": "Tôi muốn mua hai quyển từ điển (lưu ý dùng trước lượng từ 本)",
+      "contextVi": "Tôi muốn mua hai quyển từ điển (3 chỗ trống)",
       "segments": [
-        { "hanzi": "我", "pinyin": "wǒ" },
-        { "hanzi": "要", "pinyin": "yào" },
-        { "hanzi": "买", "pinyin": "mǎi" },
-        { "hanzi": "两", "pinyin": "liǎng", "isBlank": true },
-        { "hanzi": "本", "pinyin": "běn" },
-        { "hanzi": "词典", "pinyin": "cídiǎn" },
-        { "hanzi": "。", "pinyin": "" }
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi"
+        },
+        {
+          "hanzi": "两",
+          "pinyin": "liǎng",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "词典",
+          "pinyin": "cídiǎn"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "要",
+          "answerPinyin": "yào",
+          "acceptedInputs": [
+            "要",
+            "yào",
+            "yao"
+          ],
+          "options": [
+            {
+              "hanzi": "要",
+              "pinyin": "yào"
+            },
+            {
+              "hanzi": "换",
+              "pinyin": "huàn"
+            },
+            {
+              "hanzi": "喝",
+              "pinyin": "hē"
+            },
+            {
+              "hanzi": "吃",
+              "pinyin": "chī"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "两",
+          "answerPinyin": "liǎng",
+          "acceptedInputs": [
+            "两",
+            "liǎng",
+            "liang"
+          ],
+          "options": [
+            {
+              "hanzi": "两",
+              "pinyin": "liǎng"
+            },
+            {
+              "hanzi": "二",
+              "pinyin": "èr"
+            },
+            {
+              "hanzi": "十",
+              "pinyin": "shí"
+            },
+            {
+              "hanzi": "百",
+              "pinyin": "bǎi"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "本",
+          "answerPinyin": "běn",
+          "acceptedInputs": [
+            "本",
+            "běn",
+            "ben"
+          ],
+          "options": [
+            {
+              "hanzi": "本",
+              "pinyin": "běn"
+            },
+            {
+              "hanzi": "杯",
+              "pinyin": "bēi"
+            },
+            {
+              "hanzi": "瓶",
+              "pinyin": "píng"
+            },
+            {
+              "hanzi": "块",
+              "pinyin": "kuài"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "两", "pinyin": "liǎng" },
-        { "hanzi": "二", "pinyin": "èr" },
-        { "hanzi": "十", "pinyin": "shí" },
-        { "hanzi": "百", "pinyin": "bǎi" }
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "换",
+          "pinyin": "huàn"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē"
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī"
+        }
       ],
-      "answerHanzi": "两",
-      "answerPinyin": "liǎng",
-      "acceptedInputs": ["两", "liǎng", "liang"],
+      "answerHanzi": "要",
+      "answerPinyin": "yào",
+      "acceptedInputs": [
+        "要",
+        "yào",
+        "yao"
+      ],
       "translationVi": "Tôi muốn mua hai quyển từ điển.",
-      "noteVi": "Trước lượng từ 本 bắt buộc dùng 两 (liǎng), không dùng 二."
+      "noteVi": "Trước lượng từ 本 bắt buộc dùng 两, không dùng 二."
     },
     {
       "id": "l4-s3",
-      "contextVi": "Tôi muốn ba cốc cà phê, một chai nước khoáng",
+      "contextVi": "Ba cốc cà phê, một chai nước khoáng (3 chỗ trống)",
       "segments": [
-        { "hanzi": "我", "pinyin": "wǒ" },
-        { "hanzi": "要", "pinyin": "yào" },
-        { "hanzi": "三", "pinyin": "sān" },
-        { "hanzi": "杯", "pinyin": "bēi", "isBlank": true },
-        { "hanzi": "咖啡", "pinyin": "kāfēi" },
-        { "hanzi": "，", "pinyin": "" },
-        { "hanzi": "一", "pinyin": "yī" },
-        { "hanzi": "瓶", "pinyin": "píng" },
-        { "hanzi": "矿泉水", "pinyin": "kuàngquánshuǐ" },
-        { "hanzi": "。", "pinyin": "" }
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "sān"
+        },
+        {
+          "hanzi": "杯",
+          "pinyin": "bēi",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "咖啡",
+          "pinyin": "kāfēi"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "瓶",
+          "pinyin": "píng",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "矿泉水",
+          "pinyin": "kuàngquánshuǐ",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "杯",
+          "answerPinyin": "bēi",
+          "acceptedInputs": [
+            "杯",
+            "bēi",
+            "bei"
+          ],
+          "options": [
+            {
+              "hanzi": "杯",
+              "pinyin": "bēi"
+            },
+            {
+              "hanzi": "本",
+              "pinyin": "běn"
+            },
+            {
+              "hanzi": "个",
+              "pinyin": "gè"
+            },
+            {
+              "hanzi": "毛",
+              "pinyin": "máo"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "瓶",
+          "answerPinyin": "píng",
+          "acceptedInputs": [
+            "瓶",
+            "píng",
+            "ping"
+          ],
+          "options": [
+            {
+              "hanzi": "瓶",
+              "pinyin": "píng"
+            },
+            {
+              "hanzi": "本",
+              "pinyin": "běn"
+            },
+            {
+              "hanzi": "块",
+              "pinyin": "kuài"
+            },
+            {
+              "hanzi": "分",
+              "pinyin": "fēn"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "矿泉水",
+          "answerPinyin": "kuàngquánshuǐ",
+          "acceptedInputs": [
+            "矿泉水",
+            "kuàngquánshuǐ",
+            "kuangquanshui"
+          ],
+          "options": [
+            {
+              "hanzi": "矿泉水",
+              "pinyin": "kuàngquánshuǐ"
+            },
+            {
+              "hanzi": "包子",
+              "pinyin": "bāozi"
+            },
+            {
+              "hanzi": "书包",
+              "pinyin": "shūbāo"
+            },
+            {
+              "hanzi": "词典",
+              "pinyin": "cídiǎn"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "杯", "pinyin": "bēi" },
-        { "hanzi": "本", "pinyin": "běn" },
-        { "hanzi": "块", "pinyin": "kuài" },
-        { "hanzi": "毛", "pinyin": "máo" }
+        {
+          "hanzi": "杯",
+          "pinyin": "bēi"
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn"
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "gè"
+        },
+        {
+          "hanzi": "毛",
+          "pinyin": "máo"
+        }
       ],
       "answerHanzi": "杯",
       "answerPinyin": "bēi",
-      "acceptedInputs": ["杯", "bēi", "bei"],
+      "acceptedInputs": [
+        "杯",
+        "bēi",
+        "bei"
+      ],
       "translationVi": "Tôi muốn ba cốc cà phê, một chai nước khoáng.",
-      "noteVi": "Lượng từ cho cà phê pha sẵn là 杯 (cốc, ly)."
+      "noteVi": "Cà phê dùng 杯 (cốc); nước khoáng đóng chai dùng 瓶 (chai)."
     },
     {
       "id": "l4-s4",
-      "contextVi": "Anh trai muốn mua bốn cái bánh bao và hai cái bánh mì",
+      "contextVi": "Anh trai mua bốn cái bánh bao, hai cái bánh mì (2 chỗ trống)",
       "segments": [
-        { "hanzi": "哥哥", "pinyin": "gēge" },
-        { "hanzi": "要", "pinyin": "yào" },
-        { "hanzi": "买", "pinyin": "mǎi" },
-        { "hanzi": "四", "pinyin": "sì" },
-        { "hanzi": "个", "pinyin": "gè", "isBlank": true },
-        { "hanzi": "包子", "pinyin": "bāozi" },
-        { "hanzi": "、", "pinyin": "" },
-        { "hanzi": "两", "pinyin": "liǎng" },
-        { "hanzi": "个", "pinyin": "gè" },
-        { "hanzi": "面包", "pinyin": "miànbāo" },
-        { "hanzi": "。", "pinyin": "" }
+        {
+          "hanzi": "哥哥",
+          "pinyin": "gēge"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi"
+        },
+        {
+          "hanzi": "四",
+          "pinyin": "sì"
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "gè",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "包子",
+          "pinyin": "bāozi"
+        },
+        {
+          "hanzi": "、",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "两",
+          "pinyin": "liǎng",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "gè"
+        },
+        {
+          "hanzi": "面包",
+          "pinyin": "miànbāo"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "个",
+          "answerPinyin": "gè",
+          "acceptedInputs": [
+            "个",
+            "gè",
+            "ge"
+          ],
+          "options": [
+            {
+              "hanzi": "个",
+              "pinyin": "gè"
+            },
+            {
+              "hanzi": "本",
+              "pinyin": "běn"
+            },
+            {
+              "hanzi": "瓶",
+              "pinyin": "píng"
+            },
+            {
+              "hanzi": "杯",
+              "pinyin": "bēi"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "两",
+          "answerPinyin": "liǎng",
+          "acceptedInputs": [
+            "两",
+            "liǎng",
+            "liang"
+          ],
+          "options": [
+            {
+              "hanzi": "两",
+              "pinyin": "liǎng"
+            },
+            {
+              "hanzi": "二",
+              "pinyin": "èr"
+            },
+            {
+              "hanzi": "百",
+              "pinyin": "bǎi"
+            },
+            {
+              "hanzi": "十",
+              "pinyin": "shí"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "个", "pinyin": "gè" },
-        { "hanzi": "本", "pinyin": "běn" },
-        { "hanzi": "瓶", "pinyin": "píng" },
-        { "hanzi": "分", "pinyin": "fēn" }
+        {
+          "hanzi": "个",
+          "pinyin": "gè"
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn"
+        },
+        {
+          "hanzi": "瓶",
+          "pinyin": "píng"
+        },
+        {
+          "hanzi": "杯",
+          "pinyin": "bēi"
+        }
       ],
       "answerHanzi": "个",
       "answerPinyin": "gè",
-      "acceptedInputs": ["个", "gè", "ge"],
+      "acceptedInputs": [
+        "个",
+        "gè",
+        "ge"
+      ],
       "translationVi": "Anh trai muốn mua bốn cái bánh bao, hai cái bánh mì.",
-      "noteVi": "个 (gè) là lượng từ thông dụng dùng cho bánh bao (包子) và bánh mì (面包)."
+      "noteVi": "Bánh bao và bánh mì đều dùng lượng từ 个."
     },
     {
       "id": "l4-s5",
-      "contextVi": "Thầy/cô giáo muốn đổi một trăm đô la Mỹ",
+      "contextVi": "Thầy/cô giáo muốn đổi một trăm đô la Mỹ (2 chỗ trống)",
       "segments": [
-        { "hanzi": "老师", "pinyin": "lǎoshī" },
-        { "hanzi": "要", "pinyin": "yào" },
-        { "hanzi": "换", "pinyin": "huàn", "isBlank": true },
-        { "hanzi": "一", "pinyin": "yī" },
-        { "hanzi": "百", "pinyin": "bǎi" },
-        { "hanzi": "美元", "pinyin": "měiyuán" },
-        { "hanzi": "。", "pinyin": "" }
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "换",
+          "pinyin": "huàn",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "百",
+          "pinyin": "bǎi",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "美元",
+          "pinyin": "měiyuán"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "换",
+          "answerPinyin": "huàn",
+          "acceptedInputs": [
+            "换",
+            "huàn",
+            "huan"
+          ],
+          "options": [
+            {
+              "hanzi": "换",
+              "pinyin": "huàn"
+            },
+            {
+              "hanzi": "吃",
+              "pinyin": "chī"
+            },
+            {
+              "hanzi": "喝",
+              "pinyin": "hē"
+            },
+            {
+              "hanzi": "读",
+              "pinyin": "dú"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "百",
+          "answerPinyin": "bǎi",
+          "acceptedInputs": [
+            "百",
+            "bǎi",
+            "bai"
+          ],
+          "options": [
+            {
+              "hanzi": "百",
+              "pinyin": "bǎi"
+            },
+            {
+              "hanzi": "个",
+              "pinyin": "gè"
+            },
+            {
+              "hanzi": "本",
+              "pinyin": "běn"
+            },
+            {
+              "hanzi": "杯",
+              "pinyin": "bēi"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "换", "pinyin": "huàn" },
-        { "hanzi": "吃", "pinyin": "chī" },
-        { "hanzi": "喝", "pinyin": "hē" },
-        { "hanzi": "读", "pinyin": "dú" }
+        {
+          "hanzi": "换",
+          "pinyin": "huàn"
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dú"
+        }
       ],
       "answerHanzi": "换",
       "answerPinyin": "huàn",
-      "acceptedInputs": ["换", "huàn", "huan"],
+      "acceptedInputs": [
+        "换",
+        "huàn",
+        "huan"
+      ],
       "translationVi": "Thầy/cô giáo muốn đổi một trăm đô la Mỹ.",
-      "noteVi": "换 (huàn) kết hợp với 美元 (đô la Mỹ) mang nghĩa đổi ngoại tệ."
+      "noteVi": "换美元 nghĩa là đổi đô la Mỹ."
     },
     {
       "id": "l4-s6",
       "contextVi": "Một chai bia giá sáu tệ năm hào",
       "segments": [
-        { "hanzi": "一", "pinyin": "yī" },
-        { "hanzi": "瓶", "pinyin": "píng" },
-        { "hanzi": "啤酒", "pinyin": "píjiǔ" },
-        { "hanzi": "六", "pinyin": "liù" },
-        { "hanzi": "块", "pinyin": "kuài" },
-        { "hanzi": "五", "pinyin": "wǔ" },
-        { "hanzi": "毛", "pinyin": "máo", "isBlank": true },
-        { "hanzi": "。", "pinyin": "" }
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "瓶",
+          "pinyin": "píng"
+        },
+        {
+          "hanzi": "啤酒",
+          "pinyin": "píjiǔ"
+        },
+        {
+          "hanzi": "六",
+          "pinyin": "liù"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ"
+        },
+        {
+          "hanzi": "毛",
+          "pinyin": "máo",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "毛",
+          "answerPinyin": "máo",
+          "acceptedInputs": [
+            "毛",
+            "máo",
+            "mao"
+          ],
+          "options": [
+            {
+              "hanzi": "毛",
+              "pinyin": "máo"
+            },
+            {
+              "hanzi": "本",
+              "pinyin": "běn"
+            },
+            {
+              "hanzi": "杯",
+              "pinyin": "bēi"
+            },
+            {
+              "hanzi": "个",
+              "pinyin": "gè"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "毛", "pinyin": "máo" },
-        { "hanzi": "本", "pinyin": "běn" },
-        { "hanzi": "杯", "pinyin": "bēi" },
-        { "hanzi": "个", "pinyin": "gè" }
+        {
+          "hanzi": "毛",
+          "pinyin": "máo"
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn"
+        },
+        {
+          "hanzi": "杯",
+          "pinyin": "bēi"
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "gè"
+        }
       ],
       "answerHanzi": "毛",
       "answerPinyin": "máo",
-      "acceptedInputs": ["毛", "máo", "mao"],
+      "acceptedInputs": [
+        "毛",
+        "máo",
+        "mao"
+      ],
       "translationVi": "Một chai bia giá sáu tệ năm hào.",
-      "noteVi": "Trong khẩu ngữ, đơn vị liền sau 块 (tệ) là 毛 (hào)."
+      "noteVi": "Đơn vị liền sau 块 trong khẩu ngữ là 毛."
     }
   ],
   "matchingSets": [
@@ -268,23 +962,490 @@
       "id": "l4-m1",
       "title": "Lượt 1: Lượng từ & Tiền tệ",
       "pairs": [
-        { "id": "p1", "hanzi": "杯", "pinyin": "bēi", "meaningVi": "Cốc, ly" },
-        { "id": "p2", "hanzi": "瓶", "pinyin": "píng", "meaningVi": "Chai, lọ" },
-        { "id": "p3", "hanzi": "本", "pinyin": "běn", "meaningVi": "Quyển, cuốn" },
-        { "id": "p4", "hanzi": "美元", "pinyin": "měiyuán", "meaningVi": "Đô la Mỹ" },
-        { "id": "p5", "hanzi": "换", "pinyin": "huàn", "meaningVi": "Đổi (tiền)" }
+        {
+          "id": "p1",
+          "hanzi": "八",
+          "pinyin": "bā",
+          "meaningVi": "Số tám (8)"
+        },
+        {
+          "id": "p2",
+          "hanzi": "百",
+          "pinyin": "bǎi",
+          "meaningVi": "Trăm (100)"
+        },
+        {
+          "id": "p3",
+          "hanzi": "杯",
+          "pinyin": "bēi",
+          "meaningVi": "Cốc, ly, tách"
+        },
+        {
+          "id": "p4",
+          "hanzi": "本",
+          "pinyin": "běn",
+          "meaningVi": "Quyển, cuốn (lượng từ cho sách, vở)"
+        },
+        {
+          "id": "p5",
+          "hanzi": "多少",
+          "pinyin": "duōshao",
+          "meaningVi": "Bao nhiêu"
+        }
       ]
     },
     {
       "id": "l4-m2",
       "title": "Lượt 2: Số đếm cơ bản",
       "pairs": [
-        { "id": "p6", "hanzi": "四", "pinyin": "sì", "meaningVi": "Số bốn (4)" },
-        { "id": "p7", "hanzi": "六", "pinyin": "liù", "meaningVi": "Số sáu (6)" },
-        { "id": "p8", "hanzi": "七", "pinyin": "qī", "meaningVi": "Số bảy (7)" },
-        { "id": "p9", "hanzi": "九", "pinyin": "jiǔ", "meaningVi": "Số chín (9)" },
-        { "id": "p10", "hanzi": "百", "pinyin": "bǎi", "meaningVi": "Trăm (100)" }
+        {
+          "id": "p6",
+          "hanzi": "二",
+          "pinyin": "èr",
+          "meaningVi": "Số hai (2)"
+        },
+        {
+          "id": "p7",
+          "hanzi": "分",
+          "pinyin": "fēn",
+          "meaningVi": "Xu (đơn vị tiền tệ) / Phút"
+        },
+        {
+          "id": "p8",
+          "hanzi": "个",
+          "pinyin": "gè",
+          "meaningVi": "Cái, chiếc, người (lượng từ chung)"
+        },
+        {
+          "id": "p9",
+          "hanzi": "换",
+          "pinyin": "huàn",
+          "meaningVi": "Đổi (tiền, đồ vật)"
+        },
+        {
+          "id": "p10",
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "meaningVi": "Số chín (9)"
+        }
       ]
     }
-  ]
+  ],
+  "speakingSentences": [
+    {
+      "id": "l4-sp1",
+      "segments": [
+        {
+          "hanzi": "词典",
+          "pinyin": "cídiǎn"
+        },
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao"
+        },
+        {
+          "hanzi": "钱",
+          "pinyin": "qián"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ"
+        },
+        {
+          "hanzi": "十",
+          "pinyin": "shí"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Từ điển bao nhiêu tiền? Năm mươi tệ.",
+      "focusTipVi": "Đọc thanh nhẹ âm 少 trong 多少 (duōshao)."
+    },
+    {
+      "id": "l4-sp2",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi"
+        },
+        {
+          "hanzi": "两",
+          "pinyin": "liǎng"
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn"
+        },
+        {
+          "hanzi": "词典",
+          "pinyin": "cídiǎn"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Tôi muốn mua hai quyển từ điển.",
+      "focusTipVi": "Phát âm rõ 两 (liǎng) trước 本 (běn)."
+    },
+    {
+      "id": "l4-sp3",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "sān"
+        },
+        {
+          "hanzi": "杯",
+          "pinyin": "bēi"
+        },
+        {
+          "hanzi": "咖啡",
+          "pinyin": "kāfēi"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "瓶",
+          "pinyin": "píng"
+        },
+        {
+          "hanzi": "矿泉水",
+          "pinyin": "kuàngquánshuǐ"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Tôi muốn ba cốc cà phê, một chai nước khoáng.",
+      "focusTipVi": "Chú ý biến điệu 一 trước thanh 2: 一瓶 đọc yì píng."
+    }
+  ],
+  "readingPassage": {
+    "title": "Mua đồ uống và đổi tiền (Hội thoại Bài 4)",
+    "type": "dialogue",
+    "lines": [
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "你好",
+            "pinyin": "nǐ hǎo"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ"
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào"
+          },
+          {
+            "hanzi": "买",
+            "pinyin": "mǎi"
+          },
+          {
+            "hanzi": "什么",
+            "pinyin": "shénme"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Xin chào! Bạn muốn mua gì?"
+      },
+      {
+        "speaker": "B",
+        "segments": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào"
+          },
+          {
+            "hanzi": "两",
+            "pinyin": "liǎng"
+          },
+          {
+            "hanzi": "杯",
+            "pinyin": "bēi"
+          },
+          {
+            "hanzi": "茶",
+            "pinyin": "chá"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "三",
+            "pinyin": "sān"
+          },
+          {
+            "hanzi": "瓶",
+            "pinyin": "píng"
+          },
+          {
+            "hanzi": "牛奶",
+            "pinyin": "niúnǎi"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "四",
+            "pinyin": "sì"
+          },
+          {
+            "hanzi": "个",
+            "pinyin": "gè"
+          },
+          {
+            "hanzi": "包子",
+            "pinyin": "bāozi"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Tôi muốn hai cốc trà, ba chai sữa bò, bốn cái bánh bao."
+      },
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "好",
+            "pinyin": "hǎo"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "两",
+            "pinyin": "liǎng"
+          },
+          {
+            "hanzi": "杯",
+            "pinyin": "bēi"
+          },
+          {
+            "hanzi": "茶",
+            "pinyin": "chá"
+          },
+          {
+            "hanzi": "八",
+            "pinyin": "bā"
+          },
+          {
+            "hanzi": "块",
+            "pinyin": "kuài"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "三",
+            "pinyin": "sān"
+          },
+          {
+            "hanzi": "瓶",
+            "pinyin": "píng"
+          },
+          {
+            "hanzi": "牛奶",
+            "pinyin": "niúnǎi"
+          },
+          {
+            "hanzi": "九",
+            "pinyin": "jiǔ"
+          },
+          {
+            "hanzi": "块",
+            "pinyin": "kuài"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "四",
+            "pinyin": "sì"
+          },
+          {
+            "hanzi": "个",
+            "pinyin": "gè"
+          },
+          {
+            "hanzi": "包子",
+            "pinyin": "bāozi"
+          },
+          {
+            "hanzi": "六",
+            "pinyin": "liù"
+          },
+          {
+            "hanzi": "块",
+            "pinyin": "kuài"
+          },
+          {
+            "hanzi": "五",
+            "pinyin": "wǔ"
+          },
+          {
+            "hanzi": "毛",
+            "pinyin": "máo"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Được. Hai cốc trà 8 tệ, ba chai sữa 9 tệ, bốn cái bánh bao 6 tệ 5 hào."
+      },
+      {
+        "speaker": "B",
+        "segments": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "也",
+            "pinyin": "yě"
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào"
+          },
+          {
+            "hanzi": "换",
+            "pinyin": "huàn"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "百",
+            "pinyin": "bǎi"
+          },
+          {
+            "hanzi": "美元",
+            "pinyin": "měiyuán"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Tôi cũng muốn đổi một trăm đô la Mỹ."
+      },
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "好",
+            "pinyin": "hǎo"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "谢谢",
+            "pinyin": "xièxie"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Được ạ, cảm ơn!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l4-r1",
+        "question": "Người B đã mua bao nhiêu chai sữa bò?",
+        "options": [
+          "3 chai (三瓶)",
+          "2 chai (两瓶)",
+          "4 chai (四瓶)",
+          "8 chai (八瓶)"
+        ],
+        "answer": "3 chai (三瓶)",
+        "explanation": "B nói: 我要两杯茶，三瓶牛奶，四个包子。"
+      },
+      {
+        "id": "l4-r2",
+        "question": "Bốn cái bánh bao có giá bao nhiêu?",
+        "options": [
+          "6 tệ 5 hào (六块五毛)",
+          "8 tệ (八块)",
+          "9 tệ (九块)",
+          "100 đô la Mỹ"
+        ],
+        "answer": "6 tệ 5 hào (六块五毛)",
+        "explanation": "A báo giá: 四个包子六块五毛。"
+      },
+      {
+        "id": "l4-r3",
+        "question": "Ngoài mua đồ ăn uống, B còn muốn làm gì?",
+        "options": [
+          "Đổi 100 đô la Mỹ",
+          "Mua hai quyển từ điển",
+          "Mua một chai bia",
+          "Hỏi thăm thầy giáo"
+        ],
+        "answer": "Đổi 100 đô la Mỹ",
+        "explanation": "Câu 4: 我也要换一百美元。"
+      }
+    ]
+  }
 }

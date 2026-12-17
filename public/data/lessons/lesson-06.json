@@ -1,0 +1,1496 @@
+{
+  "lessonNumber": 6,
+  "id": "lesson-06",
+  "title": "Bài 6: Giới thiệu & Làm quen",
+  "subtitle": "Giới thiệu bản thân với 是, trợ từ kết cấu 的 và tính từ miêu tả",
+  "grammarHighlights": [
+    {
+      "pattern": "Chủ ngữ + 是 / 不是 + Danh từ",
+      "explanation": "Dùng 是 (là) nối chủ ngữ với danh từ; phủ định dùng 不是."
+    },
+    {
+      "pattern": "Trợ từ kết cấu 的 (我的朋友、新的汉语书)",
+      "explanation": "Đặt 的 giữa định ngữ và trung tâm ngữ để chỉ sở hữu hoặc tính chất."
+    },
+    {
+      "pattern": "Tính từ + 极了 (高兴极了、漂亮极了)",
+      "explanation": "Cấu trúc bổ ngữ mức độ diễn tả \"vô cùng..., cực kỳ...\"."
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "l6-q1",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "班",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "bān",
+        "dà",
+        "de",
+        "gāoxìng"
+      ],
+      "answer": "bān",
+      "meaningVi": "Lớp học",
+      "hanzi": "班",
+      "pinyin": "bān"
+    },
+    {
+      "id": "l6-q2",
+      "direction": "hanzi-to-meaning",
+      "prompt": "的",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Của (trợ từ kết cấu)",
+        "Tiếng Hán",
+        "Và, cùng với",
+        "Dày"
+      ],
+      "answer": "Của (trợ từ kết cấu)",
+      "meaningVi": "Của (trợ từ kết cấu)",
+      "hanzi": "的",
+      "pinyin": "de"
+    },
+    {
+      "id": "l6-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Và, cùng với",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "和",
+        "极了",
+        "教室",
+        "介绍"
+      ],
+      "answer": "和",
+      "meaningVi": "Và, cùng với",
+      "hanzi": "和",
+      "pinyin": "hé"
+    },
+    {
+      "id": "l6-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "jiàoshì",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "教室",
+        "看",
+        "可爱",
+        "班"
+      ],
+      "answer": "教室",
+      "meaningVi": "Phòng học",
+      "hanzi": "教室",
+      "pinyin": "jiàoshì"
+    },
+    {
+      "id": "l6-q5",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "可爱",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "kě'ài",
+        "cōngming",
+        "dà",
+        "de"
+      ],
+      "answer": "kě'ài",
+      "meaningVi": "Đáng yêu",
+      "hanzi": "可爱",
+      "pinyin": "kě'ài"
+    },
+    {
+      "id": "l6-q6",
+      "direction": "hanzi-to-meaning",
+      "prompt": "女儿",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Con gái",
+        "Vui vẻ, phấn khởi",
+        "Tiếng Hán",
+        "Và, cùng với"
+      ],
+      "answer": "Con gái",
+      "meaningVi": "Con gái",
+      "hanzi": "女儿",
+      "pinyin": "nǚ'ér"
+    },
+    {
+      "id": "l6-q7",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Người",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "人",
+        "厚",
+        "极了",
+        "教室"
+      ],
+      "answer": "人",
+      "meaningVi": "Người",
+      "hanzi": "人",
+      "pinyin": "rén"
+    },
+    {
+      "id": "l6-q8",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "shuài",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "帅",
+        "介绍",
+        "看",
+        "班"
+      ],
+      "answer": "帅",
+      "meaningVi": "Đẹp trai",
+      "hanzi": "帅",
+      "pinyin": "shuài"
+    }
+  ],
+  "sentenceQuestions": [
+    {
+      "id": "l6-s1",
+      "contextVi": "Giới thiệu bạn học mới (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "hanzi": "班",
+          "pinyin": "bān"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "同学",
+          "pinyin": "tóngxué"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "这",
+          "answerPinyin": "zhè",
+          "acceptedInputs": [
+            "这",
+            "zhè",
+            "zhe"
+          ],
+          "options": [
+            {
+              "hanzi": "这",
+              "pinyin": "zhè"
+            },
+            {
+              "hanzi": "那",
+              "pinyin": "nà"
+            },
+            {
+              "hanzi": "哪儿",
+              "pinyin": "nǎr"
+            },
+            {
+              "hanzi": "什么",
+              "pinyin": "shénme"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "是",
+          "answerPinyin": "shì",
+          "acceptedInputs": [
+            "是",
+            "shì",
+            "shi"
+          ],
+          "options": [
+            {
+              "hanzi": "是",
+              "pinyin": "shì"
+            },
+            {
+              "hanzi": "在",
+              "pinyin": "zài"
+            },
+            {
+              "hanzi": "去",
+              "pinyin": "qù"
+            },
+            {
+              "hanzi": "买",
+              "pinyin": "mǎi"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "新",
+          "answerPinyin": "xīn",
+          "acceptedInputs": [
+            "新",
+            "xīn",
+            "xin"
+          ],
+          "options": [
+            {
+              "hanzi": "新",
+              "pinyin": "xīn"
+            },
+            {
+              "hanzi": "厚",
+              "pinyin": "hòu"
+            },
+            {
+              "hanzi": "渴",
+              "pinyin": "kě"
+            },
+            {
+              "hanzi": "饿",
+              "pinyin": "è"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "那",
+          "pinyin": "nà"
+        },
+        {
+          "hanzi": "哪儿",
+          "pinyin": "nǎr"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme"
+        }
+      ],
+      "answerHanzi": "这",
+      "answerPinyin": "zhè",
+      "acceptedInputs": [
+        "这",
+        "zhè",
+        "zhe"
+      ],
+      "translationVi": "Đây là bạn học mới của lớp chúng tôi.",
+      "noteVi": "Mẫu câu giới thiệu: 这是 + định ngữ + danh từ."
+    },
+    {
+      "id": "l6-s2",
+      "contextVi": "Rất vui được quen biết bạn (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "认识",
+          "pinyin": "rènshi",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "高兴",
+          "pinyin": "gāoxìng",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "认识",
+          "answerPinyin": "rènshi",
+          "acceptedInputs": [
+            "认识",
+            "rènshi",
+            "renshi"
+          ],
+          "options": [
+            {
+              "hanzi": "认识",
+              "pinyin": "rènshi"
+            },
+            {
+              "hanzi": "介绍",
+              "pinyin": "jièshào"
+            },
+            {
+              "hanzi": "学习",
+              "pinyin": "xuéxí"
+            },
+            {
+              "hanzi": "看",
+              "pinyin": "kàn"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "高兴",
+          "answerPinyin": "gāoxìng",
+          "acceptedInputs": [
+            "高兴",
+            "gāoxìng",
+            "gaoxing"
+          ],
+          "options": [
+            {
+              "hanzi": "高兴",
+              "pinyin": "gāoxìng"
+            },
+            {
+              "hanzi": "厚",
+              "pinyin": "hòu"
+            },
+            {
+              "hanzi": "忙",
+              "pinyin": "máng"
+            },
+            {
+              "hanzi": "渴",
+              "pinyin": "kě"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "认识",
+          "pinyin": "rènshi"
+        },
+        {
+          "hanzi": "介绍",
+          "pinyin": "jièshào"
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn"
+        }
+      ],
+      "answerHanzi": "认识",
+      "answerPinyin": "rènshi",
+      "acceptedInputs": [
+        "认识",
+        "rènshi",
+        "renshi"
+      ],
+      "translationVi": "Quen biết bạn tôi rất vui!",
+      "noteVi": "认识 bạn + 我很高兴 là câu xã giao quen thuộc."
+    },
+    {
+      "id": "l6-s3",
+      "contextVi": "Để tôi giới thiệu một chút (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "来",
+          "pinyin": "lái"
+        },
+        {
+          "hanzi": "介绍",
+          "pinyin": "jièshào",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "一下儿",
+          "pinyin": "yíxiàr",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "介绍",
+          "answerPinyin": "jièshào",
+          "acceptedInputs": [
+            "介绍",
+            "jièshào",
+            "jieshao"
+          ],
+          "options": [
+            {
+              "hanzi": "介绍",
+              "pinyin": "jièshào"
+            },
+            {
+              "hanzi": "学习",
+              "pinyin": "xuéxí"
+            },
+            {
+              "hanzi": "认识",
+              "pinyin": "rènshi"
+            },
+            {
+              "hanzi": "看",
+              "pinyin": "kàn"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "一下儿",
+          "answerPinyin": "yíxiàr",
+          "acceptedInputs": [
+            "一下儿",
+            "yíxiàr",
+            "yixiar"
+          ],
+          "options": [
+            {
+              "hanzi": "一下儿",
+              "pinyin": "yíxiàr"
+            },
+            {
+              "hanzi": "极了",
+              "pinyin": "jí le"
+            },
+            {
+              "hanzi": "什么",
+              "pinyin": "shénme"
+            },
+            {
+              "hanzi": "多少",
+              "pinyin": "duōshao"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "朋友",
+          "answerPinyin": "péngyou",
+          "acceptedInputs": [
+            "朋友",
+            "péngyou",
+            "pengyou"
+          ],
+          "options": [
+            {
+              "hanzi": "朋友",
+              "pinyin": "péngyou"
+            },
+            {
+              "hanzi": "教室",
+              "pinyin": "jiàoshì"
+            },
+            {
+              "hanzi": "词典",
+              "pinyin": "cídiǎn"
+            },
+            {
+              "hanzi": "汉语",
+              "pinyin": "Hànyǔ"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "介绍",
+          "pinyin": "jièshào"
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí"
+        },
+        {
+          "hanzi": "认识",
+          "pinyin": "rènshi"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn"
+        }
+      ],
+      "answerHanzi": "介绍",
+      "answerPinyin": "jièshào",
+      "acceptedInputs": [
+        "介绍",
+        "jièshào",
+        "jieshao"
+      ],
+      "translationVi": "Để tôi giới thiệu một chút, đây là bạn của tôi.",
+      "noteVi": "Động từ + 一下儿 làm ngữ khí nhẹ nhàng, tự nhiên."
+    },
+    {
+      "id": "l6-s4",
+      "contextVi": "Con gái cô ấy vừa xinh đẹp vừa thông minh (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "她",
+          "pinyin": "tā"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "女儿",
+          "pinyin": "nǚ'ér",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "漂亮",
+          "pinyin": "piàoliang",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "也",
+          "pinyin": "yě"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "聪明",
+          "pinyin": "cōngming"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "女儿",
+          "answerPinyin": "nǚ'ér",
+          "acceptedInputs": [
+            "女儿",
+            "nǚ'ér",
+            "nu'er"
+          ],
+          "options": [
+            {
+              "hanzi": "女儿",
+              "pinyin": "nǚ'ér"
+            },
+            {
+              "hanzi": "教室",
+              "pinyin": "jiàoshì"
+            },
+            {
+              "hanzi": "班",
+              "pinyin": "bān"
+            },
+            {
+              "hanzi": "书",
+              "pinyin": "shū"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "漂亮",
+          "answerPinyin": "piàoliang",
+          "acceptedInputs": [
+            "漂亮",
+            "piàoliang",
+            "piaoliang"
+          ],
+          "options": [
+            {
+              "hanzi": "漂亮",
+              "pinyin": "piàoliang"
+            },
+            {
+              "hanzi": "厚",
+              "pinyin": "hòu"
+            },
+            {
+              "hanzi": "帅",
+              "pinyin": "shuài"
+            },
+            {
+              "hanzi": "大",
+              "pinyin": "dà"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "女儿",
+          "pinyin": "nǚ'ér"
+        },
+        {
+          "hanzi": "教室",
+          "pinyin": "jiàoshì"
+        },
+        {
+          "hanzi": "班",
+          "pinyin": "bān"
+        },
+        {
+          "hanzi": "书",
+          "pinyin": "shū"
+        }
+      ],
+      "answerHanzi": "女儿",
+      "answerPinyin": "nǚ'ér",
+      "acceptedInputs": [
+        "女儿",
+        "nǚ'ér",
+        "nu'er"
+      ],
+      "translationVi": "Con gái cô ấy rất xinh đẹp, cũng rất thông minh.",
+      "noteVi": "漂亮 dùng khen vẻ đẹp nữ tính; 聪明 là thông minh."
+    },
+    {
+      "id": "l6-s5",
+      "contextVi": "Chúng tôi học tiếng Hán ở phòng học lớn (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "大",
+          "pinyin": "dà"
+        },
+        {
+          "hanzi": "教室",
+          "pinyin": "jiàoshì",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "汉语",
+          "pinyin": "Hànyǔ"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "教室",
+          "answerPinyin": "jiàoshì",
+          "acceptedInputs": [
+            "教室",
+            "jiàoshì",
+            "jiaoshi"
+          ],
+          "options": [
+            {
+              "hanzi": "教室",
+              "pinyin": "jiàoshì"
+            },
+            {
+              "hanzi": "女儿",
+              "pinyin": "nǚ'ér"
+            },
+            {
+              "hanzi": "朋友",
+              "pinyin": "péngyou"
+            },
+            {
+              "hanzi": "人",
+              "pinyin": "rén"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "学习",
+          "answerPinyin": "xuéxí",
+          "acceptedInputs": [
+            "学习",
+            "xuéxí",
+            "xuexi"
+          ],
+          "options": [
+            {
+              "hanzi": "学习",
+              "pinyin": "xuéxí"
+            },
+            {
+              "hanzi": "介绍",
+              "pinyin": "jièshào"
+            },
+            {
+              "hanzi": "认识",
+              "pinyin": "rènshi"
+            },
+            {
+              "hanzi": "坐",
+              "pinyin": "zuò"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "教室",
+          "pinyin": "jiàoshì"
+        },
+        {
+          "hanzi": "女儿",
+          "pinyin": "nǚ'ér"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou"
+        },
+        {
+          "hanzi": "人",
+          "pinyin": "rén"
+        }
+      ],
+      "answerHanzi": "教室",
+      "answerPinyin": "jiàoshì",
+      "acceptedInputs": [
+        "教室",
+        "jiàoshì",
+        "jiaoshi"
+      ],
+      "translationVi": "Chúng tôi học tiếng Hán ở phòng học lớn.",
+      "noteVi": "学习汉语: học tiếng Hán."
+    },
+    {
+      "id": "l6-s6",
+      "contextVi": "Quyển sách tiếng Hán kia vô cùng dày (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "那",
+          "pinyin": "nà",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn"
+        },
+        {
+          "hanzi": "汉语",
+          "pinyin": "Hànyǔ"
+        },
+        {
+          "hanzi": "书",
+          "pinyin": "shū"
+        },
+        {
+          "hanzi": "厚",
+          "pinyin": "hòu"
+        },
+        {
+          "hanzi": "极了",
+          "pinyin": "jí le",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "那",
+          "answerPinyin": "nà",
+          "acceptedInputs": [
+            "那",
+            "nà",
+            "na"
+          ],
+          "options": [
+            {
+              "hanzi": "那",
+              "pinyin": "nà"
+            },
+            {
+              "hanzi": "这",
+              "pinyin": "zhè"
+            },
+            {
+              "hanzi": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "hanzi": "你",
+              "pinyin": "nǐ"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "极了",
+          "answerPinyin": "jí le",
+          "acceptedInputs": [
+            "极了",
+            "jí le",
+            "ji le",
+            "jile"
+          ],
+          "options": [
+            {
+              "hanzi": "极了",
+              "pinyin": "jí le"
+            },
+            {
+              "hanzi": "一下儿",
+              "pinyin": "yíxiàr"
+            },
+            {
+              "hanzi": "吗",
+              "pinyin": "ma"
+            },
+            {
+              "hanzi": "呢",
+              "pinyin": "ne"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "那",
+          "pinyin": "nà"
+        },
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        }
+      ],
+      "answerHanzi": "那",
+      "answerPinyin": "nà",
+      "acceptedInputs": [
+        "那",
+        "nà",
+        "na"
+      ],
+      "translationVi": "Quyển sách tiếng Hán kia dày vô cùng.",
+      "noteVi": "Tính từ + 极了 biểu thị mức độ rất cao."
+    }
+  ],
+  "matchingSets": [
+    {
+      "id": "l6-m1",
+      "title": "Lượt 1: Giới thiệu & Học tập",
+      "pairs": [
+        {
+          "id": "p1",
+          "hanzi": "班",
+          "pinyin": "bān",
+          "meaningVi": "Lớp học"
+        },
+        {
+          "id": "p2",
+          "hanzi": "聪明",
+          "pinyin": "cōngming",
+          "meaningVi": "Thông minh"
+        },
+        {
+          "id": "p3",
+          "hanzi": "大",
+          "pinyin": "dà",
+          "meaningVi": "To, lớn"
+        },
+        {
+          "id": "p4",
+          "hanzi": "的",
+          "pinyin": "de",
+          "meaningVi": "Của (trợ từ kết cấu)"
+        },
+        {
+          "id": "p5",
+          "hanzi": "高兴",
+          "pinyin": "gāoxìng",
+          "meaningVi": "Vui vẻ, phấn khởi"
+        }
+      ]
+    },
+    {
+      "id": "l6-m2",
+      "title": "Lượt 2: Tính từ miêu tả",
+      "pairs": [
+        {
+          "id": "p6",
+          "hanzi": "汉语",
+          "pinyin": "Hànyǔ",
+          "meaningVi": "Tiếng Hán"
+        },
+        {
+          "id": "p7",
+          "hanzi": "和",
+          "pinyin": "hé",
+          "meaningVi": "Và, cùng với"
+        },
+        {
+          "id": "p8",
+          "hanzi": "厚",
+          "pinyin": "hòu",
+          "meaningVi": "Dày"
+        },
+        {
+          "id": "p9",
+          "hanzi": "极了",
+          "pinyin": "jí le",
+          "meaningVi": "Vô cùng, cực kỳ"
+        },
+        {
+          "id": "p10",
+          "hanzi": "教室",
+          "pinyin": "jiàoshì",
+          "meaningVi": "Phòng học"
+        }
+      ]
+    }
+  ],
+  "speakingSentences": [
+    {
+      "id": "l6-sp1",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "来",
+          "pinyin": "lái"
+        },
+        {
+          "hanzi": "介绍",
+          "pinyin": "jièshào"
+        },
+        {
+          "hanzi": "一下儿",
+          "pinyin": "yíxiàr"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "hanzi": "班",
+          "pinyin": "bān"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "xīn"
+        },
+        {
+          "hanzi": "同学",
+          "pinyin": "tóngxué"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Để tôi giới thiệu một chút, đây là bạn học mới của lớp chúng tôi.",
+      "focusTipVi": "Đọc cuốn lưỡi nhẹ 一下儿 (yíxiàr)."
+    },
+    {
+      "id": "l6-sp2",
+      "segments": [
+        {
+          "hanzi": "认识",
+          "pinyin": "rènshi"
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "高兴",
+          "pinyin": "gāoxìng"
+        },
+        {
+          "hanzi": "极了",
+          "pinyin": "jí le"
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Quen biết bạn tôi vui vô cùng!",
+      "focusTipVi": "Đọc thanh nhẹ ở 识 trong 认识 (rènshi)."
+    },
+    {
+      "id": "l6-sp3",
+      "segments": [
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "留学生",
+          "pinyin": "liúxuéshēng"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí"
+        },
+        {
+          "hanzi": "汉语",
+          "pinyin": "Hànyǔ"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Chúng tôi đều là lưu học sinh, chúng tôi học tiếng Hán.",
+      "focusTipVi": "Nhấn rõ 汉语 (Hànyǔ) với thanh 4 + thanh 3."
+    }
+  ],
+  "readingPassage": {
+    "title": "Làm quen bạn học mới (Hội thoại Bài 6)",
+    "type": "dialogue",
+    "lines": [
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "来",
+            "pinyin": "lái"
+          },
+          {
+            "hanzi": "介绍",
+            "pinyin": "jièshào"
+          },
+          {
+            "hanzi": "一下儿",
+            "pinyin": "yíxiàr"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "这",
+            "pinyin": "zhè"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "新",
+            "pinyin": "xīn"
+          },
+          {
+            "hanzi": "朋友",
+            "pinyin": "péngyou"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "他",
+            "pinyin": "tā"
+          },
+          {
+            "hanzi": "也",
+            "pinyin": "yě"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "我们",
+            "pinyin": "wǒmen"
+          },
+          {
+            "hanzi": "班",
+            "pinyin": "bān"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "留学生",
+            "pinyin": "liúxuéshēng"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Thưa thầy/cô, em xin giới thiệu một chút. Đây là bạn mới của em, cậu ấy cũng là lưu học sinh lớp mình."
+      },
+      {
+        "speaker": "B",
+        "segments": [
+          {
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "您",
+            "pinyin": "nín"
+          },
+          {
+            "hanzi": "好",
+            "pinyin": "hǎo"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "认识",
+            "pinyin": "rènshi"
+          },
+          {
+            "hanzi": "您",
+            "pinyin": "nín"
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "很",
+            "pinyin": "hěn"
+          },
+          {
+            "hanzi": "高兴",
+            "pinyin": "gāoxìng"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Em chào thầy/cô ạ! Em rất vui được quen biết thầy/cô!"
+      },
+      {
+        "speaker": "老师",
+        "segments": [
+          {
+            "hanzi": "你好",
+            "pinyin": "nǐ hǎo"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "你们",
+            "pinyin": "nǐmen"
+          },
+          {
+            "hanzi": "都",
+            "pinyin": "dōu"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          {
+            "hanzi": "大",
+            "pinyin": "dà"
+          },
+          {
+            "hanzi": "教室",
+            "pinyin": "jiàoshì"
+          },
+          {
+            "hanzi": "学习",
+            "pinyin": "xuéxí"
+          },
+          {
+            "hanzi": "汉语",
+            "pinyin": "Hànyǔ"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "这",
+            "pinyin": "zhè"
+          },
+          {
+            "hanzi": "是",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "你们",
+            "pinyin": "nǐmen"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "新",
+            "pinyin": "xīn"
+          },
+          {
+            "hanzi": "汉语",
+            "pinyin": "Hànyǔ"
+          },
+          {
+            "hanzi": "书",
+            "pinyin": "shū"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Chào em! Các em đều học tiếng Hán ở phòng học lớn. Đây là sách tiếng Hán mới của các em."
+      },
+      {
+        "speaker": "B",
+        "segments": [
+          {
+            "hanzi": "谢谢",
+            "pinyin": "xièxie"
+          },
+          {
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "这",
+            "pinyin": "zhè"
+          },
+          {
+            "hanzi": "本",
+            "pinyin": "běn"
+          },
+          {
+            "hanzi": "书",
+            "pinyin": "shū"
+          },
+          {
+            "hanzi": "漂亮",
+            "pinyin": "piàoliang"
+          },
+          {
+            "hanzi": "极了",
+            "pinyin": "jí le"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Cảm ơn thầy/cô! Quyển sách này đẹp vô cùng!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l6-r1",
+        "question": "Người B có quan hệ thế nào với người A?",
+        "options": [
+          "Là bạn mới và bạn cùng lớp",
+          "Là anh trai của A",
+          "Là thầy giáo của A",
+          "Là em gái của A"
+        ],
+        "answer": "Là bạn mới và bạn cùng lớp",
+        "explanation": "A giới thiệu: 这是我的新朋友，他也是我们班的留学生。"
+      },
+      {
+        "id": "l6-r2",
+        "question": "Họ học tiếng Hán ở đâu?",
+        "options": [
+          "Ở phòng học lớn (大教室)",
+          "Ở thư viện",
+          "Ở ký túc xá",
+          "Ở hiệu sách"
+        ],
+        "answer": "Ở phòng học lớn (大教室)",
+        "explanation": "Thầy/cô nói: 你们都在大教室学习汉语。"
+      },
+      {
+        "id": "l6-r3",
+        "question": "Người B nhận xét quyển sách tiếng Hán mới thế nào?",
+        "options": [
+          "Vô cùng đẹp (漂亮极了)",
+          "Rất dày",
+          "Rất nhỏ",
+          "Không đẹp"
+        ],
+        "answer": "Vô cùng đẹp (漂亮极了)",
+        "explanation": "Câu cuối: 这本书漂亮极了！"
+      }
+    ]
+  }
+}

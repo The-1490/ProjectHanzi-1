@@ -1,0 +1,1627 @@
+{
+  "lessonNumber": 15,
+  "id": "lesson-15",
+  "title": "Bài 15: Giao thông & Chỉ đường",
+  "subtitle": "Phương tiện (地铁/公共汽车/出租车/火车/飞机), chỉ đường với 往/一直/拐 và liên từ 先...然后...",
+  "grammarHighlights": [
+    {
+      "pattern": "先...然后... (Trước tiên... sau đó...)",
+      "explanation": "Diễn tả trình tự 2 hành động liên tiếp (先一直走，然后往右拐)."
+    },
+    {
+      "pattern": "往 + Phương hướng + 走 / 拐",
+      "explanation": "Giới từ 往 chỉ hướng di chuyển (往前走: đi thẳng về trước; 往左拐: rẽ trái)."
+    },
+    {
+      "pattern": "Phân biệt 或者 (hoặc là - câu kể) và 还是 (hay là - câu hỏi)",
+      "explanation": "Câu trần thuật dùng 或者 (坐地铁或者坐公共汽车); câu hỏi lựa chọn dùng 还是."
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "l15-q1",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "车",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "chē",
+        "dào",
+        "dìtiě",
+        "fēijī"
+      ],
+      "answer": "chē",
+      "meaningVi": "Xe",
+      "hanzi": "车",
+      "pinyin": "chē"
+    },
+    {
+      "id": "l15-q2",
+      "direction": "hanzi-to-meaning",
+      "prompt": "飞机",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Máy bay",
+        "Xe buýt công cộng",
+        "Ki-lô-mét (km)",
+        "Rẽ, quẹo"
+      ],
+      "answer": "Máy bay",
+      "meaningVi": "Máy bay",
+      "hanzi": "飞机",
+      "pinyin": "fēijī"
+    },
+    {
+      "id": "l15-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Qua, đi qua",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "过",
+        "拐",
+        "还是",
+        "花"
+      ],
+      "answer": "过",
+      "meaningVi": "Qua, đi qua",
+      "hanzi": "过",
+      "pinyin": "guò"
+    },
+    {
+      "id": "l15-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "huòzhě",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "或者",
+        "花",
+        "火车",
+        "车"
+      ],
+      "answer": "或者",
+      "meaningVi": "Hoặc là (câu trần thuật)",
+      "hanzi": "或者",
+      "pinyin": "huòzhě"
+    },
+    {
+      "id": "l15-q5",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "宽",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "kuān",
+        "chūzūchē",
+        "dào",
+        "dìtiě"
+      ],
+      "answer": "kuān",
+      "meaningVi": "Rộng",
+      "hanzi": "宽",
+      "pinyin": "kuān"
+    },
+    {
+      "id": "l15-q6",
+      "direction": "hanzi-to-meaning",
+      "prompt": "马路",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Đường cái, đại lộ",
+        "Máy bay",
+        "Xe buýt công cộng",
+        "Ki-lô-mét (km)"
+      ],
+      "answer": "Đường cái, đại lộ",
+      "meaningVi": "Đường cái, đại lộ",
+      "hanzi": "马路",
+      "pinyin": "mǎlù"
+    },
+    {
+      "id": "l15-q7",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Sau đó, tiếp theo",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "然后",
+        "拐",
+        "过",
+        "还是"
+      ],
+      "answer": "然后",
+      "meaningVi": "Sau đó, tiếp theo",
+      "hanzi": "然后",
+      "pinyin": "ránhòu"
+    },
+    {
+      "id": "l15-q8",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "xiān",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "先",
+        "花",
+        "火车",
+        "车"
+      ],
+      "answer": "先",
+      "meaningVi": "Trước tiên, trước",
+      "hanzi": "先",
+      "pinyin": "xiān"
+    }
+  ],
+  "sentenceQuestions": [
+    {
+      "id": "l15-s1",
+      "contextVi": "Chỉ đường: Trước tiên đi thẳng, đến ngã tư rồi rẽ phải (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "先",
+          "pinyin": "xiān",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "一直",
+          "pinyin": "yìzhí",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "走",
+          "pinyin": "zǒu"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "到",
+          "pinyin": "dào"
+        },
+        {
+          "hanzi": "路口",
+          "pinyin": "lùkǒu"
+        },
+        {
+          "hanzi": "然后",
+          "pinyin": "ránhòu",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "往",
+          "pinyin": "wǎng"
+        },
+        {
+          "hanzi": "右边",
+          "pinyin": "yòubian"
+        },
+        {
+          "hanzi": "拐",
+          "pinyin": "guǎi"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "先",
+          "answerPinyin": "xiān",
+          "acceptedInputs": [
+            "先",
+            "xiān",
+            "xian"
+          ],
+          "options": [
+            {
+              "hanzi": "先",
+              "pinyin": "xiān"
+            },
+            {
+              "hanzi": "或者",
+              "pinyin": "huòzhě"
+            },
+            {
+              "hanzi": "可是",
+              "pinyin": "kěshì"
+            },
+            {
+              "hanzi": "应该",
+              "pinyin": "yīnggāi"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "一直",
+          "answerPinyin": "yìzhí",
+          "acceptedInputs": [
+            "一直",
+            "yìzhí",
+            "yizhi"
+          ],
+          "options": [
+            {
+              "hanzi": "一直",
+              "pinyin": "yìzhí"
+            },
+            {
+              "hanzi": "还是",
+              "pinyin": "háishi"
+            },
+            {
+              "hanzi": "非常",
+              "pinyin": "fēicháng"
+            },
+            {
+              "hanzi": "比较",
+              "pinyin": "bǐjiào"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "然后",
+          "answerPinyin": "ránhòu",
+          "acceptedInputs": [
+            "然后",
+            "ránhòu",
+            "ranhou"
+          ],
+          "options": [
+            {
+              "hanzi": "然后",
+              "pinyin": "ránhòu"
+            },
+            {
+              "hanzi": "不过",
+              "pinyin": "búguò"
+            },
+            {
+              "hanzi": "还是",
+              "pinyin": "háishi"
+            },
+            {
+              "hanzi": "或者",
+              "pinyin": "huòzhě"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "先",
+          "pinyin": "xiān"
+        },
+        {
+          "hanzi": "或者",
+          "pinyin": "huòzhě"
+        },
+        {
+          "hanzi": "可是",
+          "pinyin": "kěshì"
+        },
+        {
+          "hanzi": "应该",
+          "pinyin": "yīnggāi"
+        }
+      ],
+      "answerHanzi": "先",
+      "answerPinyin": "xiān",
+      "acceptedInputs": [
+        "先",
+        "xiān",
+        "xian"
+      ],
+      "translationVi": "Trước tiên đi thẳng, đến ngã tư rồi rẽ sang phải.",
+      "noteVi": "Trình tự chỉ đường chuẩn: 先...然后...."
+    },
+    {
+      "id": "l15-s2",
+      "contextVi": "Đi tàu điện ngầm vừa nhanh vừa thoải mái (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò"
+        },
+        {
+          "hanzi": "地铁",
+          "pinyin": "dìtiě",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "快",
+          "pinyin": "kuài",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "也",
+          "pinyin": "yě"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "舒服",
+          "pinyin": "shūfu",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "地铁",
+          "answerPinyin": "dìtiě",
+          "acceptedInputs": [
+            "地铁",
+            "dìtiě",
+            "ditie"
+          ],
+          "options": [
+            {
+              "hanzi": "地铁",
+              "pinyin": "dìtiě"
+            },
+            {
+              "hanzi": "礼物",
+              "pinyin": "lǐwù"
+            },
+            {
+              "hanzi": "技术",
+              "pinyin": "jìshù"
+            },
+            {
+              "hanzi": "花",
+              "pinyin": "huā"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "快",
+          "answerPinyin": "kuài",
+          "acceptedInputs": [
+            "快",
+            "kuài",
+            "kuai"
+          ],
+          "options": [
+            {
+              "hanzi": "快",
+              "pinyin": "kuài"
+            },
+            {
+              "hanzi": "重",
+              "pinyin": "zhòng"
+            },
+            {
+              "hanzi": "宽",
+              "pinyin": "kuān"
+            },
+            {
+              "hanzi": "老",
+              "pinyin": "lǎo"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "舒服",
+          "answerPinyin": "shūfu",
+          "acceptedInputs": [
+            "舒服",
+            "shūfu",
+            "shufu"
+          ],
+          "options": [
+            {
+              "hanzi": "舒服",
+              "pinyin": "shūfu"
+            },
+            {
+              "hanzi": "咸",
+              "pinyin": "xián"
+            },
+            {
+              "hanzi": "苦",
+              "pinyin": "kǔ"
+            },
+            {
+              "hanzi": "辣",
+              "pinyin": "là"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "地铁",
+          "pinyin": "dìtiě"
+        },
+        {
+          "hanzi": "礼物",
+          "pinyin": "lǐwù"
+        },
+        {
+          "hanzi": "技术",
+          "pinyin": "jìshù"
+        },
+        {
+          "hanzi": "花",
+          "pinyin": "huā"
+        }
+      ],
+      "answerHanzi": "地铁",
+      "answerPinyin": "dìtiě",
+      "acceptedInputs": [
+        "地铁",
+        "dìtiě",
+        "ditie"
+      ],
+      "translationVi": "Đi tàu điện ngầm rất nhanh, cũng rất thoải mái.",
+      "noteVi": "地铁 (tàu điện ngầm), 快 (nhanh), 舒服 (thoải mái)."
+    },
+    {
+      "id": "l15-s3",
+      "contextVi": "Đi bộ khoảng 500 mét là đến trạm xe buýt (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "走",
+          "pinyin": "zǒu",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ"
+        },
+        {
+          "hanzi": "百",
+          "pinyin": "bǎi"
+        },
+        {
+          "hanzi": "米",
+          "pinyin": "mǐ",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "就",
+          "pinyin": "jiù"
+        },
+        {
+          "hanzi": "到",
+          "pinyin": "dào",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "公共汽车",
+          "pinyin": "gōnggòng qìchē"
+        },
+        {
+          "hanzi": "站",
+          "pinyin": "zhàn"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "走",
+          "answerPinyin": "zǒu",
+          "acceptedInputs": [
+            "走",
+            "zǒu",
+            "zou"
+          ],
+          "options": [
+            {
+              "hanzi": "走",
+              "pinyin": "zǒu"
+            },
+            {
+              "hanzi": "骑",
+              "pinyin": "qí"
+            },
+            {
+              "hanzi": "拐",
+              "pinyin": "guǎi"
+            },
+            {
+              "hanzi": "送",
+              "pinyin": "sòng"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "米",
+          "answerPinyin": "mǐ",
+          "acceptedInputs": [
+            "米",
+            "mǐ",
+            "mi"
+          ],
+          "options": [
+            {
+              "hanzi": "米",
+              "pinyin": "mǐ"
+            },
+            {
+              "hanzi": "公里",
+              "pinyin": "gōnglǐ"
+            },
+            {
+              "hanzi": "站",
+              "pinyin": "zhàn"
+            },
+            {
+              "hanzi": "路",
+              "pinyin": "lù"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "到",
+          "answerPinyin": "dào",
+          "acceptedInputs": [
+            "到",
+            "dào",
+            "dao"
+          ],
+          "options": [
+            {
+              "hanzi": "到",
+              "pinyin": "dào"
+            },
+            {
+              "hanzi": "过",
+              "pinyin": "guò"
+            },
+            {
+              "hanzi": "拐",
+              "pinyin": "guǎi"
+            },
+            {
+              "hanzi": "送",
+              "pinyin": "sòng"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "走",
+          "pinyin": "zǒu"
+        },
+        {
+          "hanzi": "骑",
+          "pinyin": "qí"
+        },
+        {
+          "hanzi": "拐",
+          "pinyin": "guǎi"
+        },
+        {
+          "hanzi": "送",
+          "pinyin": "sòng"
+        }
+      ],
+      "answerHanzi": "走",
+      "answerPinyin": "zǒu",
+      "acceptedInputs": [
+        "走",
+        "zǒu",
+        "zou"
+      ],
+      "translationVi": "Đi bộ 500 mét là đến bến xe buýt rồi.",
+      "noteVi": "就到...了: là đến nơi rồi."
+    },
+    {
+      "id": "l15-s4",
+      "contextVi": "Cuối tuần tôi đi xe đạp hoặc đi taxi (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "周末",
+          "pinyin": "zhōumò",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "骑",
+          "pinyin": "qí"
+        },
+        {
+          "hanzi": "自行车",
+          "pinyin": "zìxíngchē"
+        },
+        {
+          "hanzi": "或者",
+          "pinyin": "huòzhě",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò"
+        },
+        {
+          "hanzi": "出租车",
+          "pinyin": "chūzūchē"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "周末",
+          "answerPinyin": "zhōumò",
+          "acceptedInputs": [
+            "周末",
+            "zhōumò",
+            "zhoumo"
+          ],
+          "options": [
+            {
+              "hanzi": "周末",
+              "pinyin": "zhōumò"
+            },
+            {
+              "hanzi": "路口",
+              "pinyin": "lùkǒu"
+            },
+            {
+              "hanzi": "马路",
+              "pinyin": "mǎlù"
+            },
+            {
+              "hanzi": "礼物",
+              "pinyin": "lǐwù"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "或者",
+          "answerPinyin": "huòzhě",
+          "acceptedInputs": [
+            "或者",
+            "huòzhě",
+            "huozhe"
+          ],
+          "options": [
+            {
+              "hanzi": "或者",
+              "pinyin": "huòzhě"
+            },
+            {
+              "hanzi": "还是",
+              "pinyin": "háishi"
+            },
+            {
+              "hanzi": "可是",
+              "pinyin": "kěshì"
+            },
+            {
+              "hanzi": "应该",
+              "pinyin": "yīnggāi"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "周末",
+          "pinyin": "zhōumò"
+        },
+        {
+          "hanzi": "路口",
+          "pinyin": "lùkǒu"
+        },
+        {
+          "hanzi": "马路",
+          "pinyin": "mǎlù"
+        },
+        {
+          "hanzi": "礼物",
+          "pinyin": "lǐwù"
+        }
+      ],
+      "answerHanzi": "周末",
+      "answerPinyin": "zhōumò",
+      "acceptedInputs": [
+        "周末",
+        "zhōumò",
+        "zhoumo"
+      ],
+      "translationVi": "Cuối tuần tôi đạp xe đạp hoặc đi taxi.",
+      "noteVi": "Trong câu trần thuật dùng 或者 (hoặc là)."
+    },
+    {
+      "id": "l15-s5",
+      "contextVi": "Con đường lớn này rất rộng, qua đường cần chú ý (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "条",
+          "pinyin": "tiáo"
+        },
+        {
+          "hanzi": "马路",
+          "pinyin": "mǎlù",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "宽",
+          "pinyin": "kuān",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "过",
+          "pinyin": "guò"
+        },
+        {
+          "hanzi": "马路",
+          "pinyin": "mǎlù"
+        },
+        {
+          "hanzi": "应该",
+          "pinyin": "yīnggāi"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn"
+        },
+        {
+          "hanzi": "车",
+          "pinyin": "chē"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "马路",
+          "answerPinyin": "mǎlù",
+          "acceptedInputs": [
+            "马路",
+            "mǎlù",
+            "malu"
+          ],
+          "options": [
+            {
+              "hanzi": "马路",
+              "pinyin": "mǎlù"
+            },
+            {
+              "hanzi": "飞机",
+              "pinyin": "fēijī"
+            },
+            {
+              "hanzi": "火车",
+              "pinyin": "huǒchē"
+            },
+            {
+              "hanzi": "礼物",
+              "pinyin": "lǐwù"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "宽",
+          "answerPinyin": "kuān",
+          "acceptedInputs": [
+            "宽",
+            "kuān",
+            "kuan"
+          ],
+          "options": [
+            {
+              "hanzi": "宽",
+              "pinyin": "kuān"
+            },
+            {
+              "hanzi": "重",
+              "pinyin": "zhòng"
+            },
+            {
+              "hanzi": "甜",
+              "pinyin": "tián"
+            },
+            {
+              "hanzi": "酸",
+              "pinyin": "suān"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "马路",
+          "pinyin": "mǎlù"
+        },
+        {
+          "hanzi": "飞机",
+          "pinyin": "fēijī"
+        },
+        {
+          "hanzi": "火车",
+          "pinyin": "huǒchē"
+        },
+        {
+          "hanzi": "礼物",
+          "pinyin": "lǐwù"
+        }
+      ],
+      "answerHanzi": "马路",
+      "answerPinyin": "mǎlù",
+      "acceptedInputs": [
+        "马路",
+        "mǎlù",
+        "malu"
+      ],
+      "translationVi": "Con đường cái này rất rộng, sang đường nên nhìn xe.",
+      "noteVi": "马路 (đường cái), 宽 (rộng), 过马路 (qua đường)."
+    },
+    {
+      "id": "l15-s6",
+      "contextVi": "Tôi mua hoa và quà tặng bạn, nhưng mà hơi nặng (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le"
+        },
+        {
+          "hanzi": "花",
+          "pinyin": "huā"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé"
+        },
+        {
+          "hanzi": "礼物",
+          "pinyin": "lǐwù",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "送",
+          "pinyin": "sòng"
+        },
+        {
+          "hanzi": "给",
+          "pinyin": "gěi"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "可是",
+          "pinyin": "kěshì",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "有点儿",
+          "pinyin": "yǒudiǎnr"
+        },
+        {
+          "hanzi": "重",
+          "pinyin": "zhòng"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "礼物",
+          "answerPinyin": "lǐwù",
+          "acceptedInputs": [
+            "礼物",
+            "lǐwù",
+            "liwu"
+          ],
+          "options": [
+            {
+              "hanzi": "礼物",
+              "pinyin": "lǐwù"
+            },
+            {
+              "hanzi": "地铁",
+              "pinyin": "dìtiě"
+            },
+            {
+              "hanzi": "站",
+              "pinyin": "zhàn"
+            },
+            {
+              "hanzi": "路口",
+              "pinyin": "lùkǒu"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "可是",
+          "answerPinyin": "kěshì",
+          "acceptedInputs": [
+            "可是",
+            "kěshì",
+            "keshi"
+          ],
+          "options": [
+            {
+              "hanzi": "可是",
+              "pinyin": "kěshì"
+            },
+            {
+              "hanzi": "然后",
+              "pinyin": "ránhòu"
+            },
+            {
+              "hanzi": "或者",
+              "pinyin": "huòzhě"
+            },
+            {
+              "hanzi": "先",
+              "pinyin": "xiān"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "礼物",
+          "pinyin": "lǐwù"
+        },
+        {
+          "hanzi": "地铁",
+          "pinyin": "dìtiě"
+        },
+        {
+          "hanzi": "站",
+          "pinyin": "zhàn"
+        },
+        {
+          "hanzi": "路口",
+          "pinyin": "lùkǒu"
+        }
+      ],
+      "answerHanzi": "礼物",
+      "answerPinyin": "lǐwù",
+      "acceptedInputs": [
+        "礼物",
+        "lǐwù",
+        "liwu"
+      ],
+      "translationVi": "Tôi mua hoa và quà tặng bạn, nhưng mà hơi nặng.",
+      "noteVi": "可是 biểu thị ý tương phản \"nhưng mà\"."
+    }
+  ],
+  "matchingSets": [
+    {
+      "id": "l15-m1",
+      "title": "Lượt 1: Phương tiện giao thông",
+      "pairs": [
+        {
+          "id": "p1",
+          "hanzi": "车",
+          "pinyin": "chē",
+          "meaningVi": "Xe"
+        },
+        {
+          "id": "p2",
+          "hanzi": "出租车",
+          "pinyin": "chūzūchē",
+          "meaningVi": "Xe taxi"
+        },
+        {
+          "id": "p3",
+          "hanzi": "到",
+          "pinyin": "dào",
+          "meaningVi": "Đến, tới"
+        },
+        {
+          "id": "p4",
+          "hanzi": "地铁",
+          "pinyin": "dìtiě",
+          "meaningVi": "Tàu điện ngầm"
+        },
+        {
+          "id": "p5",
+          "hanzi": "飞机",
+          "pinyin": "fēijī",
+          "meaningVi": "Máy bay"
+        }
+      ]
+    },
+    {
+      "id": "l15-m2",
+      "title": "Lượt 2: Chỉ đường & Liên từ",
+      "pairs": [
+        {
+          "id": "p6",
+          "hanzi": "公共汽车",
+          "pinyin": "gōnggòng qìchē",
+          "meaningVi": "Xe buýt công cộng"
+        },
+        {
+          "id": "p7",
+          "hanzi": "公里",
+          "pinyin": "gōnglǐ",
+          "meaningVi": "Ki-lô-mét (km)"
+        },
+        {
+          "id": "p8",
+          "hanzi": "拐",
+          "pinyin": "guǎi",
+          "meaningVi": "Rẽ, quẹo"
+        },
+        {
+          "id": "p9",
+          "hanzi": "过",
+          "pinyin": "guò",
+          "meaningVi": "Qua, đi qua"
+        },
+        {
+          "id": "p10",
+          "hanzi": "还是",
+          "pinyin": "háishi",
+          "meaningVi": "Vẫn nên, tốt hơn là (phó từ)"
+        }
+      ]
+    }
+  ],
+  "speakingSentences": [
+    {
+      "id": "l15-sp1",
+      "segments": [
+        {
+          "hanzi": "先",
+          "pinyin": "xiān"
+        },
+        {
+          "hanzi": "一直",
+          "pinyin": "yìzhí"
+        },
+        {
+          "hanzi": "往",
+          "pinyin": "wǎng"
+        },
+        {
+          "hanzi": "前边",
+          "pinyin": "qiánbian"
+        },
+        {
+          "hanzi": "走",
+          "pinyin": "zǒu"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "到",
+          "pinyin": "dào"
+        },
+        {
+          "hanzi": "路口",
+          "pinyin": "lùkǒu"
+        },
+        {
+          "hanzi": "然后",
+          "pinyin": "ránhòu"
+        },
+        {
+          "hanzi": "往",
+          "pinyin": "wǎng"
+        },
+        {
+          "hanzi": "左边",
+          "pinyin": "zuǒbian"
+        },
+        {
+          "hanzi": "拐",
+          "pinyin": "guǎi"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Trước tiên đi thẳng về phía trước, đến ngã tư rồi rẽ trái.",
+      "focusTipVi": "Đọc rõ các từ chỉ hướng 一直 (yìzhí), 路口 (lùkǒu), 拐 (guǎi)."
+    },
+    {
+      "id": "l15-sp2",
+      "segments": [
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò"
+        },
+        {
+          "hanzi": "地铁",
+          "pinyin": "dìtiě"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "快",
+          "pinyin": "kuài"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "也",
+          "pinyin": "yě"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "舒服",
+          "pinyin": "shūfu"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Đi tàu điện ngầm rất nhanh, cũng rất thoải mái.",
+      "focusTipVi": "Đọc thanh nhẹ âm 2 của 舒服 (shūfu)."
+    },
+    {
+      "id": "l15-sp3",
+      "segments": [
+        {
+          "hanzi": "周末",
+          "pinyin": "zhōumò"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò"
+        },
+        {
+          "hanzi": "火车",
+          "pinyin": "huǒchē"
+        },
+        {
+          "hanzi": "或者",
+          "pinyin": "huòzhě"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò"
+        },
+        {
+          "hanzi": "飞机",
+          "pinyin": "fēijī"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Cuối tuần tôi đi tàu hỏa hoặc đi máy bay.",
+      "focusTipVi": "Phân biệt 火车 (huǒchē) và 汽车 (qìchē)."
+    }
+  ],
+  "readingPassage": {
+    "title": "Hỏi đường ra ga tàu điện ngầm (Hội thoại Bài 15)",
+    "type": "dialogue",
+    "lines": [
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "请问",
+            "pinyin": "qǐngwèn"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "地铁",
+            "pinyin": "dìtiě"
+          },
+          {
+            "hanzi": "站",
+            "pinyin": "zhàn"
+          },
+          {
+            "hanzi": "离",
+            "pinyin": "lí"
+          },
+          {
+            "hanzi": "这儿",
+            "pinyin": "zhèr"
+          },
+          {
+            "hanzi": "远",
+            "pinyin": "yuǎn"
+          },
+          {
+            "hanzi": "吗",
+            "pinyin": "ma"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Xin hỏi, ga tàu điện ngầm cách đây có xa không?"
+      },
+      {
+        "speaker": "B",
+        "segments": [
+          {
+            "hanzi": "不",
+            "pinyin": "bù"
+          },
+          {
+            "hanzi": "远",
+            "pinyin": "yuǎn"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "公里",
+            "pinyin": "gōnglǐ"
+          },
+          {
+            "hanzi": "左右",
+            "pinyin": "zuǒyòu"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "走",
+            "pinyin": "zǒu"
+          },
+          {
+            "hanzi": "路",
+            "pinyin": "lù"
+          },
+          {
+            "hanzi": "十",
+            "pinyin": "shí"
+          },
+          {
+            "hanzi": "分",
+            "pinyin": "fēn"
+          },
+          {
+            "hanzi": "就",
+            "pinyin": "jiù"
+          },
+          {
+            "hanzi": "到",
+            "pinyin": "dào"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Không xa, khoảng 1 km. Đi bộ mười phút là đến."
+      },
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "请问",
+            "pinyin": "qǐngwèn"
+          },
+          {
+            "hanzi": "怎么",
+            "pinyin": "zěnme"
+          },
+          {
+            "hanzi": "走",
+            "pinyin": "zǒu"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Xin hỏi đi như thế nào ạ?"
+      },
+      {
+        "speaker": "B",
+        "segments": [
+          {
+            "hanzi": "先",
+            "pinyin": "xiān"
+          },
+          {
+            "hanzi": "一直",
+            "pinyin": "yìzhí"
+          },
+          {
+            "hanzi": "往",
+            "pinyin": "wǎng"
+          },
+          {
+            "hanzi": "东边",
+            "pinyin": "dōngbian"
+          },
+          {
+            "hanzi": "走",
+            "pinyin": "zǒu"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "过",
+            "pinyin": "guò"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "个",
+            "pinyin": "gè"
+          },
+          {
+            "hanzi": "大",
+            "pinyin": "dà"
+          },
+          {
+            "hanzi": "马路",
+            "pinyin": "mǎlù"
+          },
+          {
+            "hanzi": "路口",
+            "pinyin": "lùkǒu"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "然后",
+            "pinyin": "ránhòu"
+          },
+          {
+            "hanzi": "往",
+            "pinyin": "wǎng"
+          },
+          {
+            "hanzi": "右边",
+            "pinyin": "yòubian"
+          },
+          {
+            "hanzi": "拐",
+            "pinyin": "guǎi"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "走",
+            "pinyin": "zǒu"
+          },
+          {
+            "hanzi": "两",
+            "pinyin": "liǎng"
+          },
+          {
+            "hanzi": "百",
+            "pinyin": "bǎi"
+          },
+          {
+            "hanzi": "米",
+            "pinyin": "mǐ"
+          },
+          {
+            "hanzi": "就",
+            "pinyin": "jiù"
+          },
+          {
+            "hanzi": "到",
+            "pinyin": "dào"
+          },
+          {
+            "hanzi": "了",
+            "pinyin": "le"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Trước tiên đi thẳng về phía đông, qua một ngã tư đường lớn, sau đó rẽ sang phải, đi bộ 200 mét là đến rồi."
+      },
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "谢谢",
+            "pinyin": "xièxie"
+          },
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "礼物",
+            "pinyin": "lǐwù"
+          },
+          {
+            "hanzi": "有点儿",
+            "pinyin": "yǒudiǎnr"
+          },
+          {
+            "hanzi": "重",
+            "pinyin": "zhòng"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "还是",
+            "pinyin": "háishi"
+          },
+          {
+            "hanzi": "坐",
+            "pinyin": "zuò"
+          },
+          {
+            "hanzi": "出租车",
+            "pinyin": "chūzūchē"
+          },
+          {
+            "hanzi": "吧",
+            "pinyin": "ba"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Cảm ơn bạn! Quà của tôi hơi nặng, tôi vẫn nên đi taxi vậy!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l15-r1",
+        "question": "Ga tàu điện ngầm cách vị trí hiện tại bao xa?",
+        "options": [
+          "Khoảng 1 km (一公里左右)",
+          "Khoảng 5 km",
+          "Rất xa, phải đi máy bay",
+          "Ngay đối diện"
+        ],
+        "answer": "Khoảng 1 km (一公里左右)",
+        "explanation": "B trả lời: 不远，一公里左右。"
+      },
+      {
+        "id": "l15-r2",
+        "question": "Sau khi qua ngã tư đường lớn, cần rẽ hướng nào?",
+        "options": [
+          "Rẽ phải rồi đi 200 mét",
+          "Rẽ trái rồi đi 500 mét",
+          "Quay lại phía sau",
+          "Đi thẳng 10 km"
+        ],
+        "answer": "Rẽ phải rồi đi 200 mét",
+        "explanation": "B chỉ đường: 然后往右边拐，走两百米就到了。"
+      },
+      {
+        "id": "l15-r3",
+        "question": "Cuối cùng người A quyết định đi bằng phương tiện gì và tại sao?",
+        "options": [
+          "Đi taxi vì quà hơi nặng",
+          "Đi xe đạp vì trời mát",
+          "Đi bộ vì rất gần",
+          "Đi xe buýt vì rẻ"
+        ],
+        "answer": "Đi taxi vì quà hơi nặng",
+        "explanation": "Câu cuối: 我礼物有点儿重，我还是坐出租车吧！"
+      }
+    ]
+  }
+}

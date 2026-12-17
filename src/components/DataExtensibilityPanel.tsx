@@ -36,11 +36,26 @@ export function DataExtensibilityPanel({
   const [urlStatus, setUrlStatus] = useState<{ type: 'ok' | 'err'; message: string } | null>(null);
   const [isLoadingUrl, setIsLoadingUrl] = useState(false);
 
-  const [templateLessonNumber, setTemplateLessonNumber] = useState(6);
+  const nextLessonNumber =
+    manifest.lessons.length > 0
+      ? Math.max(...manifest.lessons.map((l) => l.lessonNumber)) + 1
+      : 16;
+  const [templateLessonNumber, setTemplateLessonNumber] = useState(nextLessonNumber);
   const [importStatus, setImportStatus] = useState<{ type: 'ok' | 'err'; message: string } | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
-  const plannedLessons = manifest.lessons.filter((l) => l.status === 'planned');
+  const templateOptions = [
+    {
+      id: `lesson-${nextLessonNumber}`,
+      lessonNumber: nextLessonNumber,
+      label: `Bài ${nextLessonNumber}: Bài mở rộng mới (Tập 2 / bổ sung)`,
+    },
+    ...manifest.lessons.map((l) => ({
+      id: l.id,
+      lessonNumber: l.lessonNumber,
+      label: `${l.title} (${l.wordCount} từ)`,
+    })),
+  ];
 
   const handleApplyUrl = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -144,7 +159,7 @@ export function DataExtensibilityPanel({
           Nguồn dữ liệu &amp; Mở rộng bài học mới
         </h2>
         <p className="mt-2 text-sm text-[#57534E] leading-relaxed">
-          Toàn bộ ngân hàng từ vựng và bộ đề Bài 1–5 được tách riêng dưới dạng các tệp JSON độc lập trong{' '}
+          Toàn bộ ngân hàng từ vựng (432 từ) và bộ đề đủ 15 bài (Bài 1–15) được tách riêng dưới dạng các tệp JSON độc lập trong{' '}
           <code className="font-mono text-xs text-[#1C1917]">public/data/</code>, sẵn sàng chạy trực tiếp trên GitHub Pages hoặc cập nhật từ nguồn lưu trữ ngoài.
         </p>
       </div>
@@ -186,7 +201,7 @@ export function DataExtensibilityPanel({
               Thư mục Google Drive lưu trữ bộ đề
             </div>
             <p className="mt-2 text-sm text-[#57534E] leading-relaxed">
-              Dùng để lưu trữ bảng từ vựng CSV gốc, bản nháp đề thi và tài liệu biên soạn Bài 6–15 trước khi xuất JSON đưa lên website.
+              Dùng để lưu trữ bảng từ vựng CSV gốc, bản nháp đề thi, đoạn văn đọc hiểu và tài liệu biên soạn bổ sung trước khi xuất JSON đưa lên website.
             </p>
           </div>
           <div className="mt-5 pt-4 border-t border-[#F5F5F4] flex items-center justify-between gap-3">
@@ -265,10 +280,10 @@ export function DataExtensibilityPanel({
         {/* Template Export + Live JSON Preview Tester */}
         <div className="bg-white border border-[#E7E5E4] rounded-xl p-6">
           <h3 className="text-base font-semibold text-[#1C1917]">
-            02. Tạo mẫu &amp; Chạy thử Bài mới (Bài 6–15)
+            02. Tạo mẫu &amp; Chạy thử Bài mới (Bài {nextLessonNumber}+ hoặc chỉnh sửa bài cũ)
           </h3>
           <p className="mt-1.5 text-sm text-[#57534E]">
-            Tải tệp JSON mẫu có sẵn từ vựng chuẩn của bài cần soạn, hoặc tải lên tệp JSON để kiểm tra quy tắc ≤ 20 câu và luyện tập thử ngay.
+            Tải tệp JSON mẫu đầy đủ (trắc nghiệm, hoàn chỉnh câu nhiều chỗ trống, nối từ, luyện nói và đọc hiểu), hoặc nạp thử tệp JSON để kiểm tra quy tắc ≤ 20 câu ngay trên trình duyệt.
           </p>
 
           <div className="mt-4 flex flex-wrap items-center gap-2.5">
@@ -276,11 +291,11 @@ export function DataExtensibilityPanel({
               value={templateLessonNumber}
               onChange={(e) => setTemplateLessonNumber(Number(e.target.value))}
               aria-label="Chọn bài học để tạo mẫu JSON"
-              className="px-3 py-2 text-xs font-medium bg-[#FAFAF9] border border-[#D6D3D1] rounded-lg text-[#1C1917] focus:outline-none focus:border-[#B91C1C]"
+              className="px-3 py-2 text-xs font-medium bg-[#FAFAF9] border border-[#D6D3D1] rounded-lg text-[#1C1917] focus:outline-none focus:border-[#B91C1C] max-w-full"
             >
-              {plannedLessons.map((l) => (
-                <option key={l.id} value={l.lessonNumber}>
-                  {l.title} ({l.wordCount} từ)
+              {templateOptions.map((opt) => (
+                <option key={opt.id} value={opt.lessonNumber}>
+                  {opt.label}
                 </option>
               ))}
             </select>

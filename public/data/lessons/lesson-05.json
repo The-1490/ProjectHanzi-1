@@ -6,276 +6,1388 @@
   "grammarHighlights": [
     {
       "pattern": "请问，[Địa điểm] 在哪儿？",
-      "explanation": "Dùng 请问 (xin hỏi) mở đầu lịch sự, theo sau là địa điểm + 在哪儿 (ở đâu) để hỏi vị trí."
+      "explanation": "Dùng 请问 mở đầu lịch sự, theo sau là địa điểm + 在哪儿 (ở đâu)."
     },
     {
-      "pattern": "Phó từ 就 + 在那儿 (Ở ngay đằng kia)",
-      "explanation": "Thêm 就 (jiù) trước 在 để nhấn mạnh địa điểm nằm ngay gần hoặc ngay tại vị trí chỉ định."
+      "pattern": "就 + 在那儿 (Ở ngay đằng kia)",
+      "explanation": "Phó từ 就 nhấn mạnh địa điểm nằm ngay tại vị trí chỉ định."
     },
     {
       "pattern": "Chủ ngữ + 去 + Địa điểm + Động từ",
-      "explanation": "Mẫu câu liên động biểu thị đi đến nơi nào đó để làm việc gì (ví dụ: 我去银行换美元、我去书店买书)."
+      "explanation": "Câu liên động chỉ mục đích đi tới nơi nào để làm gì (我去银行换美元)."
     }
   ],
   "quizQuestions": [
     {
       "id": "l5-q1",
-      "direction": "hanzi-to-meaning",
-      "prompt": "图书馆",
-      "promptSub": "Chọn nghĩa tiếng Việt đúng",
-      "options": ["Thư viện", "Hiệu sách", "Ký túc xá", "Văn phòng"],
-      "answer": "Thư viện",
-      "meaningVi": "Thư viện",
-      "hanzi": "图书馆",
-      "pinyin": "túshūguǎn"
-    },
-    {
-      "id": "l5-q2",
       "direction": "hanzi-to-pinyin",
       "prompt": "办公室",
-      "promptSub": "Chọn phiên âm Pinyin đúng",
-      "options": ["bàngōngshì", "liúxuéshēng", "túshūguǎn", "shāngdiàn"],
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "bàngōngshì",
+        "jiù",
+        "liúxuéshēng",
+        "lóu"
+      ],
       "answer": "bàngōngshì",
       "meaningVi": "Văn phòng",
       "hanzi": "办公室",
       "pinyin": "bàngōngshì"
     },
     {
+      "id": "l5-q2",
+      "direction": "hanzi-to-meaning",
+      "prompt": "就",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Chính là, ngay (phó từ nhấn mạnh)",
+        "Ở đâu, chỗ nào",
+        "Ở kia, chỗ kia",
+        "Xin hỏi"
+      ],
+      "answer": "Chính là, ngay (phó từ nhấn mạnh)",
+      "meaningVi": "Chính là, ngay (phó từ nhấn mạnh)",
+      "hanzi": "就",
+      "pinyin": "jiù"
+    },
+    {
       "id": "l5-q3",
       "direction": "meaning-to-hanzi",
-      "prompt": "Nhà ăn, căng tin",
+      "prompt": "Tòa nhà, tầng lầu",
       "promptSub": "Chọn chữ Hán tương ứng",
-      "options": ["食堂", "宿舍", "商店", "邮局"],
-      "answer": "食堂",
+      "options": [
+        "楼",
+        "去",
+        "商店",
+        "食堂"
+      ],
+      "answer": "楼",
+      "meaningVi": "Tòa nhà, tầng lầu",
+      "hanzi": "楼",
+      "pinyin": "lóu"
+    },
+    {
+      "id": "l5-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "nàr",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "那儿",
+        "书店",
+        "宿舍",
+        "办公室"
+      ],
+      "answer": "那儿",
+      "meaningVi": "Ở kia, chỗ kia",
+      "hanzi": "那儿",
+      "pinyin": "nàr"
+    },
+    {
+      "id": "l5-q5",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "去",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "qù",
+        "hào",
+        "jiù",
+        "liúxuéshēng"
+      ],
+      "answer": "qù",
+      "meaningVi": "Đi",
+      "hanzi": "去",
+      "pinyin": "qù"
+    },
+    {
+      "id": "l5-q6",
+      "direction": "hanzi-to-meaning",
+      "prompt": "食堂",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Nhà ăn, căng tin",
+        "Tòa nhà, tầng lầu",
+        "Ở đâu, chỗ nào",
+        "Ở kia, chỗ kia"
+      ],
+      "answer": "Nhà ăn, căng tin",
       "meaningVi": "Nhà ăn, căng tin",
       "hanzi": "食堂",
       "pinyin": "shítáng"
     },
     {
-      "id": "l5-q4",
-      "direction": "pinyin-to-hanzi",
-      "prompt": "liúxuéshēng",
-      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
-      "options": ["留学生", "图书馆", "办公室", "知道"],
-      "answer": "留学生",
-      "meaningVi": "Lưu học sinh",
-      "hanzi": "留学生",
-      "pinyin": "liúxuéshēng"
-    },
-    {
-      "id": "l5-q5",
-      "direction": "hanzi-to-meaning",
-      "prompt": "银行",
-      "promptSub": "Chọn nghĩa tiếng Việt đúng",
-      "options": ["Ngân hàng", "Bưu điện", "Bệnh viện", "Cửa hàng"],
-      "answer": "Ngân hàng",
-      "meaningVi": "Ngân hàng",
-      "hanzi": "银行",
-      "pinyin": "yínháng"
-    },
-    {
-      "id": "l5-q6",
-      "direction": "hanzi-to-pinyin",
-      "prompt": "邮局",
-      "promptSub": "Chọn phiên âm Pinyin đúng",
-      "options": ["yóujú", "yīyuàn", "yínháng", "shūdiàn"],
-      "answer": "yóujú",
-      "meaningVi": "Bưu điện",
-      "hanzi": "邮局",
-      "pinyin": "yóujú"
-    },
-    {
       "id": "l5-q7",
       "direction": "meaning-to-hanzi",
-      "prompt": "Ở đâu, chỗ nào",
+      "prompt": "Ký túc xá",
       "promptSub": "Chọn chữ Hán tương ứng",
-      "options": ["哪儿", "那儿", "号", "楼"],
-      "answer": "哪儿",
-      "meaningVi": "Ở đâu, chỗ nào",
-      "hanzi": "哪儿",
-      "pinyin": "nǎr"
+      "options": [
+        "宿舍",
+        "请问",
+        "去",
+        "商店"
+      ],
+      "answer": "宿舍",
+      "meaningVi": "Ký túc xá",
+      "hanzi": "宿舍",
+      "pinyin": "sùshè"
     },
     {
       "id": "l5-q8",
-      "direction": "hanzi-to-meaning",
-      "prompt": "知道",
-      "promptSub": "Chọn nghĩa tiếng Việt đúng",
-      "options": ["Biết", "Xin hỏi", "Đi", "Ở, tại"],
-      "answer": "Biết",
-      "meaningVi": "Biết",
-      "hanzi": "知道",
-      "pinyin": "zhīdào"
+      "direction": "pinyin-to-hanzi",
+      "prompt": "yīyuàn",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "医院",
+        "食堂",
+        "书店",
+        "办公室"
+      ],
+      "answer": "医院",
+      "meaningVi": "Bệnh viện",
+      "hanzi": "医院",
+      "pinyin": "yīyuàn"
     }
   ],
   "sentenceQuestions": [
     {
       "id": "l5-s1",
-      "contextVi": "Mở đầu câu hỏi đường lịch sự: Xin hỏi, ký túc xá lưu học sinh ở đâu?",
+      "contextVi": "Xin hỏi, ký túc xá lưu học sinh ở đâu? (3 chỗ trống)",
       "segments": [
-        { "hanzi": "请问", "pinyin": "qǐngwèn", "isBlank": true },
-        { "hanzi": "，", "pinyin": "" },
-        { "hanzi": "留学生", "pinyin": "liúxuéshēng" },
-        { "hanzi": "宿舍", "pinyin": "sùshè" },
-        { "hanzi": "在", "pinyin": "zài" },
-        { "hanzi": "哪儿", "pinyin": "nǎr" },
-        { "hanzi": "？", "pinyin": "" }
+        {
+          "hanzi": "请问",
+          "pinyin": "qǐngwèn",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "留学生",
+          "pinyin": "liúxuéshēng"
+        },
+        {
+          "hanzi": "宿舍",
+          "pinyin": "sùshè",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "哪儿",
+          "pinyin": "nǎr"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "请问",
+          "answerPinyin": "qǐngwèn",
+          "acceptedInputs": [
+            "请问",
+            "qǐngwèn",
+            "qingwen"
+          ],
+          "options": [
+            {
+              "hanzi": "请问",
+              "pinyin": "qǐngwèn"
+            },
+            {
+              "hanzi": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "hanzi": "再见",
+              "pinyin": "zàijiàn"
+            },
+            {
+              "hanzi": "不客气",
+              "pinyin": "bú kèqi"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "宿舍",
+          "answerPinyin": "sùshè",
+          "acceptedInputs": [
+            "宿舍",
+            "sùshè",
+            "sushe"
+          ],
+          "options": [
+            {
+              "hanzi": "宿舍",
+              "pinyin": "sùshè"
+            },
+            {
+              "hanzi": "银行",
+              "pinyin": "yínháng"
+            },
+            {
+              "hanzi": "医院",
+              "pinyin": "yīyuàn"
+            },
+            {
+              "hanzi": "邮局",
+              "pinyin": "yóujú"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "在",
+          "answerPinyin": "zài",
+          "acceptedInputs": [
+            "在",
+            "zài",
+            "zai"
+          ],
+          "options": [
+            {
+              "hanzi": "在",
+              "pinyin": "zài"
+            },
+            {
+              "hanzi": "去",
+              "pinyin": "qù"
+            },
+            {
+              "hanzi": "买",
+              "pinyin": "mǎi"
+            },
+            {
+              "hanzi": "喝",
+              "pinyin": "hē"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "请问", "pinyin": "qǐngwèn" },
-        { "hanzi": "谢谢", "pinyin": "xièxie" },
-        { "hanzi": "再见", "pinyin": "zàijiàn" },
-        { "hanzi": "不客气", "pinyin": "bú kèqi" }
+        {
+          "hanzi": "请问",
+          "pinyin": "qǐngwèn"
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn"
+        },
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi"
+        }
       ],
       "answerHanzi": "请问",
       "answerPinyin": "qǐngwèn",
-      "acceptedInputs": ["请问", "qǐngwèn", "qingwen"],
+      "acceptedInputs": [
+        "请问",
+        "qǐngwèn",
+        "qingwen"
+      ],
       "translationVi": "Xin hỏi, ký túc xá lưu học sinh ở đâu ạ?",
-      "noteVi": "请问 (qǐngwèn) đặt ở đầu câu khi muốn lịch sự nhờ ai đó chỉ đường."
+      "noteVi": "Mẫu câu hỏi đường chuẩn: 请问 + địa điểm + 在哪儿？"
     },
     {
       "id": "l5-s2",
-      "contextVi": "Trả lời vị trí: Thư viện ở đằng kia",
+      "contextVi": "Thư viện ở ngay đằng kia (2 chỗ trống)",
       "segments": [
-        { "hanzi": "图书馆", "pinyin": "túshūguǎn" },
-        { "hanzi": "在", "pinyin": "zài", "isBlank": true },
-        { "hanzi": "那儿", "pinyin": "nàr" },
-        { "hanzi": "。", "pinyin": "" }
+        {
+          "hanzi": "图书馆",
+          "pinyin": "túshūguǎn"
+        },
+        {
+          "hanzi": "就",
+          "pinyin": "jiù",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "那儿",
+          "pinyin": "nàr",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "就",
+          "answerPinyin": "jiù",
+          "acceptedInputs": [
+            "就",
+            "jiù",
+            "jiu"
+          ],
+          "options": [
+            {
+              "hanzi": "就",
+              "pinyin": "jiù"
+            },
+            {
+              "hanzi": "都",
+              "pinyin": "dōu"
+            },
+            {
+              "hanzi": "吗",
+              "pinyin": "ma"
+            },
+            {
+              "hanzi": "呢",
+              "pinyin": "ne"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "那儿",
+          "answerPinyin": "nàr",
+          "acceptedInputs": [
+            "那儿",
+            "nàr",
+            "nar"
+          ],
+          "options": [
+            {
+              "hanzi": "那儿",
+              "pinyin": "nàr"
+            },
+            {
+              "hanzi": "哪儿",
+              "pinyin": "nǎr"
+            },
+            {
+              "hanzi": "号",
+              "pinyin": "hào"
+            },
+            {
+              "hanzi": "楼",
+              "pinyin": "lóu"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "在", "pinyin": "zài" },
-        { "hanzi": "去", "pinyin": "qù" },
-        { "hanzi": "买", "pinyin": "mǎi" },
-        { "hanzi": "喝", "pinyin": "hē" }
-      ],
-      "answerHanzi": "在",
-      "answerPinyin": "zài",
-      "acceptedInputs": ["在", "zài", "zai"],
-      "translationVi": "Thư viện ở đằng kia.",
-      "noteVi": "Động từ 在 (ở, tại) dùng để chỉ vị trí của người hoặc địa điểm."
-    },
-    {
-      "id": "l5-s3",
-      "contextVi": "Tôi đi ngân hàng đổi đô la Mỹ",
-      "segments": [
-        { "hanzi": "我", "pinyin": "wǒ" },
-        { "hanzi": "去", "pinyin": "qù" },
-        { "hanzi": "银行", "pinyin": "yínháng", "isBlank": true },
-        { "hanzi": "换", "pinyin": "huàn" },
-        { "hanzi": "美元", "pinyin": "měiyuán" },
-        { "hanzi": "。", "pinyin": "" }
-      ],
-      "options": [
-        { "hanzi": "银行", "pinyin": "yínháng" },
-        { "hanzi": "食堂", "pinyin": "shítáng" },
-        { "hanzi": "医院", "pinyin": "yīyuàn" },
-        { "hanzi": "宿舍", "pinyin": "sùshè" }
-      ],
-      "answerHanzi": "银行",
-      "answerPinyin": "yínháng",
-      "acceptedInputs": ["银行", "yínháng", "yinhang"],
-      "translationVi": "Tôi đi ngân hàng đổi đô la Mỹ.",
-      "noteVi": "换美元 (đổi đô la Mỹ) diễn ra tại 银行 (ngân hàng)."
-    },
-    {
-      "id": "l5-s4",
-      "contextVi": "Xin lỗi, tôi không biết văn phòng ở đâu",
-      "segments": [
-        { "hanzi": "对不起", "pinyin": "duìbuqǐ" },
-        { "hanzi": "，", "pinyin": "" },
-        { "hanzi": "我", "pinyin": "wǒ" },
-        { "hanzi": "不", "pinyin": "bù" },
-        { "hanzi": "知道", "pinyin": "zhīdào", "isBlank": true },
-        { "hanzi": "办公室", "pinyin": "bàngōngshì" },
-        { "hanzi": "在", "pinyin": "zài" },
-        { "hanzi": "哪儿", "pinyin": "nǎr" },
-        { "hanzi": "。", "pinyin": "" }
-      ],
-      "options": [
-        { "hanzi": "知道", "pinyin": "zhīdào" },
-        { "hanzi": "请问", "pinyin": "qǐngwèn" },
-        { "hanzi": "谢谢", "pinyin": "xièxie" },
-        { "hanzi": "再见", "pinyin": "zàijiàn" }
-      ],
-      "answerHanzi": "知道",
-      "answerPinyin": "zhīdào",
-      "acceptedInputs": ["知道", "zhīdào", "zhidao"],
-      "translationVi": "Xin lỗi, tôi không biết văn phòng ở đâu.",
-      "noteVi": "不知道 (bù zhīdào) nghĩa là không biết."
-    },
-    {
-      "id": "l5-s5",
-      "contextVi": "Nhấn mạnh vị trí ngay gần: Nhà ăn ở ngay đằng kia",
-      "segments": [
-        { "hanzi": "食堂", "pinyin": "shítáng" },
-        { "hanzi": "就", "pinyin": "jiù", "isBlank": true },
-        { "hanzi": "在", "pinyin": "zài" },
-        { "hanzi": "那儿", "pinyin": "nàr" },
-        { "hanzi": "。", "pinyin": "" }
-      ],
-      "options": [
-        { "hanzi": "就", "pinyin": "jiù" },
-        { "hanzi": "都", "pinyin": "dōu" },
-        { "hanzi": "吗", "pinyin": "ma" },
-        { "hanzi": "呢", "pinyin": "ne" }
+        {
+          "hanzi": "就",
+          "pinyin": "jiù"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma"
+        },
+        {
+          "hanzi": "呢",
+          "pinyin": "ne"
+        }
       ],
       "answerHanzi": "就",
       "answerPinyin": "jiù",
-      "acceptedInputs": ["就", "jiù", "jiu"],
-      "translationVi": "Nhà ăn ở ngay đằng kia.",
-      "noteVi": "Phó từ 就 đứng trước 在那儿 nhấn mạnh địa điểm nằm ngay ở đó."
+      "acceptedInputs": [
+        "就",
+        "jiù",
+        "jiu"
+      ],
+      "translationVi": "Thư viện ở ngay đằng kia.",
+      "noteVi": "Phân biệt 那儿 (nàr - ở kia) và 哪儿 (nǎr - ở đâu)."
     },
     {
-      "id": "l5-s6",
-      "contextVi": "Tôi đi hiệu sách mua sách, chị gái đi cửa hàng mua sữa bò",
+      "id": "l5-s3",
+      "contextVi": "Tôi đi ngân hàng đổi đô la Mỹ (3 chỗ trống)",
       "segments": [
-        { "hanzi": "我", "pinyin": "wǒ" },
-        { "hanzi": "去", "pinyin": "qù" },
-        { "hanzi": "书店", "pinyin": "shūdiàn", "isBlank": true },
-        { "hanzi": "买", "pinyin": "mǎi" },
-        { "hanzi": "书", "pinyin": "shū" },
-        { "hanzi": "，", "pinyin": "" },
-        { "hanzi": "姐姐", "pinyin": "jiějie" },
-        { "hanzi": "去", "pinyin": "qù" },
-        { "hanzi": "商店", "pinyin": "shāngdiàn" },
-        { "hanzi": "买", "pinyin": "mǎi" },
-        { "hanzi": "牛奶", "pinyin": "niúnǎi" },
-        { "hanzi": "。", "pinyin": "" }
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "银行",
+          "pinyin": "yínháng",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "换",
+          "pinyin": "huàn",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "美元",
+          "pinyin": "měiyuán"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "去",
+          "answerPinyin": "qù",
+          "acceptedInputs": [
+            "去",
+            "qù",
+            "qu"
+          ],
+          "options": [
+            {
+              "hanzi": "去",
+              "pinyin": "qù"
+            },
+            {
+              "hanzi": "在",
+              "pinyin": "zài"
+            },
+            {
+              "hanzi": "坐",
+              "pinyin": "zuò"
+            },
+            {
+              "hanzi": "听",
+              "pinyin": "tīng"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "银行",
+          "answerPinyin": "yínháng",
+          "acceptedInputs": [
+            "银行",
+            "yínháng",
+            "yinhang"
+          ],
+          "options": [
+            {
+              "hanzi": "银行",
+              "pinyin": "yínháng"
+            },
+            {
+              "hanzi": "食堂",
+              "pinyin": "shítáng"
+            },
+            {
+              "hanzi": "医院",
+              "pinyin": "yīyuàn"
+            },
+            {
+              "hanzi": "宿舍",
+              "pinyin": "sùshè"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "换",
+          "answerPinyin": "huàn",
+          "acceptedInputs": [
+            "换",
+            "huàn",
+            "huan"
+          ],
+          "options": [
+            {
+              "hanzi": "换",
+              "pinyin": "huàn"
+            },
+            {
+              "hanzi": "吃",
+              "pinyin": "chī"
+            },
+            {
+              "hanzi": "喝",
+              "pinyin": "hē"
+            },
+            {
+              "hanzi": "写",
+              "pinyin": "xiě"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "书店", "pinyin": "shūdiàn" },
-        { "hanzi": "医院", "pinyin": "yīyuàn" },
-        { "hanzi": "银行", "pinyin": "yínháng" },
-        { "hanzi": "邮局", "pinyin": "yóujú" }
+        {
+          "hanzi": "去",
+          "pinyin": "qù"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò"
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng"
+        }
+      ],
+      "answerHanzi": "去",
+      "answerPinyin": "qù",
+      "acceptedInputs": [
+        "去",
+        "qù",
+        "qu"
+      ],
+      "translationVi": "Tôi đi ngân hàng đổi đô la Mỹ.",
+      "noteVi": "Câu liên động: 去 + địa điểm + hành động."
+    },
+    {
+      "id": "l5-s4",
+      "contextVi": "Xin lỗi, tôi không biết văn phòng ở đâu (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù"
+        },
+        {
+          "hanzi": "知道",
+          "pinyin": "zhīdào",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "办公室",
+          "pinyin": "bàngōngshì",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "哪儿",
+          "pinyin": "nǎr"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "知道",
+          "answerPinyin": "zhīdào",
+          "acceptedInputs": [
+            "知道",
+            "zhīdào",
+            "zhidao"
+          ],
+          "options": [
+            {
+              "hanzi": "知道",
+              "pinyin": "zhīdào"
+            },
+            {
+              "hanzi": "请问",
+              "pinyin": "qǐngwèn"
+            },
+            {
+              "hanzi": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "hanzi": "再见",
+              "pinyin": "zàijiàn"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "办公室",
+          "answerPinyin": "bàngōngshì",
+          "acceptedInputs": [
+            "办公室",
+            "bàngōngshì",
+            "bangongshi"
+          ],
+          "options": [
+            {
+              "hanzi": "办公室",
+              "pinyin": "bàngōngshì"
+            },
+            {
+              "hanzi": "矿泉水",
+              "pinyin": "kuàngquánshuǐ"
+            },
+            {
+              "hanzi": "词典",
+              "pinyin": "cídiǎn"
+            },
+            {
+              "hanzi": "包子",
+              "pinyin": "bāozi"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "知道",
+          "pinyin": "zhīdào"
+        },
+        {
+          "hanzi": "请问",
+          "pinyin": "qǐngwèn"
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn"
+        }
+      ],
+      "answerHanzi": "知道",
+      "answerPinyin": "zhīdào",
+      "acceptedInputs": [
+        "知道",
+        "zhīdào",
+        "zhidao"
+      ],
+      "translationVi": "Xin lỗi, tôi không biết văn phòng ở đâu.",
+      "noteVi": "不知道 nghĩa là không biết."
+    },
+    {
+      "id": "l5-s5",
+      "contextVi": "Tôi đi hiệu sách mua sách, chị gái đi cửa hàng mua sữa bò (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù"
+        },
+        {
+          "hanzi": "书店",
+          "pinyin": "shūdiàn",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi"
+        },
+        {
+          "hanzi": "书",
+          "pinyin": "shū"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "姐姐",
+          "pinyin": "jiějie"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù"
+        },
+        {
+          "hanzi": "商店",
+          "pinyin": "shāngdiàn",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi"
+        },
+        {
+          "hanzi": "牛奶",
+          "pinyin": "niúnǎi"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "书店",
+          "answerPinyin": "shūdiàn",
+          "acceptedInputs": [
+            "书店",
+            "shūdiàn",
+            "shudian"
+          ],
+          "options": [
+            {
+              "hanzi": "书店",
+              "pinyin": "shūdiàn"
+            },
+            {
+              "hanzi": "医院",
+              "pinyin": "yīyuàn"
+            },
+            {
+              "hanzi": "银行",
+              "pinyin": "yínháng"
+            },
+            {
+              "hanzi": "邮局",
+              "pinyin": "yóujú"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "商店",
+          "answerPinyin": "shāngdiàn",
+          "acceptedInputs": [
+            "商店",
+            "shāngdiàn",
+            "shangdian"
+          ],
+          "options": [
+            {
+              "hanzi": "商店",
+              "pinyin": "shāngdiàn"
+            },
+            {
+              "hanzi": "食堂",
+              "pinyin": "shítáng"
+            },
+            {
+              "hanzi": "宿舍",
+              "pinyin": "sùshè"
+            },
+            {
+              "hanzi": "办公室",
+              "pinyin": "bàngōngshì"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "书店",
+          "pinyin": "shūdiàn"
+        },
+        {
+          "hanzi": "医院",
+          "pinyin": "yīyuàn"
+        },
+        {
+          "hanzi": "银行",
+          "pinyin": "yínháng"
+        },
+        {
+          "hanzi": "邮局",
+          "pinyin": "yóujú"
+        }
       ],
       "answerHanzi": "书店",
       "answerPinyin": "shūdiàn",
-      "acceptedInputs": ["书店", "shūdiàn", "shudian"],
+      "acceptedInputs": [
+        "书店",
+        "shūdiàn",
+        "shudian"
+      ],
       "translationVi": "Tôi đi hiệu sách mua sách, chị gái đi cửa hàng mua sữa bò.",
-      "noteVi": "买书 (mua sách) tương ứng với địa điểm 书店 (hiệu sách)."
+      "noteVi": "书店 (hiệu sách) và 商店 (cửa hàng)."
+    },
+    {
+      "id": "l5-s6",
+      "contextVi": "Ký túc xá lưu học sinh ở tòa nhà số 5 (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "留学生",
+          "pinyin": "liúxuéshēng"
+        },
+        {
+          "hanzi": "宿舍",
+          "pinyin": "sùshè"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ"
+        },
+        {
+          "hanzi": "号",
+          "pinyin": "hào",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "楼",
+          "pinyin": "lóu",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "号",
+          "answerPinyin": "hào",
+          "acceptedInputs": [
+            "号",
+            "hào",
+            "hao"
+          ],
+          "options": [
+            {
+              "hanzi": "号",
+              "pinyin": "hào"
+            },
+            {
+              "hanzi": "块",
+              "pinyin": "kuài"
+            },
+            {
+              "hanzi": "本",
+              "pinyin": "běn"
+            },
+            {
+              "hanzi": "杯",
+              "pinyin": "bēi"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "楼",
+          "answerPinyin": "lóu",
+          "acceptedInputs": [
+            "楼",
+            "lóu",
+            "lou"
+          ],
+          "options": [
+            {
+              "hanzi": "楼",
+              "pinyin": "lóu"
+            },
+            {
+              "hanzi": "钱",
+              "pinyin": "qián"
+            },
+            {
+              "hanzi": "茶",
+              "pinyin": "chá"
+            },
+            {
+              "hanzi": "笔",
+              "pinyin": "bǐ"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "号",
+          "pinyin": "hào"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài"
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn"
+        },
+        {
+          "hanzi": "杯",
+          "pinyin": "bēi"
+        }
+      ],
+      "answerHanzi": "号",
+      "answerPinyin": "hào",
+      "acceptedInputs": [
+        "号",
+        "hào",
+        "hao"
+      ],
+      "translationVi": "Ký túc xá lưu học sinh ở tòa nhà số 5.",
+      "noteVi": "五号楼 nghĩa là tòa nhà số 5."
     }
   ],
   "matchingSets": [
     {
       "id": "l5-m1",
-      "title": "Lượt 1: Địa điểm trong trường học",
+      "title": "Lượt 1: Địa điểm trường học",
       "pairs": [
-        { "id": "p1", "hanzi": "图书馆", "pinyin": "túshūguǎn", "meaningVi": "Thư viện" },
-        { "id": "p2", "hanzi": "宿舍", "pinyin": "sùshè", "meaningVi": "Ký túc xá" },
-        { "id": "p3", "hanzi": "食堂", "pinyin": "shítáng", "meaningVi": "Nhà ăn, căng tin" },
-        { "id": "p4", "hanzi": "办公室", "pinyin": "bàngōngshì", "meaningVi": "Văn phòng" },
-        { "id": "p5", "hanzi": "留学生", "pinyin": "liúxuéshēng", "meaningVi": "Lưu học sinh" }
+        {
+          "id": "p1",
+          "hanzi": "办公室",
+          "pinyin": "bàngōngshì",
+          "meaningVi": "Văn phòng"
+        },
+        {
+          "id": "p2",
+          "hanzi": "号",
+          "pinyin": "hào",
+          "meaningVi": "Số (số phòng, số tòa nhà)"
+        },
+        {
+          "id": "p3",
+          "hanzi": "就",
+          "pinyin": "jiù",
+          "meaningVi": "Chính là, ngay (phó từ nhấn mạnh)"
+        },
+        {
+          "id": "p4",
+          "hanzi": "留学生",
+          "pinyin": "liúxuéshēng",
+          "meaningVi": "Lưu học sinh"
+        },
+        {
+          "id": "p5",
+          "hanzi": "楼",
+          "pinyin": "lóu",
+          "meaningVi": "Tòa nhà, tầng lầu"
+        }
       ]
     },
     {
       "id": "l5-m2",
       "title": "Lượt 2: Địa điểm công cộng",
       "pairs": [
-        { "id": "p6", "hanzi": "医院", "pinyin": "yīyuàn", "meaningVi": "Bệnh viện" },
-        { "id": "p7", "hanzi": "银行", "pinyin": "yínháng", "meaningVi": "Ngân hàng" },
-        { "id": "p8", "hanzi": "邮局", "pinyin": "yóujú", "meaningVi": "Bưu điện" },
-        { "id": "p9", "hanzi": "书店", "pinyin": "shūdiàn", "meaningVi": "Hiệu sách" },
-        { "id": "p10", "hanzi": "商店", "pinyin": "shāngdiàn", "meaningVi": "Cửa hàng" }
+        {
+          "id": "p6",
+          "hanzi": "哪儿",
+          "pinyin": "nǎr",
+          "meaningVi": "Ở đâu, chỗ nào"
+        },
+        {
+          "id": "p7",
+          "hanzi": "那儿",
+          "pinyin": "nàr",
+          "meaningVi": "Ở kia, chỗ kia"
+        },
+        {
+          "id": "p8",
+          "hanzi": "请问",
+          "pinyin": "qǐngwèn",
+          "meaningVi": "Xin hỏi"
+        },
+        {
+          "id": "p9",
+          "hanzi": "去",
+          "pinyin": "qù",
+          "meaningVi": "Đi"
+        },
+        {
+          "id": "p10",
+          "hanzi": "商店",
+          "pinyin": "shāngdiàn",
+          "meaningVi": "Cửa hàng"
+        }
       ]
     }
-  ]
+  ],
+  "speakingSentences": [
+    {
+      "id": "l5-sp1",
+      "segments": [
+        {
+          "hanzi": "请问",
+          "pinyin": "qǐngwèn"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "留学生",
+          "pinyin": "liúxuéshēng"
+        },
+        {
+          "hanzi": "宿舍",
+          "pinyin": "sùshè"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "哪儿",
+          "pinyin": "nǎr"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Xin hỏi, ký túc xá lưu học sinh ở đâu?",
+      "focusTipVi": "Uốn lưỡi âm cuốn lưỡi 儿 ở 哪儿 (nǎr)."
+    },
+    {
+      "id": "l5-sp2",
+      "segments": [
+        {
+          "hanzi": "图书馆",
+          "pinyin": "túshūguǎn"
+        },
+        {
+          "hanzi": "就",
+          "pinyin": "jiù"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài"
+        },
+        {
+          "hanzi": "那儿",
+          "pinyin": "nàr"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Thư viện ở ngay đằng kia.",
+      "focusTipVi": "Phân biệt thanh 4 của 那儿 (nàr) với thanh 3 của 哪儿 (nǎr)."
+    },
+    {
+      "id": "l5-sp3",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù"
+        },
+        {
+          "hanzi": "银行",
+          "pinyin": "yínháng"
+        },
+        {
+          "hanzi": "换",
+          "pinyin": "huàn"
+        },
+        {
+          "hanzi": "美元",
+          "pinyin": "měiyuán"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Tôi đi ngân hàng đổi đô la Mỹ.",
+      "focusTipVi": "Đọc liền mạch câu liên động không ngắt quá lâu sau 银行."
+    }
+  ],
+  "readingPassage": {
+    "title": "Hỏi đường trong khuôn viên trường (Hội thoại Bài 5)",
+    "type": "dialogue",
+    "lines": [
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "请问",
+            "pinyin": "qǐngwèn"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "图书馆",
+            "pinyin": "túshūguǎn"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          {
+            "hanzi": "哪儿",
+            "pinyin": "nǎr"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Xin hỏi, thư viện ở đâu ạ?"
+      },
+      {
+        "speaker": "B",
+        "segments": [
+          {
+            "hanzi": "图书馆",
+            "pinyin": "túshūguǎn"
+          },
+          {
+            "hanzi": "就",
+            "pinyin": "jiù"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          {
+            "hanzi": "那儿",
+            "pinyin": "nàr"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "五",
+            "pinyin": "wǔ"
+          },
+          {
+            "hanzi": "号",
+            "pinyin": "hào"
+          },
+          {
+            "hanzi": "楼",
+            "pinyin": "lóu"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Thư viện ở ngay đằng kia, tòa nhà số 5."
+      },
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "食堂",
+            "pinyin": "shítáng"
+          },
+          {
+            "hanzi": "也",
+            "pinyin": "yě"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          {
+            "hanzi": "那儿",
+            "pinyin": "nàr"
+          },
+          {
+            "hanzi": "吗",
+            "pinyin": "ma"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Nhà ăn cũng ở đằng kia phải không?"
+      },
+      {
+        "speaker": "B",
+        "segments": [
+          {
+            "hanzi": "对不起",
+            "pinyin": "duìbuqǐ"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "不",
+            "pinyin": "bù"
+          },
+          {
+            "hanzi": "知道",
+            "pinyin": "zhīdào"
+          },
+          {
+            "hanzi": "食堂",
+            "pinyin": "shítáng"
+          },
+          {
+            "hanzi": "在",
+            "pinyin": "zài"
+          },
+          {
+            "hanzi": "哪儿",
+            "pinyin": "nǎr"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Xin lỗi, tôi không biết nhà ăn ở đâu."
+      },
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "没关系",
+            "pinyin": "méi guānxi"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "谢谢",
+            "pinyin": "xièxie"
+          },
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "去",
+            "pinyin": "qù"
+          },
+          {
+            "hanzi": "书店",
+            "pinyin": "shūdiàn"
+          },
+          {
+            "hanzi": "买",
+            "pinyin": "mǎi"
+          },
+          {
+            "hanzi": "书",
+            "pinyin": "shū"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "去",
+            "pinyin": "qù"
+          },
+          {
+            "hanzi": "银行",
+            "pinyin": "yínháng"
+          },
+          {
+            "hanzi": "换",
+            "pinyin": "huàn"
+          },
+          {
+            "hanzi": "钱",
+            "pinyin": "qián"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Không sao đâu, cảm ơn bạn! Tôi đi hiệu sách mua sách, đi ngân hàng đổi tiền."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l5-r1",
+        "question": "Thư viện nằm ở tòa nhà nào?",
+        "options": [
+          "Tòa nhà số 5 (五号楼)",
+          "Tòa nhà số 3",
+          "Trong hiệu sách",
+          "Trong ngân hàng"
+        ],
+        "answer": "Tòa nhà số 5 (五号楼)",
+        "explanation": "B chỉ đường: 图书馆就在那儿，五号楼。"
+      },
+      {
+        "id": "l5-r2",
+        "question": "Người B có biết nhà ăn (食堂) ở đâu không?",
+        "options": [
+          "Không biết (不知道)",
+          "Biết, ở ngay tòa nhà số 5",
+          "Ở cạnh bưu điện",
+          "Ở trong ký túc xá"
+        ],
+        "answer": "Không biết (不知道)",
+        "explanation": "B nói: 对不起，我不知道食堂在哪儿。"
+      },
+      {
+        "id": "l5-r3",
+        "question": "Người A dự định đi hai nơi nào tiếp theo?",
+        "options": [
+          "Hiệu sách và ngân hàng",
+          "Bệnh viện và bưu điện",
+          "Văn phòng và ký túc xá",
+          "Cửa hàng và nhà ăn"
+        ],
+        "answer": "Hiệu sách và ngân hàng",
+        "explanation": "Câu cuối: 我去书店买书，去银行换钱。"
+      }
+    ]
+  }
 }

@@ -6,11 +6,11 @@
   "grammarHighlights": [
     {
       "pattern": "你好 / 老师，您好！",
-      "explanation": "Dùng 你好 (nǐ hǎo) để chào thông thường và dùng 您 (nín) thay cho 你 để bày tỏ sự kính trọng với thầy cô, người lớn tuổi."
+      "explanation": "Dùng 你好 (nǐ hǎo) chào thông thường và dùng 您 (nín) khi chào thầy cô, người lớn tuổi."
     },
     {
       "pattern": "请 + Động từ (请进、请坐、请听、请读)",
-      "explanation": "Đặt 请 (qǐng) trước động từ để tạo câu mời hoặc đề nghị lịch sự."
+      "explanation": "Đặt 请 trước động từ để tạo câu mời hoặc đề nghị lịch sự."
     },
     {
       "pattern": "谢谢 ↔ 不客气 / 对不起 ↔ 没关系",
@@ -21,90 +21,130 @@
     {
       "id": "l1-q1",
       "direction": "hanzi-to-pinyin",
-      "prompt": "老师",
+      "prompt": "不客气",
       "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
-      "options": ["lǎoshī", "nǐ hǎo", "xièxie", "zàijiàn"],
-      "answer": "lǎoshī",
-      "meaningVi": "Thầy giáo, cô giáo",
-      "hanzi": "老师",
-      "pinyin": "lǎoshī"
-    },
-    {
-      "id": "l1-q2",
-      "direction": "hanzi-to-meaning",
-      "prompt": "对不起",
-      "promptSub": "Chọn nghĩa tiếng Việt đúng",
-      "options": ["Xin lỗi", "Cảm ơn", "Không sao đâu", "Đừng khách sáo"],
-      "answer": "Xin lỗi",
-      "meaningVi": "Xin lỗi",
-      "hanzi": "对不起",
-      "pinyin": "duìbuqǐ"
-    },
-    {
-      "id": "l1-q3",
-      "direction": "meaning-to-hanzi",
-      "prompt": "Không sao đâu",
-      "promptSub": "Chọn chữ Hán tương ứng",
-      "options": ["没关系", "不客气", "对不起", "再见"],
-      "answer": "没关系",
-      "meaningVi": "Không sao đâu",
-      "hanzi": "没关系",
-      "pinyin": "méi guānxi"
-    },
-    {
-      "id": "l1-q4",
-      "direction": "pinyin-to-hanzi",
-      "prompt": "bú kèqi",
-      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
-      "options": ["不客气", "对不起", "没关系", "你们"],
-      "answer": "不客气",
+      "options": [
+        "bú kèqi",
+        "dú",
+        "duìbuqǐ",
+        "hǎo"
+      ],
+      "answer": "bú kèqi",
       "meaningVi": "Đừng khách sáo, không có gì",
       "hanzi": "不客气",
       "pinyin": "bú kèqi"
     },
     {
-      "id": "l1-q5",
+      "id": "l1-q2",
       "direction": "hanzi-to-meaning",
-      "prompt": "请",
+      "prompt": "读",
       "promptSub": "Chọn nghĩa tiếng Việt đúng",
-      "options": ["Mời, xin mời", "Ngồi", "Vào", "Nói"],
-      "answer": "Mời, xin mời",
-      "meaningVi": "Mời, xin mời",
-      "hanzi": "请",
-      "pinyin": "qǐng"
+      "options": [
+        "Đọc",
+        "Vào, tiến vào",
+        "Khách sáo, lịch sự",
+        "Thầy giáo, cô giáo"
+      ],
+      "answer": "Đọc",
+      "meaningVi": "Đọc",
+      "hanzi": "读",
+      "pinyin": "dú"
+    },
+    {
+      "id": "l1-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Tốt, khỏe, hay",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "好",
+        "没关系",
+        "你",
+        "你好"
+      ],
+      "answer": "好",
+      "meaningVi": "Tốt, khỏe, hay",
+      "hanzi": "好",
+      "pinyin": "hǎo"
+    },
+    {
+      "id": "l1-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "kèqi",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "客气",
+        "你们",
+        "您",
+        "不客气"
+      ],
+      "answer": "客气",
+      "meaningVi": "Khách sáo, lịch sự",
+      "hanzi": "客气",
+      "pinyin": "kèqi"
+    },
+    {
+      "id": "l1-q5",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "没关系",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "méi guānxi",
+        "bù",
+        "dú",
+        "duìbuqǐ"
+      ],
+      "answer": "méi guānxi",
+      "meaningVi": "Không sao đâu, không có gì",
+      "hanzi": "没关系",
+      "pinyin": "méi guānxi"
     },
     {
       "id": "l1-q6",
-      "direction": "hanzi-to-pinyin",
-      "prompt": "再见",
-      "promptSub": "Chọn phiên âm Pinyin đúng",
-      "options": ["zàijiàn", "duìbuqǐ", "kèqi", "nǐmen"],
-      "answer": "zàijiàn",
-      "meaningVi": "Tạm biệt",
-      "hanzi": "再见",
-      "pinyin": "zàijiàn"
+      "direction": "hanzi-to-meaning",
+      "prompt": "你好",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Xin chào",
+        "Tốt, khỏe, hay",
+        "Vào, tiến vào",
+        "Khách sáo, lịch sự"
+      ],
+      "answer": "Xin chào",
+      "meaningVi": "Xin chào",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo"
     },
     {
       "id": "l1-q7",
       "direction": "meaning-to-hanzi",
-      "prompt": "Viết",
+      "prompt": "Ngài, ông, bà (kính trọng)",
       "promptSub": "Chọn chữ Hán tương ứng",
-      "options": ["写", "读", "听", "说"],
-      "answer": "写",
-      "meaningVi": "Viết",
-      "hanzi": "写",
-      "pinyin": "xiě"
-    },
-    {
-      "id": "l1-q8",
-      "direction": "hanzi-to-meaning",
-      "prompt": "您",
-      "promptSub": "Chọn nghĩa tiếng Việt đúng",
-      "options": ["Ngài, ông, bà (kính trọng)", "Các bạn", "Bạn, anh, chị", "Thầy giáo, cô giáo"],
-      "answer": "Ngài, ông, bà (kính trọng)",
+      "options": [
+        "您",
+        "老师",
+        "没关系",
+        "你"
+      ],
+      "answer": "您",
       "meaningVi": "Ngài, ông, bà (kính trọng)",
       "hanzi": "您",
       "pinyin": "nín"
+    },
+    {
+      "id": "l1-q8",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "shuō",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "说",
+        "你好",
+        "你们",
+        "不客气"
+      ],
+      "answer": "说",
+      "meaningVi": "Nói",
+      "hanzi": "说",
+      "pinyin": "shuō"
     }
   ],
   "sentenceQuestions": [
@@ -112,158 +152,1096 @@
       "id": "l1-s1",
       "contextVi": "Chào thầy/cô giáo một cách kính trọng",
       "segments": [
-        { "hanzi": "老师", "pinyin": "lǎoshī" },
-        { "hanzi": "，", "pinyin": "" },
-        { "hanzi": "您", "pinyin": "nín", "isBlank": true },
-        { "hanzi": "好", "pinyin": "hǎo" },
-        { "hanzi": "！", "pinyin": "" }
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "您",
+          "pinyin": "nín",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo"
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "您",
+          "answerPinyin": "nín",
+          "acceptedInputs": [
+            "您",
+            "nín",
+            "nin"
+          ],
+          "options": [
+            {
+              "hanzi": "您",
+              "pinyin": "nín"
+            },
+            {
+              "hanzi": "不",
+              "pinyin": "bù"
+            },
+            {
+              "hanzi": "坐",
+              "pinyin": "zuò"
+            },
+            {
+              "hanzi": "进",
+              "pinyin": "jìn"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "您", "pinyin": "nín" },
-        { "hanzi": "不", "pinyin": "bù" },
-        { "hanzi": "坐", "pinyin": "zuò" },
-        { "hanzi": "进", "pinyin": "jìn" }
+        {
+          "hanzi": "您",
+          "pinyin": "nín"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò"
+        },
+        {
+          "hanzi": "进",
+          "pinyin": "jìn"
+        }
       ],
       "answerHanzi": "您",
       "answerPinyin": "nín",
-      "acceptedInputs": ["您", "nín", "nin"],
+      "acceptedInputs": [
+        "您",
+        "nín",
+        "nin"
+      ],
       "translationVi": "Thưa thầy/cô, em chào thầy/cô ạ!",
-      "noteVi": "Dùng 您 (nín) khi chào thầy cô để thể hiện sự lễ phép."
+      "noteVi": "Dùng 您 (nín) để bày tỏ sự kính trọng."
     },
     {
       "id": "l1-s2",
-      "contextVi": "Đáp lại lời cảm ơn của bạn",
+      "contextVi": "Hoàn chỉnh câu đối đáp cảm ơn (2 chỗ trống)",
       "segments": [
-        { "hanzi": "谢谢", "pinyin": "xièxie" },
-        { "hanzi": "你", "pinyin": "nǐ" },
-        { "hanzi": "！", "pinyin": "" },
-        { "hanzi": "——", "pinyin": "" },
-        { "hanzi": "不客气", "pinyin": "bú kèqi", "isBlank": true },
-        { "hanzi": "。", "pinyin": "" }
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "——",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "谢谢",
+          "answerPinyin": "xièxie",
+          "acceptedInputs": [
+            "谢谢",
+            "xièxie",
+            "xiexie"
+          ],
+          "options": [
+            {
+              "hanzi": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "hanzi": "对不起",
+              "pinyin": "duìbuqǐ"
+            },
+            {
+              "hanzi": "再见",
+              "pinyin": "zàijiàn"
+            },
+            {
+              "hanzi": "请",
+              "pinyin": "qǐng"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "不客气",
+          "answerPinyin": "bú kèqi",
+          "acceptedInputs": [
+            "不客气",
+            "bú kèqi",
+            "bu keqi",
+            "bukeqi"
+          ],
+          "options": [
+            {
+              "hanzi": "不客气",
+              "pinyin": "bú kèqi"
+            },
+            {
+              "hanzi": "没关系",
+              "pinyin": "méi guānxi"
+            },
+            {
+              "hanzi": "你好",
+              "pinyin": "nǐ hǎo"
+            },
+            {
+              "hanzi": "客气",
+              "pinyin": "kèqi"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "不客气", "pinyin": "bú kèqi" },
-        { "hanzi": "对不起", "pinyin": "duìbuqǐ" },
-        { "hanzi": "再见", "pinyin": "zàijiàn" },
-        { "hanzi": "你好", "pinyin": "nǐ hǎo" }
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie"
+        },
+        {
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn"
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng"
+        }
       ],
-      "answerHanzi": "不客气",
-      "answerPinyin": "bú kèqi",
-      "acceptedInputs": ["不客气", "bú kèqi", "bu keqi", "bukeqi"],
+      "answerHanzi": "谢谢",
+      "answerPinyin": "xièxie",
+      "acceptedInputs": [
+        "谢谢",
+        "xièxie",
+        "xiexie"
+      ],
       "translationVi": "Cảm ơn bạn! — Đừng khách sáo.",
-      "noteVi": "不客气 (bú kèqi) là câu đáp chuẩn cho 谢谢 (xièxie)."
+      "noteVi": "谢谢 luôn đi với lời đáp 不客气."
     },
     {
       "id": "l1-s3",
-      "contextVi": "Đáp lại lời xin lỗi",
+      "contextVi": "Đáp lại lời xin lỗi (2 chỗ trống)",
       "segments": [
-        { "hanzi": "对不起", "pinyin": "duìbuqǐ" },
-        { "hanzi": "！", "pinyin": "" },
-        { "hanzi": "——", "pinyin": "" },
-        { "hanzi": "没关系", "pinyin": "méi guānxi", "isBlank": true },
-        { "hanzi": "。", "pinyin": "" }
+        {
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "——",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "没关系",
+          "pinyin": "méi guānxi",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "对不起",
+          "answerPinyin": "duìbuqǐ",
+          "acceptedInputs": [
+            "对不起",
+            "duìbuqǐ",
+            "duibuqi"
+          ],
+          "options": [
+            {
+              "hanzi": "对不起",
+              "pinyin": "duìbuqǐ"
+            },
+            {
+              "hanzi": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "hanzi": "你好",
+              "pinyin": "nǐ hǎo"
+            },
+            {
+              "hanzi": "再见",
+              "pinyin": "zàijiàn"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "没关系",
+          "answerPinyin": "méi guānxi",
+          "acceptedInputs": [
+            "没关系",
+            "méi guānxi",
+            "mei guanxi",
+            "meiguanxi"
+          ],
+          "options": [
+            {
+              "hanzi": "没关系",
+              "pinyin": "méi guānxi"
+            },
+            {
+              "hanzi": "不客气",
+              "pinyin": "bú kèqi"
+            },
+            {
+              "hanzi": "老师",
+              "pinyin": "lǎoshī"
+            },
+            {
+              "hanzi": "客气",
+              "pinyin": "kèqi"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "没关系", "pinyin": "méi guānxi" },
-        { "hanzi": "不客气", "pinyin": "bú kèqi" },
-        { "hanzi": "老师", "pinyin": "lǎoshī" },
-        { "hanzi": "谢谢", "pinyin": "xièxie" }
+        {
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ"
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie"
+        },
+        {
+          "hanzi": "你好",
+          "pinyin": "nǐ hǎo"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn"
+        }
       ],
-      "answerHanzi": "没关系",
-      "answerPinyin": "méi guānxi",
-      "acceptedInputs": ["没关系", "méi guānxi", "mei guanxi", "meiguanxi"],
+      "answerHanzi": "对不起",
+      "answerPinyin": "duìbuqǐ",
+      "acceptedInputs": [
+        "对不起",
+        "duìbuqǐ",
+        "duibuqi"
+      ],
       "translationVi": "Xin lỗi! — Không sao đâu.",
-      "noteVi": "没关系 (méi guānxi) dùng để đáp lại的对不起 (duìbuqǐ)."
+      "noteVi": "Cặp đối đáp chuẩn: 对不起 ↔ 没关系."
     },
     {
       "id": "l1-s4",
-      "contextVi": "Mời khách vào phòng và mời ngồi",
+      "contextVi": "Hoàn chỉnh câu mời vào và mời ngồi (3 chỗ trống)",
       "segments": [
-        { "hanzi": "请", "pinyin": "qǐng" },
-        { "hanzi": "进", "pinyin": "jìn" },
-        { "hanzi": "，", "pinyin": "" },
-        { "hanzi": "请", "pinyin": "qǐng" },
-        { "hanzi": "坐", "pinyin": "zuò", "isBlank": true },
-        { "hanzi": "！", "pinyin": "" }
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "您",
+          "pinyin": "nín"
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo"
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "hanzi": "进",
+          "pinyin": "jìn",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "老师",
+          "answerPinyin": "lǎoshī",
+          "acceptedInputs": [
+            "老师",
+            "lǎoshī",
+            "laoshi"
+          ],
+          "options": [
+            {
+              "hanzi": "老师",
+              "pinyin": "lǎoshī"
+            },
+            {
+              "hanzi": "再见",
+              "pinyin": "zàijiàn"
+            },
+            {
+              "hanzi": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "hanzi": "不客气",
+              "pinyin": "bú kèqi"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "进",
+          "answerPinyin": "jìn",
+          "acceptedInputs": [
+            "进",
+            "jìn",
+            "jin"
+          ],
+          "options": [
+            {
+              "hanzi": "进",
+              "pinyin": "jìn"
+            },
+            {
+              "hanzi": "写",
+              "pinyin": "xiě"
+            },
+            {
+              "hanzi": "听",
+              "pinyin": "tīng"
+            },
+            {
+              "hanzi": "读",
+              "pinyin": "dú"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "坐",
+          "answerPinyin": "zuò",
+          "acceptedInputs": [
+            "坐",
+            "zuò",
+            "zuo"
+          ],
+          "options": [
+            {
+              "hanzi": "坐",
+              "pinyin": "zuò"
+            },
+            {
+              "hanzi": "说",
+              "pinyin": "shuō"
+            },
+            {
+              "hanzi": "好",
+              "pinyin": "hǎo"
+            },
+            {
+              "hanzi": "不",
+              "pinyin": "bù"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "坐", "pinyin": "zuò" },
-        { "hanzi": "写", "pinyin": "xiě" },
-        { "hanzi": "听", "pinyin": "tīng" },
-        { "hanzi": "读", "pinyin": "dú" }
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn"
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie"
+        },
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi"
+        }
       ],
-      "answerHanzi": "坐",
-      "answerPinyin": "zuò",
-      "acceptedInputs": ["坐", "zuò", "zuo"],
-      "translationVi": "Mời vào, mời ngồi!",
-      "noteVi": "请进 (mời vào) và 请坐 (mời ngồi) thường đi liền nhau khi đón khách."
+      "answerHanzi": "老师",
+      "answerPinyin": "lǎoshī",
+      "acceptedInputs": [
+        "老师",
+        "lǎoshī",
+        "laoshi"
+      ],
+      "translationVi": "Em chào thầy/cô! Mời vào, mời ngồi!",
+      "noteVi": "Câu nhiều chỗ trống kết hợp chào hỏi + 请进 + 请坐."
     },
     {
       "id": "l1-s5",
-      "contextVi": "Yêu cầu trong lớp: Xin hãy nghe thầy/cô đọc",
+      "contextVi": "Mệnh lệnh lớp học (3 chỗ trống): Xin hãy nghe thầy/cô đọc và viết",
       "segments": [
-        { "hanzi": "请", "pinyin": "qǐng" },
-        { "hanzi": "听", "pinyin": "tīng", "isBlank": true },
-        { "hanzi": "老师", "pinyin": "lǎoshī" },
-        { "hanzi": "读", "pinyin": "dú" },
-        { "hanzi": "。", "pinyin": "" }
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "请",
+          "answerPinyin": "qǐng",
+          "acceptedInputs": [
+            "请",
+            "qǐng",
+            "qing"
+          ],
+          "options": [
+            {
+              "hanzi": "请",
+              "pinyin": "qǐng"
+            },
+            {
+              "hanzi": "不",
+              "pinyin": "bù"
+            },
+            {
+              "hanzi": "您",
+              "pinyin": "nín"
+            },
+            {
+              "hanzi": "好",
+              "pinyin": "hǎo"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "听",
+          "answerPinyin": "tīng",
+          "acceptedInputs": [
+            "听",
+            "tīng",
+            "ting"
+          ],
+          "options": [
+            {
+              "hanzi": "听",
+              "pinyin": "tīng"
+            },
+            {
+              "hanzi": "坐",
+              "pinyin": "zuò"
+            },
+            {
+              "hanzi": "进",
+              "pinyin": "jìn"
+            },
+            {
+              "hanzi": "客气",
+              "pinyin": "kèqi"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "读",
+          "answerPinyin": "dú",
+          "acceptedInputs": [
+            "读",
+            "dú",
+            "du"
+          ],
+          "options": [
+            {
+              "hanzi": "读",
+              "pinyin": "dú"
+            },
+            {
+              "hanzi": "再见",
+              "pinyin": "zàijiàn"
+            },
+            {
+              "hanzi": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "hanzi": "对不起",
+              "pinyin": "duìbuqǐ"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "听", "pinyin": "tīng" },
-        { "hanzi": "坐", "pinyin": "zuò" },
-        { "hanzi": "进", "pinyin": "jìn" },
-        { "hanzi": "好", "pinyin": "hǎo" }
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù"
+        },
+        {
+          "hanzi": "您",
+          "pinyin": "nín"
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo"
+        }
       ],
-      "answerHanzi": "听",
-      "answerPinyin": "tīng",
-      "acceptedInputs": ["听", "tīng", "ting"],
+      "answerHanzi": "请",
+      "answerPinyin": "qǐng",
+      "acceptedInputs": [
+        "请",
+        "qǐng",
+        "qing"
+      ],
       "translationVi": "Xin hãy nghe thầy/cô giáo đọc.",
-      "noteVi": "Cấu trúc 请听 + người + động từ: Xin hãy nghe ai đó làm gì."
+      "noteVi": "请 đứng đầu câu mời, sau đó là động từ 听 và 读."
     },
     {
       "id": "l1-s6",
       "contextVi": "Chào tạm biệt thầy/cô giáo khi tan học",
       "segments": [
-        { "hanzi": "老师", "pinyin": "lǎoshī" },
-        { "hanzi": "，", "pinyin": "" },
-        { "hanzi": "再见", "pinyin": "zàijiàn", "isBlank": true },
-        { "hanzi": "！", "pinyin": "" }
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "再见",
+          "answerPinyin": "zàijiàn",
+          "acceptedInputs": [
+            "再见",
+            "zàijiàn",
+            "zaijian"
+          ],
+          "options": [
+            {
+              "hanzi": "再见",
+              "pinyin": "zàijiàn"
+            },
+            {
+              "hanzi": "对不起",
+              "pinyin": "duìbuqǐ"
+            },
+            {
+              "hanzi": "客气",
+              "pinyin": "kèqi"
+            },
+            {
+              "hanzi": "不",
+              "pinyin": "bù"
+            }
+          ]
+        }
       ],
       "options": [
-        { "hanzi": "再见", "pinyin": "zàijiàn" },
-        { "hanzi": "客气", "pinyin": "kèqi" },
-        { "hanzi": "对不起", "pinyin": "duìbuqǐ" },
-        { "hanzi": "不", "pinyin": "bù" }
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn"
+        },
+        {
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ"
+        },
+        {
+          "hanzi": "客气",
+          "pinyin": "kèqi"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù"
+        }
       ],
       "answerHanzi": "再见",
       "answerPinyin": "zàijiàn",
-      "acceptedInputs": ["再见", "zàijiàn", "zaijian"],
+      "acceptedInputs": [
+        "再见",
+        "zàijiàn",
+        "zaijian"
+      ],
       "translationVi": "Thưa thầy/cô, tạm biệt ạ!",
-      "noteVi": "Đặt danh xưng 老师 ở đầu câu trước lời chào 再见."
+      "noteVi": "Đặt danh xưng 老师 trước lời chào tạm biệt 再见."
     }
   ],
   "matchingSets": [
     {
       "id": "l1-m1",
-      "title": "Lượt 1: Chào hỏi & Lịch sự",
+      "title": "Lượt 1: Chào hỏi & Giao tiếp",
       "pairs": [
-        { "id": "p1", "hanzi": "你好", "pinyin": "nǐ hǎo", "meaningVi": "Xin chào" },
-        { "id": "p2", "hanzi": "谢谢", "pinyin": "xièxie", "meaningVi": "Cảm ơn" },
-        { "id": "p3", "hanzi": "不客气", "pinyin": "bú kèqi", "meaningVi": "Đừng khách sáo" },
-        { "id": "p4", "hanzi": "对不起", "pinyin": "duìbuqǐ", "meaningVi": "Xin lỗi" },
-        { "id": "p5", "hanzi": "没关系", "pinyin": "méi guānxi", "meaningVi": "Không sao đâu" }
+        {
+          "id": "p1",
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi",
+          "meaningVi": "Đừng khách sáo, không có gì"
+        },
+        {
+          "id": "p2",
+          "hanzi": "不",
+          "pinyin": "bù",
+          "meaningVi": "Không (phó từ phủ định)"
+        },
+        {
+          "id": "p3",
+          "hanzi": "读",
+          "pinyin": "dú",
+          "meaningVi": "Đọc"
+        },
+        {
+          "id": "p4",
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ",
+          "meaningVi": "Xin lỗi"
+        },
+        {
+          "id": "p5",
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaningVi": "Tốt, khỏe, hay"
+        }
       ]
     },
     {
       "id": "l1-m2",
-      "title": "Lượt 2: Động từ trong lớp học",
+      "title": "Lượt 2: Động từ lớp học",
       "pairs": [
-        { "id": "p6", "hanzi": "听", "pinyin": "tīng", "meaningVi": "Nghe" },
-        { "id": "p7", "hanzi": "说", "pinyin": "shuō", "meaningVi": "Nói" },
-        { "id": "p8", "hanzi": "读", "pinyin": "dú", "meaningVi": "Đọc" },
-        { "id": "p9", "hanzi": "写", "pinyin": "xiě", "meaningVi": "Viết" },
-        { "id": "p10", "hanzi": "坐", "pinyin": "zuò", "meaningVi": "Ngồi" }
+        {
+          "id": "p6",
+          "hanzi": "进",
+          "pinyin": "jìn",
+          "meaningVi": "Vào, tiến vào"
+        },
+        {
+          "id": "p7",
+          "hanzi": "客气",
+          "pinyin": "kèqi",
+          "meaningVi": "Khách sáo, lịch sự"
+        },
+        {
+          "id": "p8",
+          "hanzi": "老师",
+          "pinyin": "lǎoshī",
+          "meaningVi": "Thầy giáo, cô giáo"
+        },
+        {
+          "id": "p9",
+          "hanzi": "没关系",
+          "pinyin": "méi guānxi",
+          "meaningVi": "Không sao đâu, không có gì"
+        },
+        {
+          "id": "p10",
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "meaningVi": "Bạn, anh, chị"
+        }
       ]
     }
-  ]
+  ],
+  "speakingSentences": [
+    {
+      "id": "l1-sp1",
+      "segments": [
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "您",
+          "pinyin": "nín"
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo"
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Em chào thầy/cô ạ!",
+      "focusTipVi": "Chú ý thanh 3 + thanh 1 ở 老师 (lǎoshī) và thanh 2 ở 您 (nín)."
+    },
+    {
+      "id": "l1-sp2",
+      "segments": [
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "hanzi": "进",
+          "pinyin": "jìn"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò"
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Mời vào, mời ngồi!",
+      "focusTipVi": "Bật hơi rõ âm q trong 请 (qǐng)."
+    },
+    {
+      "id": "l1-sp3",
+      "segments": [
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie"
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Cảm ơn bạn! Đừng khách sáo.",
+      "focusTipVi": "Chú ý biến điệu 不 thành thanh 2 (bú) trước 客气."
+    }
+  ],
+  "readingPassage": {
+    "title": "Trong lớp học đầu tiên (Hội thoại Bài 1)",
+    "type": "dialogue",
+    "lines": [
+      {
+        "speaker": "老师",
+        "segments": [
+          {
+            "hanzi": "你们",
+            "pinyin": "nǐmen"
+          },
+          {
+            "hanzi": "好",
+            "pinyin": "hǎo"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "请",
+            "pinyin": "qǐng"
+          },
+          {
+            "hanzi": "进",
+            "pinyin": "jìn"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "请",
+            "pinyin": "qǐng"
+          },
+          {
+            "hanzi": "坐",
+            "pinyin": "zuò"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Chào các em! Mời vào, mời ngồi!"
+      },
+      {
+        "speaker": "学生",
+        "segments": [
+          {
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "您",
+            "pinyin": "nín"
+          },
+          {
+            "hanzi": "好",
+            "pinyin": "hǎo"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "谢谢",
+            "pinyin": "xièxie"
+          },
+          {
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Em chào thầy/cô ạ! Cảm ơn thầy/cô!"
+      },
+      {
+        "speaker": "老师",
+        "segments": [
+          {
+            "hanzi": "不客气",
+            "pinyin": "bú kèqi"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "请",
+            "pinyin": "qǐng"
+          },
+          {
+            "hanzi": "听",
+            "pinyin": "tīng"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "请",
+            "pinyin": "qǐng"
+          },
+          {
+            "hanzi": "读",
+            "pinyin": "dú"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "请",
+            "pinyin": "qǐng"
+          },
+          {
+            "hanzi": "写",
+            "pinyin": "xiě"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Đừng khách sáo. Xin hãy nghe, hãy đọc, hãy viết."
+      },
+      {
+        "speaker": "学生",
+        "segments": [
+          {
+            "hanzi": "对不起",
+            "pinyin": "duìbuqǐ"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "老师",
+            "pinyin": "lǎoshī"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Em xin lỗi thầy/cô."
+      },
+      {
+        "speaker": "老师",
+        "segments": [
+          {
+            "hanzi": "没关系",
+            "pinyin": "méi guānxi"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "再见",
+            "pinyin": "zàijiàn"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Không sao đâu. Tạm biệt!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l1-r1",
+        "question": "Thầy/cô giáo mời học sinh làm gì đầu tiên?",
+        "options": [
+          "Mời vào và mời ngồi (请进，请坐)",
+          "Mời viết bài ngay",
+          "Nói lời tạm biệt",
+          "Nói lời xin lỗi"
+        ],
+        "answer": "Mời vào và mời ngồi (请进，请坐)",
+        "explanation": "Ở dòng 1, thầy/cô nói: 你们好！请进，请坐！"
+      },
+      {
+        "id": "l1-r2",
+        "question": "Thầy/cô đã yêu cầu học sinh thực hiện 3 hoạt động nào?",
+        "options": [
+          "Nghe, đọc và viết (听、读、写)",
+          "Ngồi, vào và nói",
+          "Cảm ơn, xin lỗi và tạm biệt",
+          "Chỉ nghe và ngồi"
+        ],
+        "answer": "Nghe, đọc và viết (听、读、写)",
+        "explanation": "Ở dòng 3: 请听，请读，请写。"
+      },
+      {
+        "id": "l1-r3",
+        "question": "Khi học sinh nói \"对不起\", thầy/cô đáp lại thế nào?",
+        "options": [
+          "没关系 (Không sao đâu)",
+          "不客气 (Đừng khách sáo)",
+          "请坐 (Mời ngồi)",
+          "你好 (Xin chào)"
+        ],
+        "answer": "没关系 (Không sao đâu)",
+        "explanation": "Đối đáp chuẩn sau lời xin lỗi 对不起 là 没关系."
+      }
+    ]
+  }
 }

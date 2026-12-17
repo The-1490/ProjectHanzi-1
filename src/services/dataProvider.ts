@@ -69,10 +69,15 @@ export function validateLessonPayload(
   const quizCount = Array.isArray(candidate.quizQuestions) ? candidate.quizQuestions.length : 0;
   const sentenceCount = Array.isArray(candidate.sentenceQuestions) ? candidate.sentenceQuestions.length : 0;
   const matchingCount = Array.isArray(candidate.matchingSets) ? candidate.matchingSets.length : 0;
-  const totalQuestions = quizCount + sentenceCount + matchingCount;
+  const readingCount = Array.isArray(candidate.readingPassage?.questions)
+    ? candidate.readingPassage.questions.length
+    : 0;
+  const totalQuestions = quizCount + sentenceCount + matchingCount + readingCount;
 
   if (totalQuestions === 0) {
-    errors.push('Bài học cần có ít nhất một câu hỏi trong quizQuestions, sentenceQuestions hoặc matchingSets.');
+    errors.push(
+      'Bài học cần có ít nhất một câu hỏi trong quizQuestions, sentenceQuestions, matchingSets hoặc readingPassage.'
+    );
   }
   if (totalQuestions > maxQuestions) {
     errors.push(`Tổng số câu hỏi (${totalQuestions}) vượt quá giới hạn tối đa ${maxQuestions} câu/bài.`);
@@ -145,9 +150,11 @@ export function createLessonJsonTemplate(
     sentenceQuestions: [
       {
         id: `l${lessonNumber}-s1`,
-        contextVi: 'Ngữ cảnh tiếng Việt gợi ý cho chỗ trống',
+        contextVi: 'Ngữ cảnh tiếng Việt gợi ý cho câu có nhiều chỗ trống',
         segments: [
-          { hanzi: sample1.hanzi, pinyin: sample1.pinyin, isBlank: true },
+          { hanzi: sample1.hanzi, pinyin: sample1.pinyin, isBlank: true, blankIndex: 0 },
+          { hanzi: '，', pinyin: '' },
+          { hanzi: sample2.hanzi, pinyin: sample2.pinyin, isBlank: true, blankIndex: 1 },
           { hanzi: '。', pinyin: '' },
         ],
         options: [
@@ -159,8 +166,34 @@ export function createLessonJsonTemplate(
         answerHanzi: sample1.hanzi,
         answerPinyin: sample1.pinyin,
         acceptedInputs: [sample1.hanzi, sample1.pinyin],
+        blanks: [
+          {
+            index: 0,
+            answerHanzi: sample1.hanzi,
+            answerPinyin: sample1.pinyin,
+            acceptedInputs: [sample1.hanzi, sample1.pinyin],
+            options: [
+              { hanzi: sample1.hanzi, pinyin: sample1.pinyin },
+              { hanzi: sample3.hanzi, pinyin: sample3.pinyin },
+              { hanzi: sample4.hanzi, pinyin: sample4.pinyin },
+              { hanzi: sample5.hanzi, pinyin: sample5.pinyin },
+            ],
+          },
+          {
+            index: 1,
+            answerHanzi: sample2.hanzi,
+            answerPinyin: sample2.pinyin,
+            acceptedInputs: [sample2.hanzi, sample2.pinyin],
+            options: [
+              { hanzi: sample2.hanzi, pinyin: sample2.pinyin },
+              { hanzi: sample3.hanzi, pinyin: sample3.pinyin },
+              { hanzi: sample4.hanzi, pinyin: sample4.pinyin },
+              { hanzi: sample5.hanzi, pinyin: sample5.pinyin },
+            ],
+          },
+        ],
         translationVi: 'Bản dịch đầy đủ của câu hoàn chỉnh.',
-        noteVi: 'Giải thích ngắn vì sao chọn từ này.',
+        noteVi: 'Giải thích ngắn vì sao chọn từng từ.',
       },
     ],
     matchingSets: [
@@ -175,5 +208,51 @@ export function createLessonJsonTemplate(
         })),
       },
     ],
+    speakingSentences: [
+      {
+        id: `l${lessonNumber}-sp1`,
+        segments: [
+          { hanzi: sample1.hanzi, pinyin: sample1.pinyin },
+          { hanzi: '，', pinyin: '' },
+          { hanzi: sample2.hanzi, pinyin: sample2.pinyin },
+          { hanzi: '。', pinyin: '' },
+        ],
+        translationVi: `${sample1.meaningVi}, ${sample2.meaningVi}.`,
+        focusTipVi: `Chú ý phát âm rõ thanh điệu của "${sample1.hanzi}" (${sample1.pinyin}) và "${sample2.hanzi}" (${sample2.pinyin}).`,
+      },
+    ],
+    readingPassage: {
+      title: `Đoạn hội thoại Bài ${lessonNumber}`,
+      type: 'dialogue',
+      lines: [
+        {
+          speaker: 'A',
+          segments: [
+            { hanzi: sample1.hanzi, pinyin: sample1.pinyin },
+            { hanzi: '！', pinyin: '' },
+          ],
+          translationVi: `${sample1.meaningVi}!`,
+        },
+        {
+          speaker: 'B',
+          segments: [
+            { hanzi: sample2.hanzi, pinyin: sample2.pinyin },
+            { hanzi: '，', pinyin: '' },
+            { hanzi: sample3.hanzi, pinyin: sample3.pinyin },
+            { hanzi: '！', pinyin: '' },
+          ],
+          translationVi: `${sample2.meaningVi}, ${sample3.meaningVi}!`,
+        },
+      ],
+      questions: [
+        {
+          id: `l${lessonNumber}-r1`,
+          question: 'Người A nói gì với người B?',
+          options: [sample1.meaningVi, sample2.meaningVi, sample3.meaningVi, sample4.meaningVi],
+          answer: sample1.meaningVi,
+          explanation: `Câu mở đầu dùng "${sample1.hanzi}" (${sample1.meaningVi}).`,
+        },
+      ],
+    },
   };
 }

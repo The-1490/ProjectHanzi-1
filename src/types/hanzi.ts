@@ -61,6 +61,7 @@ export interface SentenceSegment {
   hanzi: string;
   pinyin: string;
   isBlank?: boolean;
+  blankIndex?: number;
 }
 
 export interface SentenceOption {
@@ -68,10 +69,19 @@ export interface SentenceOption {
   pinyin: string;
 }
 
+export interface SentenceBlank {
+  index: number;
+  answerHanzi: string;
+  answerPinyin: string;
+  acceptedInputs: string[];
+  options: SentenceOption[];
+}
+
 export interface SentenceQuestion {
   id: string;
   contextVi: string;
   segments: SentenceSegment[];
+  blanks?: SentenceBlank[];
   options: SentenceOption[];
   answerHanzi: string;
   answerPinyin: string;
@@ -93,6 +103,34 @@ export interface MatchingSet {
   pairs: MatchingPair[];
 }
 
+export interface SpeakingSentence {
+  id: string;
+  segments: SentenceSegment[];
+  translationVi: string;
+  focusTipVi: string;
+}
+
+export interface ReadingLine {
+  speaker: string;
+  segments: SentenceSegment[];
+  translationVi: string;
+}
+
+export interface ReadingQuestion {
+  id: string;
+  question: string;
+  options: string[];
+  answer: string;
+  explanation: string;
+}
+
+export interface ReadingPassage {
+  title: string;
+  type: 'dialogue' | 'narrative';
+  lines: ReadingLine[];
+  questions: ReadingQuestion[];
+}
+
 export interface LessonData {
   lessonNumber: number;
   id: string;
@@ -102,11 +140,23 @@ export interface LessonData {
   quizQuestions: QuizQuestion[];
   sentenceQuestions: SentenceQuestion[];
   matchingSets: MatchingSet[];
+  speakingSentences?: SpeakingSentence[];
+  readingPassage?: ReadingPassage;
 }
 
-export type PracticeMode = 'flashcards' | 'quiz' | 'sentence' | 'matching' | 'exam';
+export type PracticeMode =
+  | 'flashcards'
+  | 'quiz'
+  | 'audio-hanzi'
+  | 'sentence'
+  | 'matching'
+  | 'speaking-writing'
+  | 'reading'
+  | 'exam';
 
 export type FlashcardFaceMode = 'hanzi-first' | 'pinyin-first' | 'meaning-first';
+
+export type AnswerOrderMode = 'shuffle' | 'default-a';
 
 export interface LessonSessionSummary {
   lessonId: string;

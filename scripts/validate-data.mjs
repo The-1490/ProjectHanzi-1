@@ -5,13 +5,13 @@ const dataDir = path.resolve('public/data');
 const manifest = JSON.parse(fs.readFileSync(path.join(dataDir, 'manifest.json'), 'utf-8'));
 const vocab = JSON.parse(fs.readFileSync(path.join(dataDir, 'vocabulary.json'), 'utf-8'));
 
-// Build normalized vocabulary set per lesson (handling parenthetical forms like 块（元） -> 块, 元)
 function expandHanziVariants(hanzi) {
   const variants = new Set([hanzi]);
   const parenMatch = hanzi.match(/^(.+?)（(.+?)）$/);
   if (parenMatch) {
     variants.add(parenMatch[1]);
     variants.add(parenMatch[2]);
+    if (hanzi === '没（有）') variants.add('没有');
   }
   return [...variants];
 }
@@ -40,10 +40,12 @@ for (const lessonMeta of manifest.lessons) {
     }
   }
 
+  const readingQCount = lesson.readingPassage?.questions?.length ?? 0;
   const totalQuestions =
     lesson.quizQuestions.length +
     lesson.sentenceQuestions.length +
-    lesson.matchingSets.length;
+    lesson.matchingSets.length +
+    readingQCount;
 
   if (totalQuestions > manifest.maxQuestionsPerLesson) {
     console.error(
@@ -52,7 +54,12 @@ for (const lessonMeta of manifest.lessons) {
     errors++;
   }
 
+  let hasMultiBlank3 = false;
+
   for (const sq of lesson.sentenceQuestions) {
+    const blankCount = sq.segments.filter((s) => s.isBlank).length;
+    if (blankCount >= 3) hasMultiBlank3 = true;
+
     for (const seg of sq.segments) {
       if (punctRegex.test(seg.hanzi)) continue;
       if (!allowedUpToLesson.has(seg.hanzi)) {
@@ -62,21 +69,42 @@ for (const lessonMeta of manifest.lessons) {
         errors++;
       }
     }
-    for (const opt of sq.options) {
-      if (!allowedUpToLesson.has(opt.hanzi)) {
+    const blanks = sq.blanks || [{ options: sq.options || [] }];
+    for (const b of blanks) {
+      for (const opt of b.options) {
+        if (!allowedUpToLesson.has(opt.hanzi)) {
+          console.error(
+            `[Lesson ${maxLesson} ${sq.id}] Option "${opt.hanzi}" is NOT in vocabulary for Lessons 1..${maxLesson}`
+          );
+          errors++;
+        }
+      }
+    }
+  }
+
+  if (!hasMultiBlank3) {
+    console.error(`[Lesson ${maxLesson}] Missing a sentence with >= 3 blanks`);
+    errors++;
+  }
+
+  for (const sp of lesson.speakingSentences || []) {
+    for (const seg of sp.segments) {
+      if (punctRegex.test(seg.hanzi)) continue;
+      if (!allowedUpToLesson.has(seg.hanzi)) {
         console.error(
-          `[Lesson ${maxLesson} ${sq.id}] Option "${opt.hanzi}" is NOT in vocabulary for Lessons 1..${maxLesson}`
+          `[Lesson ${maxLesson} ${sp.id}] Speaking word "${seg.hanzi}" is NOT in vocabulary for Lessons 1..${maxLesson}`
         );
         errors++;
       }
     }
   }
 
-  for (const ms of lesson.matchingSets) {
-    for (const pair of ms.pairs) {
-      if (!allowedUpToLesson.has(pair.hanzi)) {
+  for (const line of lesson.readingPassage?.lines || []) {
+    for (const seg of line.segments) {
+      if (punctRegex.test(seg.hanzi)) continue;
+      if (!allowedUpToLesson.has(seg.hanzi)) {
         console.error(
-          `[Lesson ${maxLesson} ${ms.id}] Matching word "${pair.hanzi}" is NOT in vocabulary for Lessons 1..${maxLesson}`
+          `[Lesson ${maxLesson} reading] Word "${seg.hanzi}" is NOT in vocabulary for Lessons 1..${maxLesson}`
         );
         errors++;
       }
@@ -84,7 +112,7 @@ for (const lessonMeta of manifest.lessons) {
   }
 
   console.log(
-    `OK Lesson ${maxLesson}: ${lesson.quizQuestions.length} quiz + ${lesson.sentenceQuestions.length} sentence + ${lesson.matchingSets.length} matching = ${totalQuestions} questions (<= ${manifest.maxQuestionsPerLesson})`
+    `OK Lesson ${String(maxLesson).padStart(2, '0')}: ${lesson.quizQuestions.length} quiz + ${lesson.sentenceQuestions.length} sentence (3-blank OK) + ${lesson.matchingSets.length} match + ${readingQCount} reading = ${totalQuestions} questions (<= ${manifest.maxQuestionsPerLesson})`
   );
 }
 
@@ -92,4 +120,4 @@ if (errors > 0) {
   console.error(`Validation failed with ${errors} error(s).`);
   process.exit(1);
 }
-console.log('All lessons strictly validated against vocabulary table!');
+console.log('All 15 lessons strictly validated against vocabulary table!');

@@ -1,7 +1,7 @@
 {
   "appName": "ProjectHanzi",
   "textbook": "Luyện nói tiếng Trung Quốc cấp tốc — Tập 1",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "maxQuestionsPerLesson": 20,
   "repositories": {
     "github": "https://github.com/The-1490/ProjectHanzi-1",
@@ -17,7 +17,7 @@
       "file": "lessons/lesson-01.json",
       "status": "ready",
       "wordCount": 20,
-      "questionCount": 16
+      "questionCount": 19
     },
     {
       "lessonNumber": 2,
@@ -27,7 +27,7 @@
       "file": "lessons/lesson-02.json",
       "status": "ready",
       "wordCount": 20,
-      "questionCount": 16
+      "questionCount": 19
     },
     {
       "lessonNumber": 3,
@@ -37,7 +37,7 @@
       "file": "lessons/lesson-03.json",
       "status": "ready",
       "wordCount": 19,
-      "questionCount": 16
+      "questionCount": 19
     },
     {
       "lessonNumber": 4,
@@ -47,7 +47,7 @@
       "file": "lessons/lesson-04.json",
       "status": "ready",
       "wordCount": 24,
-      "questionCount": 16
+      "questionCount": 19
     },
     {
       "lessonNumber": 5,
@@ -57,107 +57,107 @@
       "file": "lessons/lesson-05.json",
       "status": "ready",
       "wordCount": 19,
-      "questionCount": 16
+      "questionCount": 19
     },
     {
       "lessonNumber": 6,
       "id": "lesson-06",
       "title": "Bài 6: Giới thiệu & Làm quen",
-      "subtitle": "Đang mở rộng — thêm file lessons/lesson-06.json để kích hoạt",
+      "subtitle": "Giới thiệu bản thân với 是, trợ từ kết cấu 的 và tính từ miêu tả",
       "file": "lessons/lesson-06.json",
-      "status": "planned",
+      "status": "ready",
       "wordCount": 30,
-      "questionCount": 0
+      "questionCount": 19
     },
     {
       "lessonNumber": 7,
       "id": "lesson-07",
       "title": "Bài 7: Trường học & Sức khỏe",
-      "subtitle": "Đang mở rộng — thêm file lessons/lesson-07.json để kích hoạt",
+      "subtitle": "Hỏi thăm với 怎么样, sở hữu 有 / 没有 và khoảng cách với 离",
       "file": "lessons/lesson-07.json",
-      "status": "planned",
+      "status": "ready",
       "wordCount": 27,
-      "questionCount": 0
+      "questionCount": 19
     },
     {
       "lessonNumber": 8,
       "id": "lesson-08",
       "title": "Bài 8: Tên tuổi, Điện thoại & Sinh hoạt",
-      "subtitle": "Đang mở rộng — thêm file lessons/lesson-08.json để kích hoạt",
+      "subtitle": "Hỏi họ tên (贵姓/叫什么), quốc tịch, số điện thoại và sinh hoạt hằng ngày",
       "file": "lessons/lesson-08.json",
-      "status": "planned",
+      "status": "ready",
       "wordCount": 27,
-      "questionCount": 0
+      "questionCount": 19
     },
     {
       "lessonNumber": 9,
       "id": "lesson-09",
       "title": "Bài 9: Nghề nghiệp & Gia đình",
-      "subtitle": "Đang mở rộng — thêm file lessons/lesson-09.json để kích hoạt",
+      "subtitle": "Số người trong gia đình (几口人), hỏi tuổi (多大) và nghề nghiệp",
       "file": "lessons/lesson-09.json",
-      "status": "planned",
+      "status": "ready",
       "wordCount": 29,
-      "questionCount": 0
+      "questionCount": 19
     },
     {
       "lessonNumber": 10,
       "id": "lesson-10",
       "title": "Bài 10: Thời gian & Lịch hẹn",
-      "subtitle": "Đang mở rộng — thêm file lessons/lesson-10.json để kích hoạt",
+      "subtitle": "Giờ giấc (点/分/刻/半/差), ngày tháng thứ và hẹn gặp với 咱们...吧",
       "file": "lessons/lesson-10.json",
-      "status": "planned",
+      "status": "ready",
       "wordCount": 38,
-      "questionCount": 0
+      "questionCount": 19
     },
     {
       "lessonNumber": 11,
       "id": "lesson-11",
       "title": "Bài 11: Phương vị & Không gian",
-      "subtitle": "Đang mở rộng — thêm file lessons/lesson-11.json để kích hoạt",
+      "subtitle": "Phương vị từ (东/南/西/北, 前/后/左/右/上/下/里/对面/旁边) và câu tồn hiện",
       "file": "lessons/lesson-11.json",
-      "status": "planned",
+      "status": "ready",
       "wordCount": 36,
-      "questionCount": 0
+      "questionCount": 19
     },
     {
       "lessonNumber": 12,
       "id": "lesson-12",
       "title": "Bài 12: Mua hoa quả & Văn phòng phẩm",
-      "subtitle": "Đang mở rộng — thêm file lessons/lesson-12.json để kích hoạt",
+      "subtitle": "Hỏi giá theo cân (斤), câu hỏi lựa chọn 还是, lượng từ 支/辆/听 và tính tiền (一共/找钱)",
       "file": "lessons/lesson-12.json",
-      "status": "planned",
+      "status": "ready",
       "wordCount": 34,
-      "questionCount": 0
+      "questionCount": 19
     },
     {
       "lessonNumber": 13,
       "id": "lesson-13",
       "title": "Bài 13: Quần áo, Màu sắc & Giá cả",
-      "subtitle": "Đang mở rộng — thêm file lessons/lesson-13.json để kích hoạt",
+      "subtitle": "Mặc thử (试), cấu trúc 又...又..., phân biệt 有点儿 và 一点儿, lượng từ 件/条/双",
       "file": "lessons/lesson-13.json",
-      "status": "planned",
+      "status": "ready",
       "wordCount": 35,
-      "questionCount": 0
+      "questionCount": 19
     },
     {
       "lessonNumber": 14,
       "id": "lesson-14",
       "title": "Bài 14: Tại nhà hàng & Gọi món",
-      "subtitle": "Đang mở rộng — thêm file lessons/lesson-14.json để kích hoạt",
+      "subtitle": "Gọi món (点菜), khẩu vị (辣/咸/苦/好吃), trả tiền (结账/请客) và cảm nhận (觉得/最)",
       "file": "lessons/lesson-14.json",
-      "status": "planned",
+      "status": "ready",
       "wordCount": 39,
-      "questionCount": 0
+      "questionCount": 19
     },
     {
       "lessonNumber": 15,
       "id": "lesson-15",
       "title": "Bài 15: Giao thông & Chỉ đường",
-      "subtitle": "Đang mở rộng — thêm file lessons/lesson-15.json để kích hoạt",
+      "subtitle": "Phương tiện (地铁/公共汽车/出租车/火车/飞机), chỉ đường với 往/一直/拐 và liên từ 先...然后...",
       "file": "lessons/lesson-15.json",
-      "status": "planned",
+      "status": "ready",
       "wordCount": 36,
-      "questionCount": 0
+      "questionCount": 19
     }
   ]
 }

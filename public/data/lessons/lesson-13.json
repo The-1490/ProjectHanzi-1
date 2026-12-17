@@ -1,0 +1,1657 @@
+{
+  "lessonNumber": 13,
+  "id": "lesson-13",
+  "title": "Bài 13: Quần áo, Màu sắc & Giá cả",
+  "subtitle": "Mặc thử (试), cấu trúc 又...又..., phân biệt 有点儿 và 一点儿, lượng từ 件/条/双",
+  "grammarHighlights": [
+    {
+      "pattern": "又 + Tính từ 1 + 又 + Tính từ 2",
+      "explanation": "Diễn tả hai đặc điểm cùng tồn tại (这件衬衣又好看又便宜: Vừa đẹp vừa rẻ)."
+    },
+    {
+      "pattern": "有点儿 + Tính từ ↔ Tính từ + 一点儿",
+      "explanation": "有点儿 đứng trước tính từ (thường chê hơi quá: 有点儿贵); 一点儿 đứng sau tính từ (muốn hơn một chút: 便宜一点儿)."
+    },
+    {
+      "pattern": "Lượng từ trang phục: 件 (áo), 条 (quần), 双 (giày)",
+      "explanation": "一件衬衣 (1 chiếc áo sơ mi), 一条裤子 (1 chiếc quần), 一双鞋 (1 đôi giày)."
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "l13-q1",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "白",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "bái",
+        "dài",
+        "diànnǎo",
+        "gěi"
+      ],
+      "answer": "bái",
+      "meaningVi": "Trắng",
+      "hanzi": "白",
+      "pinyin": "bái"
+    },
+    {
+      "id": "l13-q2",
+      "direction": "hanzi-to-meaning",
+      "prompt": "给",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Cho (giới từ: làm gì cho ai)",
+        "Đẹp, dễ nhìn",
+        "Cỡ, size (quần áo, giày)",
+        "Vừa vặn, phù hợp"
+      ],
+      "answer": "Cho (giới từ: làm gì cho ai)",
+      "meaningVi": "Cho (giới từ: làm gì cho ai)",
+      "hanzi": "给",
+      "pinyin": "gěi"
+    },
+    {
+      "id": "l13-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Giá cả",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "价钱",
+        "合适",
+        "件",
+        "可以"
+      ],
+      "answer": "价钱",
+      "meaningVi": "Giá cả",
+      "hanzi": "价钱",
+      "pinyin": "jiàqian"
+    },
+    {
+      "id": "l13-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "lǎo",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "老",
+        "可以",
+        "裤子",
+        "白"
+      ],
+      "answer": "老",
+      "meaningVi": "Già, cũ",
+      "hanzi": "老",
+      "pinyin": "lǎo"
+    },
+    {
+      "id": "l13-q5",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "千",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "qiān",
+        "chènyī",
+        "dài",
+        "diànnǎo"
+      ],
+      "answer": "qiān",
+      "meaningVi": "Nghìn (1.000)",
+      "hanzi": "千",
+      "pinyin": "qiān"
+    },
+    {
+      "id": "l13-q6",
+      "direction": "hanzi-to-meaning",
+      "prompt": "算",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Tính toán, tính tiền",
+        "Cho (giới từ: làm gì cho ai)",
+        "Đẹp, dễ nhìn",
+        "Cỡ, size (quần áo, giày)"
+      ],
+      "answer": "Tính toán, tính tiền",
+      "meaningVi": "Tính toán, tính tiền",
+      "hanzi": "算",
+      "pinyin": "suàn"
+    },
+    {
+      "id": "l13-q7",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Kiểu dáng, dáng vẻ",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "样子",
+        "合适",
+        "价钱",
+        "件"
+      ],
+      "answer": "样子",
+      "meaningVi": "Kiểu dáng, dáng vẻ",
+      "hanzi": "样子",
+      "pinyin": "yàngzi"
+    },
+    {
+      "id": "l13-q8",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "yòu……yòu……",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "又……又……",
+        "可以",
+        "裤子",
+        "白"
+      ],
+      "answer": "又……又……",
+      "meaningVi": "Vừa... vừa...",
+      "hanzi": "又……又……",
+      "pinyin": "yòu……yòu……"
+    }
+  ],
+  "sentenceQuestions": [
+    {
+      "id": "l13-s1",
+      "contextVi": "Tôi có thể mặc thử chiếc áo sơ mi trắng này không? (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "可以",
+          "pinyin": "kěyǐ",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "试",
+          "pinyin": "shì",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "一下儿",
+          "pinyin": "yíxiàr"
+        },
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "件",
+          "pinyin": "jiàn",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "白",
+          "pinyin": "bái"
+        },
+        {
+          "hanzi": "衬衣",
+          "pinyin": "chènyī"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "可以",
+          "answerPinyin": "kěyǐ",
+          "acceptedInputs": [
+            "可以",
+            "kěyǐ",
+            "keyi"
+          ],
+          "options": [
+            {
+              "hanzi": "可以",
+              "pinyin": "kěyǐ"
+            },
+            {
+              "hanzi": "只",
+              "pinyin": "zhǐ"
+            },
+            {
+              "hanzi": "左右",
+              "pinyin": "zuǒyòu"
+            },
+            {
+              "hanzi": "有点儿",
+              "pinyin": "yǒudiǎnr"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "试",
+          "answerPinyin": "shì",
+          "acceptedInputs": [
+            "试",
+            "shì",
+            "shi"
+          ],
+          "options": [
+            {
+              "hanzi": "试",
+              "pinyin": "shì"
+            },
+            {
+              "hanzi": "算",
+              "pinyin": "suàn"
+            },
+            {
+              "hanzi": "带",
+              "pinyin": "dài"
+            },
+            {
+              "hanzi": "用",
+              "pinyin": "yòng"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "件",
+          "answerPinyin": "jiàn",
+          "acceptedInputs": [
+            "件",
+            "jiàn",
+            "jian"
+          ],
+          "options": [
+            {
+              "hanzi": "件",
+              "pinyin": "jiàn"
+            },
+            {
+              "hanzi": "条",
+              "pinyin": "tiáo"
+            },
+            {
+              "hanzi": "双",
+              "pinyin": "shuāng"
+            },
+            {
+              "hanzi": "辆",
+              "pinyin": "liàng"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "可以",
+          "pinyin": "kěyǐ"
+        },
+        {
+          "hanzi": "只",
+          "pinyin": "zhǐ"
+        },
+        {
+          "hanzi": "左右",
+          "pinyin": "zuǒyòu"
+        },
+        {
+          "hanzi": "有点儿",
+          "pinyin": "yǒudiǎnr"
+        }
+      ],
+      "answerHanzi": "可以",
+      "answerPinyin": "kěyǐ",
+      "acceptedInputs": [
+        "可以",
+        "kěyǐ",
+        "keyi"
+      ],
+      "translationVi": "Tôi có thể mặc thử chiếc áo sơ mi trắng này một chút không?",
+      "noteVi": "Lượng từ cho áo sơ mi (衬衣) là 件."
+    },
+    {
+      "id": "l13-s2",
+      "contextVi": "Chiếc quần này hơi dài, có cỡ nhỏ hơn một chút không? (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "条",
+          "pinyin": "tiáo",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "裤子",
+          "pinyin": "kùzi"
+        },
+        {
+          "hanzi": "有点儿",
+          "pinyin": "yǒudiǎnr",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "长",
+          "pinyin": "cháng"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "méi (yǒu)"
+        },
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo"
+        },
+        {
+          "hanzi": "一点儿",
+          "pinyin": "yìdiǎnr",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "号",
+          "pinyin": "hào"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "条",
+          "answerPinyin": "tiáo",
+          "acceptedInputs": [
+            "条",
+            "tiáo",
+            "tiao"
+          ],
+          "options": [
+            {
+              "hanzi": "条",
+              "pinyin": "tiáo"
+            },
+            {
+              "hanzi": "件",
+              "pinyin": "jiàn"
+            },
+            {
+              "hanzi": "双",
+              "pinyin": "shuāng"
+            },
+            {
+              "hanzi": "支",
+              "pinyin": "zhī"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "有点儿",
+          "answerPinyin": "yǒudiǎnr",
+          "acceptedInputs": [
+            "有点儿",
+            "yǒudiǎnr",
+            "youdianr"
+          ],
+          "options": [
+            {
+              "hanzi": "有点儿",
+              "pinyin": "yǒudiǎnr"
+            },
+            {
+              "hanzi": "一点儿",
+              "pinyin": "yìdiǎnr"
+            },
+            {
+              "hanzi": "可以",
+              "pinyin": "kěyǐ"
+            },
+            {
+              "hanzi": "只",
+              "pinyin": "zhǐ"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "一点儿",
+          "answerPinyin": "yìdiǎnr",
+          "acceptedInputs": [
+            "一点儿",
+            "yìdiǎnr",
+            "yidianr"
+          ],
+          "options": [
+            {
+              "hanzi": "一点儿",
+              "pinyin": "yìdiǎnr"
+            },
+            {
+              "hanzi": "有点儿",
+              "pinyin": "yǒudiǎnr"
+            },
+            {
+              "hanzi": "左右",
+              "pinyin": "zuǒyòu"
+            },
+            {
+              "hanzi": "真丝",
+              "pinyin": "zhēnsī"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "条",
+          "pinyin": "tiáo"
+        },
+        {
+          "hanzi": "件",
+          "pinyin": "jiàn"
+        },
+        {
+          "hanzi": "双",
+          "pinyin": "shuāng"
+        },
+        {
+          "hanzi": "支",
+          "pinyin": "zhī"
+        }
+      ],
+      "answerHanzi": "条",
+      "answerPinyin": "tiáo",
+      "acceptedInputs": [
+        "条",
+        "tiáo",
+        "tiao"
+      ],
+      "translationVi": "Chiếc quần này hơi dài, có cỡ nhỏ hơn một chút không?",
+      "noteVi": "有点儿 đứng TRƯỚC tính từ (有点儿长); 一点儿 đứng SAU tính từ (小一点儿)."
+    },
+    {
+      "id": "l13-s3",
+      "contextVi": "Đôi giày này chất lượng tốt, vừa đẹp vừa rẻ (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "双",
+          "pinyin": "shuāng",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "鞋",
+          "pinyin": "xié"
+        },
+        {
+          "hanzi": "质量",
+          "pinyin": "zhìliàng",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "样子",
+          "pinyin": "yàngzi"
+        },
+        {
+          "hanzi": "好看",
+          "pinyin": "hǎokàn"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "价钱",
+          "pinyin": "jiàqian"
+        },
+        {
+          "hanzi": "也",
+          "pinyin": "yě"
+        },
+        {
+          "hanzi": "便宜",
+          "pinyin": "piányi",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "双",
+          "answerPinyin": "shuāng",
+          "acceptedInputs": [
+            "双",
+            "shuāng",
+            "shuang"
+          ],
+          "options": [
+            {
+              "hanzi": "双",
+              "pinyin": "shuāng"
+            },
+            {
+              "hanzi": "件",
+              "pinyin": "jiàn"
+            },
+            {
+              "hanzi": "条",
+              "pinyin": "tiáo"
+            },
+            {
+              "hanzi": "张",
+              "pinyin": "zhāng"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "质量",
+          "answerPinyin": "zhìliàng",
+          "acceptedInputs": [
+            "质量",
+            "zhìliàng",
+            "zhiliang"
+          ],
+          "options": [
+            {
+              "hanzi": "质量",
+              "pinyin": "zhìliàng"
+            },
+            {
+              "hanzi": "牌子",
+              "pinyin": "páizi"
+            },
+            {
+              "hanzi": "手机",
+              "pinyin": "shǒujī"
+            },
+            {
+              "hanzi": "雨伞",
+              "pinyin": "yǔsǎn"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "便宜",
+          "answerPinyin": "piányi",
+          "acceptedInputs": [
+            "便宜",
+            "piányi",
+            "pianyi"
+          ],
+          "options": [
+            {
+              "hanzi": "便宜",
+              "pinyin": "piányi"
+            },
+            {
+              "hanzi": "乱",
+              "pinyin": "luàn"
+            },
+            {
+              "hanzi": "老",
+              "pinyin": "lǎo"
+            },
+            {
+              "hanzi": "短",
+              "pinyin": "duǎn"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "双",
+          "pinyin": "shuāng"
+        },
+        {
+          "hanzi": "件",
+          "pinyin": "jiàn"
+        },
+        {
+          "hanzi": "条",
+          "pinyin": "tiáo"
+        },
+        {
+          "hanzi": "张",
+          "pinyin": "zhāng"
+        }
+      ],
+      "answerHanzi": "双",
+      "answerPinyin": "shuāng",
+      "acceptedInputs": [
+        "双",
+        "shuāng",
+        "shuang"
+      ],
+      "translationVi": "Đôi giày này chất lượng rất tốt, kiểu dáng đẹp, giá cũng rẻ.",
+      "noteVi": "Lượng từ cho giày (鞋) là 双."
+    },
+    {
+      "id": "l13-s4",
+      "contextVi": "Chiếc áo lụa tơ tằm này màu sắc rất đẹp và vừa vặn (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "件",
+          "pinyin": "jiàn"
+        },
+        {
+          "hanzi": "真丝",
+          "pinyin": "zhēnsī",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "衬衣",
+          "pinyin": "chènyī"
+        },
+        {
+          "hanzi": "颜色",
+          "pinyin": "yánsè"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "好看",
+          "pinyin": "hǎokàn"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "非常",
+          "pinyin": "fēicháng"
+        },
+        {
+          "hanzi": "合适",
+          "pinyin": "héshì",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "真丝",
+          "answerPinyin": "zhēnsī",
+          "acceptedInputs": [
+            "真丝",
+            "zhēnsī",
+            "zhensi"
+          ],
+          "options": [
+            {
+              "hanzi": "真丝",
+              "pinyin": "zhēnsī"
+            },
+            {
+              "hanzi": "电脑",
+              "pinyin": "diànnǎo"
+            },
+            {
+              "hanzi": "雨伞",
+              "pinyin": "yǔsǎn"
+            },
+            {
+              "hanzi": "手机",
+              "pinyin": "shǒujī"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "合适",
+          "answerPinyin": "héshì",
+          "acceptedInputs": [
+            "合适",
+            "héshì",
+            "heshi"
+          ],
+          "options": [
+            {
+              "hanzi": "合适",
+              "pinyin": "héshì"
+            },
+            {
+              "hanzi": "乱",
+              "pinyin": "luàn"
+            },
+            {
+              "hanzi": "老",
+              "pinyin": "lǎo"
+            },
+            {
+              "hanzi": "酸",
+              "pinyin": "suān"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "真丝",
+          "pinyin": "zhēnsī"
+        },
+        {
+          "hanzi": "电脑",
+          "pinyin": "diànnǎo"
+        },
+        {
+          "hanzi": "雨伞",
+          "pinyin": "yǔsǎn"
+        },
+        {
+          "hanzi": "手机",
+          "pinyin": "shǒujī"
+        }
+      ],
+      "answerHanzi": "真丝",
+      "answerPinyin": "zhēnsī",
+      "acceptedInputs": [
+        "真丝",
+        "zhēnsī",
+        "zhensi"
+      ],
+      "translationVi": "Chiếc áo sơ mi lụa này màu sắc rất đẹp, vô cùng vừa vặn.",
+      "noteVi": "合适: vừa vặn, phù hợp."
+    },
+    {
+      "id": "l13-s5",
+      "contextVi": "Tôi chỉ mang theo khoảng một nghìn tệ (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "只",
+          "pinyin": "zhǐ",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "带",
+          "pinyin": "dài",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "千",
+          "pinyin": "qiān"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài"
+        },
+        {
+          "hanzi": "左右",
+          "pinyin": "zuǒyòu"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "只",
+          "answerPinyin": "zhǐ",
+          "acceptedInputs": [
+            "只",
+            "zhǐ",
+            "zhi"
+          ],
+          "options": [
+            {
+              "hanzi": "只",
+              "pinyin": "zhǐ"
+            },
+            {
+              "hanzi": "可以",
+              "pinyin": "kěyǐ"
+            },
+            {
+              "hanzi": "有点儿",
+              "pinyin": "yǒudiǎnr"
+            },
+            {
+              "hanzi": "还",
+              "pinyin": "hái"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "带",
+          "answerPinyin": "dài",
+          "acceptedInputs": [
+            "带",
+            "dài",
+            "dai"
+          ],
+          "options": [
+            {
+              "hanzi": "带",
+              "pinyin": "dài"
+            },
+            {
+              "hanzi": "试",
+              "pinyin": "shì"
+            },
+            {
+              "hanzi": "算",
+              "pinyin": "suàn"
+            },
+            {
+              "hanzi": "买",
+              "pinyin": "mǎi"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "只",
+          "pinyin": "zhǐ"
+        },
+        {
+          "hanzi": "可以",
+          "pinyin": "kěyǐ"
+        },
+        {
+          "hanzi": "有点儿",
+          "pinyin": "yǒudiǎnr"
+        },
+        {
+          "hanzi": "还",
+          "pinyin": "hái"
+        }
+      ],
+      "answerHanzi": "只",
+      "answerPinyin": "zhǐ",
+      "acceptedInputs": [
+        "只",
+        "zhǐ",
+        "zhi"
+      ],
+      "translationVi": "Tôi chỉ mang theo khoảng một nghìn tệ.",
+      "noteVi": "左右 đặt sau số lượng mang nghĩa \"khoảng chừng\"."
+    },
+    {
+      "id": "l13-s6",
+      "contextVi": "Tôi muốn mua một chiếc điện thoại mới cho em gái (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "妹妹",
+          "pinyin": "mèimei"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "gè"
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "xīn"
+        },
+        {
+          "hanzi": "手机",
+          "pinyin": "shǒujī"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "想",
+          "answerPinyin": "xiǎng",
+          "acceptedInputs": [
+            "想",
+            "xiǎng",
+            "xiang"
+          ],
+          "options": [
+            {
+              "hanzi": "想",
+              "pinyin": "xiǎng"
+            },
+            {
+              "hanzi": "算",
+              "pinyin": "suàn"
+            },
+            {
+              "hanzi": "试",
+              "pinyin": "shì"
+            },
+            {
+              "hanzi": "用",
+              "pinyin": "yòng"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "给",
+          "answerPinyin": "gěi",
+          "acceptedInputs": [
+            "给",
+            "gěi",
+            "gei"
+          ],
+          "options": [
+            {
+              "hanzi": "给",
+              "pinyin": "gěi"
+            },
+            {
+              "hanzi": "离",
+              "pinyin": "lí"
+            },
+            {
+              "hanzi": "跟",
+              "pinyin": "gēn"
+            },
+            {
+              "hanzi": "在",
+              "pinyin": "zài"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng"
+        },
+        {
+          "hanzi": "算",
+          "pinyin": "suàn"
+        },
+        {
+          "hanzi": "试",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "用",
+          "pinyin": "yòng"
+        }
+      ],
+      "answerHanzi": "想",
+      "answerPinyin": "xiǎng",
+      "acceptedInputs": [
+        "想",
+        "xiǎng",
+        "xiang"
+      ],
+      "translationVi": "Tôi muốn mua một chiếc điện thoại mới cho em gái.",
+      "noteVi": "Giới từ 给 + người + động từ: làm gì cho ai."
+    }
+  ],
+  "matchingSets": [
+    {
+      "id": "l13-m1",
+      "title": "Lượt 1: Quần áo & Phụ kiện",
+      "pairs": [
+        {
+          "id": "p1",
+          "hanzi": "白",
+          "pinyin": "bái",
+          "meaningVi": "Trắng"
+        },
+        {
+          "id": "p2",
+          "hanzi": "衬衣",
+          "pinyin": "chènyī",
+          "meaningVi": "Áo sơ mi"
+        },
+        {
+          "id": "p3",
+          "hanzi": "带",
+          "pinyin": "dài",
+          "meaningVi": "Mang theo, đem theo"
+        },
+        {
+          "id": "p4",
+          "hanzi": "电脑",
+          "pinyin": "diànnǎo",
+          "meaningVi": "Máy tính"
+        },
+        {
+          "id": "p5",
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "meaningVi": "Cho (giới từ: làm gì cho ai)"
+        }
+      ]
+    },
+    {
+      "id": "l13-m2",
+      "title": "Lượt 2: Chất lượng & Đánh giá",
+      "pairs": [
+        {
+          "id": "p6",
+          "hanzi": "好看",
+          "pinyin": "hǎokàn",
+          "meaningVi": "Đẹp, dễ nhìn"
+        },
+        {
+          "id": "p7",
+          "hanzi": "号",
+          "pinyin": "hào",
+          "meaningVi": "Cỡ, size (quần áo, giày)"
+        },
+        {
+          "id": "p8",
+          "hanzi": "合适",
+          "pinyin": "héshì",
+          "meaningVi": "Vừa vặn, phù hợp"
+        },
+        {
+          "id": "p9",
+          "hanzi": "价钱",
+          "pinyin": "jiàqian",
+          "meaningVi": "Giá cả"
+        },
+        {
+          "id": "p10",
+          "hanzi": "件",
+          "pinyin": "jiàn",
+          "meaningVi": "Chiếc, cái (lượng từ cho áo)"
+        }
+      ]
+    }
+  ],
+  "speakingSentences": [
+    {
+      "id": "l13-sp1",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "可以",
+          "pinyin": "kěyǐ"
+        },
+        {
+          "hanzi": "试",
+          "pinyin": "shì"
+        },
+        {
+          "hanzi": "一下儿",
+          "pinyin": "yíxiàr"
+        },
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "件",
+          "pinyin": "jiàn"
+        },
+        {
+          "hanzi": "白",
+          "pinyin": "bái"
+        },
+        {
+          "hanzi": "衬衣",
+          "pinyin": "chènyī"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma"
+        },
+        {
+          "hanzi": "？",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Tôi có thể mặc thử chiếc áo sơ mi trắng này không?",
+      "focusTipVi": "Phân biệt 件 (jiàn) và 衬衣 (chènyī)."
+    },
+    {
+      "id": "l13-sp2",
+      "segments": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "条",
+          "pinyin": "tiáo"
+        },
+        {
+          "hanzi": "裤子",
+          "pinyin": "kùzi"
+        },
+        {
+          "hanzi": "有点儿",
+          "pinyin": "yǒudiǎnr"
+        },
+        {
+          "hanzi": "贵",
+          "pinyin": "guì"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "便宜",
+          "pinyin": "piányi"
+        },
+        {
+          "hanzi": "一点儿",
+          "pinyin": "yìdiǎnr"
+        },
+        {
+          "hanzi": "吧",
+          "pinyin": "ba"
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Chiếc quần này hơi đắt, rẻ hơn một chút đi!",
+      "focusTipVi": "Nhấn đúng vị trí 有点儿 (trước 贵) và 一点儿 (sau 便宜)."
+    },
+    {
+      "id": "l13-sp3",
+      "segments": [
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "种",
+          "pinyin": "zhǒng"
+        },
+        {
+          "hanzi": "牌子",
+          "pinyin": "páizi"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de"
+        },
+        {
+          "hanzi": "电脑",
+          "pinyin": "diànnǎo"
+        },
+        {
+          "hanzi": "质量",
+          "pinyin": "zhìliàng"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Máy tính của nhãn hiệu này chất lượng rất tốt.",
+      "focusTipVi": "Đọc rõ 牌子 (páizi) và 质量 (zhìliàng)."
+    }
+  ],
+  "readingPassage": {
+    "title": "Mua áo sơ mi và quần ở cửa hàng (Hội thoại Bài 13)",
+    "type": "dialogue",
+    "lines": [
+      {
+        "speaker": "售货员",
+        "segments": [
+          {
+            "hanzi": "你好",
+            "pinyin": "nǐ hǎo"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ"
+          },
+          {
+            "hanzi": "想",
+            "pinyin": "xiǎng"
+          },
+          {
+            "hanzi": "买",
+            "pinyin": "mǎi"
+          },
+          {
+            "hanzi": "什么",
+            "pinyin": "shénme"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Xin chào! Bạn muốn mua gì?"
+      },
+      {
+        "speaker": "顾客",
+        "segments": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "想",
+            "pinyin": "xiǎng"
+          },
+          {
+            "hanzi": "买",
+            "pinyin": "mǎi"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "件",
+            "pinyin": "jiàn"
+          },
+          {
+            "hanzi": "白",
+            "pinyin": "bái"
+          },
+          {
+            "hanzi": "衬衣",
+            "pinyin": "chènyī"
+          },
+          {
+            "hanzi": "和",
+            "pinyin": "hé"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "条",
+            "pinyin": "tiáo"
+          },
+          {
+            "hanzi": "蓝",
+            "pinyin": "lán"
+          },
+          {
+            "hanzi": "裤子",
+            "pinyin": "kùzi"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "这",
+            "pinyin": "zhè"
+          },
+          {
+            "hanzi": "件",
+            "pinyin": "jiàn"
+          },
+          {
+            "hanzi": "真丝",
+            "pinyin": "zhēnsī"
+          },
+          {
+            "hanzi": "衬衣",
+            "pinyin": "chènyī"
+          },
+          {
+            "hanzi": "可以",
+            "pinyin": "kěyǐ"
+          },
+          {
+            "hanzi": "试",
+            "pinyin": "shì"
+          },
+          {
+            "hanzi": "一下儿",
+            "pinyin": "yíxiàr"
+          },
+          {
+            "hanzi": "吗",
+            "pinyin": "ma"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Tôi muốn mua một chiếc áo sơ mi trắng và một chiếc quần xanh. Áo sơ mi lụa này có thể thử chút không?"
+      },
+      {
+        "speaker": "售货员",
+        "segments": [
+          {
+            "hanzi": "当然",
+            "pinyin": "dāngrán"
+          },
+          {
+            "hanzi": "可以",
+            "pinyin": "kěyǐ"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "样子",
+            "pinyin": "yàngzi"
+          },
+          {
+            "hanzi": "非常",
+            "pinyin": "fēicháng"
+          },
+          {
+            "hanzi": "好看",
+            "pinyin": "hǎokàn"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "非常",
+            "pinyin": "fēicháng"
+          },
+          {
+            "hanzi": "合适",
+            "pinyin": "héshì"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Đương nhiên được! Kiểu dáng vô cùng đẹp, vô cùng vừa vặn!"
+      },
+      {
+        "speaker": "顾客",
+        "segments": [
+          {
+            "hanzi": "价钱",
+            "pinyin": "jiàqian"
+          },
+          {
+            "hanzi": "多少",
+            "pinyin": "duōshao"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Giá bao nhiêu?"
+      },
+      {
+        "speaker": "售货员",
+        "segments": [
+          {
+            "hanzi": "衬衣",
+            "pinyin": "chènyī"
+          },
+          {
+            "hanzi": "二",
+            "pinyin": "èr"
+          },
+          {
+            "hanzi": "百",
+            "pinyin": "bǎi"
+          },
+          {
+            "hanzi": "块",
+            "pinyin": "kuài"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "裤子",
+            "pinyin": "kùzi"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "百",
+            "pinyin": "bǎi"
+          },
+          {
+            "hanzi": "五",
+            "pinyin": "wǔ"
+          },
+          {
+            "hanzi": "十",
+            "pinyin": "shí"
+          },
+          {
+            "hanzi": "块",
+            "pinyin": "kuài"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Áo sơ mi 200 tệ, quần 150 tệ."
+      },
+      {
+        "speaker": "顾客",
+        "segments": [
+          {
+            "hanzi": "有点儿",
+            "pinyin": "yǒudiǎnr"
+          },
+          {
+            "hanzi": "贵",
+            "pinyin": "guì"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "算",
+            "pinyin": "suàn"
+          },
+          {
+            "hanzi": "便宜",
+            "pinyin": "piányi"
+          },
+          {
+            "hanzi": "一点儿",
+            "pinyin": "yìdiǎnr"
+          },
+          {
+            "hanzi": "吧",
+            "pinyin": "ba"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "只",
+            "pinyin": "zhǐ"
+          },
+          {
+            "hanzi": "带",
+            "pinyin": "dài"
+          },
+          {
+            "hanzi": "了",
+            "pinyin": "le"
+          },
+          {
+            "hanzi": "三",
+            "pinyin": "sān"
+          },
+          {
+            "hanzi": "百",
+            "pinyin": "bǎi"
+          },
+          {
+            "hanzi": "块",
+            "pinyin": "kuài"
+          },
+          {
+            "hanzi": "左右",
+            "pinyin": "zuǒyòu"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Hơi đắt một chút, tính rẻ hơn chút đi! Tôi chỉ mang theo khoảng 300 tệ thôi."
+      }
+    ],
+    "questions": [
+      {
+        "id": "l13-r1",
+        "question": "Khách hàng muốn mua những món đồ gì?",
+        "options": [
+          "Một áo sơ mi trắng và một quần xanh lam",
+          "Một đôi giày trắng và một chiếc ô",
+          "Một máy tính và một điện thoại",
+          "Hai chiếc áo sơ mi đỏ"
+        ],
+        "answer": "Một áo sơ mi trắng và một quần xanh lam",
+        "explanation": "Khách nói: 我想买一件白衬衣和一条蓝裤子。"
+      },
+      {
+        "id": "l13-r2",
+        "question": "Giá gốc của cả áo sơ mi và quần cộng lại là bao nhiêu?",
+        "options": [
+          "350 tệ (200 + 150)",
+          "300 tệ",
+          "200 tệ",
+          "1000 tệ"
+        ],
+        "answer": "350 tệ (200 + 150)",
+        "explanation": "Nhân viên báo: 衬衣二百块，裤子一百五十块。"
+      },
+      {
+        "id": "l13-r3",
+        "question": "Vì sao khách hàng xin giảm giá?",
+        "options": [
+          "Vì thấy hơi đắt và chỉ mang khoảng 300 tệ",
+          "Vì chất lượng không tốt",
+          "Vì áo không vừa",
+          "Vì không thích màu trắng"
+        ],
+        "answer": "Vì thấy hơi đắt và chỉ mang khoảng 300 tệ",
+        "explanation": "Câu cuối: 有点儿贵... 我只带了三百块左右。"
+      }
+    ]
+  }
+}

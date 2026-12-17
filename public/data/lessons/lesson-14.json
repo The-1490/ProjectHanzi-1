@@ -1,0 +1,1623 @@
+{
+  "lessonNumber": 14,
+  "id": "lesson-14",
+  "title": "Bài 14: Tại nhà hàng & Gọi món",
+  "subtitle": "Gọi món (点菜), khẩu vị (辣/咸/苦/好吃), trả tiền (结账/请客) và cảm nhận (觉得/最)",
+  "grammarHighlights": [
+    {
+      "pattern": "Phó từ 最 (nhất) + Tính từ / Động từ tâm lý",
+      "explanation": "Biểu thị mức độ cao nhất (我最喜欢吃鱼香肉丝: Tôi thích ăn nhất món...)."
+    },
+    {
+      "pattern": "觉得 (cảm thấy) & 不过 (nhưng mà)",
+      "explanation": "我觉得菜很好吃，不过有点儿辣 (Tôi thấy món ăn rất ngon, nhưng mà hơi cay)."
+    },
+    {
+      "pattern": "请客 (mời khách) & 结账 (tính tiền)",
+      "explanation": "今天我请客 (Hôm nay tôi mời); 服务员，结账！(Phục vụ ơi, tính tiền!)."
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "l14-q1",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "不过",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "búguò",
+        "càidān",
+        "cānjīnzhǐ",
+        "chàng"
+      ],
+      "answer": "búguò",
+      "meaningVi": "Nhưng mà, tuy nhiên",
+      "hanzi": "不过",
+      "pinyin": "búguò"
+    },
+    {
+      "id": "l14-q2",
+      "direction": "hanzi-to-meaning",
+      "prompt": "唱",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Hát",
+        "Gọi món",
+        "Nhân viên phục vụ",
+        "Trả tiền, thanh toán"
+      ],
+      "answer": "Hát",
+      "meaningVi": "Hát",
+      "hanzi": "唱",
+      "pinyin": "chàng"
+    },
+    {
+      "id": "l14-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Nói cho biết, bảo",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "告诉",
+        "付",
+        "歌",
+        "汉字"
+      ],
+      "answer": "告诉",
+      "meaningVi": "Nói cho biết, bảo",
+      "hanzi": "告诉",
+      "pinyin": "gàosu"
+    },
+    {
+      "id": "l14-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "hú",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "壶",
+        "汉字",
+        "好吃",
+        "不过"
+      ],
+      "answer": "壶",
+      "meaningVi": "Ấm, bình (trà)",
+      "hanzi": "壶",
+      "pinyin": "hú"
+    },
+    {
+      "id": "l14-q5",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "苦",
+      "promptSub": "Chọn phiên âm Pinyin đúng cho chữ Hán",
+      "options": [
+        "kǔ",
+        "cài",
+        "càidān",
+        "cānjīnzhǐ"
+      ],
+      "answer": "kǔ",
+      "meaningVi": "Đắng",
+      "hanzi": "苦",
+      "pinyin": "kǔ"
+    },
+    {
+      "id": "l14-q6",
+      "direction": "hanzi-to-meaning",
+      "prompt": "请客",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": [
+        "Mời khách, đãi khách",
+        "Hát",
+        "Gọi món",
+        "Nhân viên phục vụ"
+      ],
+      "answer": "Mời khách, đãi khách",
+      "meaningVi": "Mời khách, đãi khách",
+      "hanzi": "请客",
+      "pinyin": "qǐng kè"
+    },
+    {
+      "id": "l14-q7",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Canh, súp",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": [
+        "汤",
+        "付",
+        "告诉",
+        "歌"
+      ],
+      "answer": "汤",
+      "meaningVi": "Canh, súp",
+      "hanzi": "汤",
+      "pinyin": "tāng"
+    },
+    {
+      "id": "l14-q8",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "wèntí",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": [
+        "问题",
+        "汉字",
+        "好吃",
+        "不过"
+      ],
+      "answer": "问题",
+      "meaningVi": "Câu hỏi, vấn đề",
+      "hanzi": "问题",
+      "pinyin": "wèntí"
+    }
+  ],
+  "sentenceQuestions": [
+    {
+      "id": "l14-s1",
+      "contextVi": "Phục vụ ơi, cho tôi xem thực đơn, tôi muốn gọi món (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "服务员",
+          "pinyin": "fúwùyuán",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "hanzi": "给",
+          "pinyin": "gěi"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "菜单",
+          "pinyin": "càidān",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "菜",
+          "pinyin": "cài"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "服务员",
+          "answerPinyin": "fúwùyuán",
+          "acceptedInputs": [
+            "服务员",
+            "fúwùyuán",
+            "fuwuyuan"
+          ],
+          "options": [
+            {
+              "hanzi": "服务员",
+              "pinyin": "fúwùyuán"
+            },
+            {
+              "hanzi": "小姐",
+              "pinyin": "xiǎojiě"
+            },
+            {
+              "hanzi": "记者",
+              "pinyin": "jìzhě"
+            },
+            {
+              "hanzi": "医生",
+              "pinyin": "yīshēng"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "菜单",
+          "answerPinyin": "càidān",
+          "acceptedInputs": [
+            "菜单",
+            "càidān",
+            "caidan"
+          ],
+          "options": [
+            {
+              "hanzi": "菜单",
+              "pinyin": "càidān"
+            },
+            {
+              "hanzi": "餐巾纸",
+              "pinyin": "cānjīnzhǐ"
+            },
+            {
+              "hanzi": "饮料",
+              "pinyin": "yǐnliào"
+            },
+            {
+              "hanzi": "问题",
+              "pinyin": "wèntí"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "点",
+          "answerPinyin": "diǎn",
+          "acceptedInputs": [
+            "点",
+            "diǎn",
+            "dian"
+          ],
+          "options": [
+            {
+              "hanzi": "点",
+              "pinyin": "diǎn"
+            },
+            {
+              "hanzi": "付",
+              "pinyin": "fù"
+            },
+            {
+              "hanzi": "唱",
+              "pinyin": "chàng"
+            },
+            {
+              "hanzi": "问",
+              "pinyin": "wèn"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "服务员",
+          "pinyin": "fúwùyuán"
+        },
+        {
+          "hanzi": "小姐",
+          "pinyin": "xiǎojiě"
+        },
+        {
+          "hanzi": "记者",
+          "pinyin": "jìzhě"
+        },
+        {
+          "hanzi": "医生",
+          "pinyin": "yīshēng"
+        }
+      ],
+      "answerHanzi": "服务员",
+      "answerPinyin": "fúwùyuán",
+      "acceptedInputs": [
+        "服务员",
+        "fúwùyuán",
+        "fuwuyuan"
+      ],
+      "translationVi": "Phục vụ ơi, xin đưa tôi thực đơn, tôi muốn gọi món.",
+      "noteVi": "点菜 nghĩa là gọi món ăn."
+    },
+    {
+      "id": "l14-s2",
+      "contextVi": "Tôi thích ăn nhất đậu phụ Ma Bà và canh chua cay (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "喜欢",
+          "pinyin": "xǐhuan",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī"
+        },
+        {
+          "hanzi": "麻婆豆腐",
+          "pinyin": "mápó dòufu",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé"
+        },
+        {
+          "hanzi": "酸辣汤",
+          "pinyin": "suānlàtāng"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "最",
+          "answerPinyin": "zuì",
+          "acceptedInputs": [
+            "最",
+            "zuì",
+            "zui"
+          ],
+          "options": [
+            {
+              "hanzi": "最",
+              "pinyin": "zuì"
+            },
+            {
+              "hanzi": "稍",
+              "pinyin": "shāo"
+            },
+            {
+              "hanzi": "只",
+              "pinyin": "zhǐ"
+            },
+            {
+              "hanzi": "就",
+              "pinyin": "jiù"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "喜欢",
+          "answerPinyin": "xǐhuan",
+          "acceptedInputs": [
+            "喜欢",
+            "xǐhuan",
+            "xihuan"
+          ],
+          "options": [
+            {
+              "hanzi": "喜欢",
+              "pinyin": "xǐhuan"
+            },
+            {
+              "hanzi": "告诉",
+              "pinyin": "gàosu"
+            },
+            {
+              "hanzi": "听说",
+              "pinyin": "tīngshuō"
+            },
+            {
+              "hanzi": "问",
+              "pinyin": "wèn"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "麻婆豆腐",
+          "answerPinyin": "mápó dòufu",
+          "acceptedInputs": [
+            "麻婆豆腐",
+            "mápó dòufu",
+            "mapo doufu",
+            "mapodoufu"
+          ],
+          "options": [
+            {
+              "hanzi": "麻婆豆腐",
+              "pinyin": "mápó dòufu"
+            },
+            {
+              "hanzi": "餐巾纸",
+              "pinyin": "cānjīnzhǐ"
+            },
+            {
+              "hanzi": "汉字",
+              "pinyin": "Hànzì"
+            },
+            {
+              "hanzi": "问题",
+              "pinyin": "wèntí"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "最",
+          "pinyin": "zuì"
+        },
+        {
+          "hanzi": "稍",
+          "pinyin": "shāo"
+        },
+        {
+          "hanzi": "只",
+          "pinyin": "zhǐ"
+        },
+        {
+          "hanzi": "就",
+          "pinyin": "jiù"
+        }
+      ],
+      "answerHanzi": "最",
+      "answerPinyin": "zuì",
+      "acceptedInputs": [
+        "最",
+        "zuì",
+        "zui"
+      ],
+      "translationVi": "Tôi thích ăn nhất đậu phụ Ma Bà và canh chua cay.",
+      "noteVi": "最喜欢: thích nhất."
+    },
+    {
+      "id": "l14-s3",
+      "contextVi": "Tôi thấy món này rất ngon, nhưng mà hơi cay và mặn (3 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "觉得",
+          "pinyin": "juéde",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "这",
+          "pinyin": "zhè"
+        },
+        {
+          "hanzi": "个",
+          "pinyin": "gè"
+        },
+        {
+          "hanzi": "菜",
+          "pinyin": "cài"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "好吃",
+          "pinyin": "hǎochī",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "不过",
+          "pinyin": "búguò",
+          "isBlank": true,
+          "blankIndex": 2
+        },
+        {
+          "hanzi": "有点儿",
+          "pinyin": "yǒudiǎnr"
+        },
+        {
+          "hanzi": "辣",
+          "pinyin": "là"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "觉得",
+          "answerPinyin": "juéde",
+          "acceptedInputs": [
+            "觉得",
+            "juéde",
+            "juede"
+          ],
+          "options": [
+            {
+              "hanzi": "觉得",
+              "pinyin": "juéde"
+            },
+            {
+              "hanzi": "听说",
+              "pinyin": "tīngshuō"
+            },
+            {
+              "hanzi": "告诉",
+              "pinyin": "gàosu"
+            },
+            {
+              "hanzi": "结账",
+              "pinyin": "jié zhàng"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "好吃",
+          "answerPinyin": "hǎochī",
+          "acceptedInputs": [
+            "好吃",
+            "hǎochī",
+            "haochi"
+          ],
+          "options": [
+            {
+              "hanzi": "好吃",
+              "pinyin": "hǎochī"
+            },
+            {
+              "hanzi": "好看",
+              "pinyin": "hǎokàn"
+            },
+            {
+              "hanzi": "难",
+              "pinyin": "nán"
+            },
+            {
+              "hanzi": "苦",
+              "pinyin": "kǔ"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "answerHanzi": "不过",
+          "answerPinyin": "búguò",
+          "acceptedInputs": [
+            "不过",
+            "búguò",
+            "buguo"
+          ],
+          "options": [
+            {
+              "hanzi": "不过",
+              "pinyin": "búguò"
+            },
+            {
+              "hanzi": "还是",
+              "pinyin": "háishi"
+            },
+            {
+              "hanzi": "一共",
+              "pinyin": "yígòng"
+            },
+            {
+              "hanzi": "当然",
+              "pinyin": "dāngrán"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "觉得",
+          "pinyin": "juéde"
+        },
+        {
+          "hanzi": "听说",
+          "pinyin": "tīngshuō"
+        },
+        {
+          "hanzi": "告诉",
+          "pinyin": "gàosu"
+        },
+        {
+          "hanzi": "结账",
+          "pinyin": "jié zhàng"
+        }
+      ],
+      "answerHanzi": "觉得",
+      "answerPinyin": "juéde",
+      "acceptedInputs": [
+        "觉得",
+        "juéde",
+        "juede"
+      ],
+      "translationVi": "Tôi thấy món này rất ngon, nhưng mà hơi cay.",
+      "noteVi": "不过 biểu thị sự chuyển ý nhẹ \"nhưng mà\"."
+    },
+    {
+      "id": "l14-s4",
+      "contextVi": "Cho chúng tôi một ấm trà và hai bát cơm (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "hanzi": "给",
+          "pinyin": "gěi"
+        },
+        {
+          "hanzi": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "hanzi": "一",
+          "pinyin": "yī"
+        },
+        {
+          "hanzi": "壶",
+          "pinyin": "hú",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé"
+        },
+        {
+          "hanzi": "两",
+          "pinyin": "liǎng"
+        },
+        {
+          "hanzi": "碗",
+          "pinyin": "wǎn",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐfàn"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "壶",
+          "answerPinyin": "hú",
+          "acceptedInputs": [
+            "壶",
+            "hú",
+            "hu"
+          ],
+          "options": [
+            {
+              "hanzi": "壶",
+              "pinyin": "hú"
+            },
+            {
+              "hanzi": "碗",
+              "pinyin": "wǎn"
+            },
+            {
+              "hanzi": "双",
+              "pinyin": "shuāng"
+            },
+            {
+              "hanzi": "条",
+              "pinyin": "tiáo"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "碗",
+          "answerPinyin": "wǎn",
+          "acceptedInputs": [
+            "碗",
+            "wǎn",
+            "wan"
+          ],
+          "options": [
+            {
+              "hanzi": "碗",
+              "pinyin": "wǎn"
+            },
+            {
+              "hanzi": "壶",
+              "pinyin": "hú"
+            },
+            {
+              "hanzi": "件",
+              "pinyin": "jiàn"
+            },
+            {
+              "hanzi": "支",
+              "pinyin": "zhī"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "壶",
+          "pinyin": "hú"
+        },
+        {
+          "hanzi": "碗",
+          "pinyin": "wǎn"
+        },
+        {
+          "hanzi": "双",
+          "pinyin": "shuāng"
+        },
+        {
+          "hanzi": "条",
+          "pinyin": "tiáo"
+        }
+      ],
+      "answerHanzi": "壶",
+      "answerPinyin": "hú",
+      "acceptedInputs": [
+        "壶",
+        "hú",
+        "hu"
+      ],
+      "translationVi": "Xin cho chúng tôi một ấm trà và hai bát cơm.",
+      "noteVi": "一壶茶 (một ấm trà), 两碗米饭 (hai bát cơm)."
+    },
+    {
+      "id": "l14-s5",
+      "contextVi": "Hôm nay tôi mời, để tôi thanh toán (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "请客",
+          "pinyin": "qǐng kè",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "服务员",
+          "pinyin": "fúwùyuán"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "结账",
+          "pinyin": "jié zhàng",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "请客",
+          "answerPinyin": "qǐng kè",
+          "acceptedInputs": [
+            "请客",
+            "qǐng kè",
+            "qing ke",
+            "qingke"
+          ],
+          "options": [
+            {
+              "hanzi": "请客",
+              "pinyin": "qǐng kè"
+            },
+            {
+              "hanzi": "结账",
+              "pinyin": "jié zhàng"
+            },
+            {
+              "hanzi": "上课",
+              "pinyin": "shàng kè"
+            },
+            {
+              "hanzi": "见面",
+              "pinyin": "jiàn miàn"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "结账",
+          "answerPinyin": "jié zhàng",
+          "acceptedInputs": [
+            "结账",
+            "jié zhàng",
+            "jie zhang",
+            "jiezhang"
+          ],
+          "options": [
+            {
+              "hanzi": "结账",
+              "pinyin": "jié zhàng"
+            },
+            {
+              "hanzi": "请客",
+              "pinyin": "qǐng kè"
+            },
+            {
+              "hanzi": "下课",
+              "pinyin": "xià kè"
+            },
+            {
+              "hanzi": "出发",
+              "pinyin": "chūfā"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "请客",
+          "pinyin": "qǐng kè"
+        },
+        {
+          "hanzi": "结账",
+          "pinyin": "jié zhàng"
+        },
+        {
+          "hanzi": "上课",
+          "pinyin": "shàng kè"
+        },
+        {
+          "hanzi": "见面",
+          "pinyin": "jiàn miàn"
+        }
+      ],
+      "answerHanzi": "请客",
+      "answerPinyin": "qǐng kè",
+      "acceptedInputs": [
+        "请客",
+        "qǐng kè",
+        "qing ke",
+        "qingke"
+      ],
+      "translationVi": "Hôm nay tôi mời, phục vụ ơi, tính tiền!",
+      "noteVi": "请客 (đãi khách) và 结账 (thanh toán)."
+    },
+    {
+      "id": "l14-s6",
+      "contextVi": "Nghe nói viết chữ Hán hơi khó nhưng rất thú vị (2 chỗ trống)",
+      "segments": [
+        {
+          "hanzi": "听说",
+          "pinyin": "tīngshuō",
+          "isBlank": true,
+          "blankIndex": 0
+        },
+        {
+          "hanzi": "写",
+          "pinyin": "xiě"
+        },
+        {
+          "hanzi": "汉字",
+          "pinyin": "Hànzì",
+          "isBlank": true,
+          "blankIndex": 1
+        },
+        {
+          "hanzi": "有点儿",
+          "pinyin": "yǒudiǎnr"
+        },
+        {
+          "hanzi": "难",
+          "pinyin": "nán"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "不过",
+          "pinyin": "búguò"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "hanzi": "有意思",
+          "pinyin": "yǒu yìsi"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "blanks": [
+        {
+          "index": 0,
+          "answerHanzi": "听说",
+          "answerPinyin": "tīngshuō",
+          "acceptedInputs": [
+            "听说",
+            "tīngshuō",
+            "tingshuo"
+          ],
+          "options": [
+            {
+              "hanzi": "听说",
+              "pinyin": "tīngshuō"
+            },
+            {
+              "hanzi": "告诉",
+              "pinyin": "gàosu"
+            },
+            {
+              "hanzi": "结账",
+              "pinyin": "jié zhàng"
+            },
+            {
+              "hanzi": "请客",
+              "pinyin": "qǐng kè"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "answerHanzi": "汉字",
+          "answerPinyin": "Hànzì",
+          "acceptedInputs": [
+            "汉字",
+            "Hànzì",
+            "hanzi"
+          ],
+          "options": [
+            {
+              "hanzi": "汉字",
+              "pinyin": "Hànzì"
+            },
+            {
+              "hanzi": "菜单",
+              "pinyin": "càidān"
+            },
+            {
+              "hanzi": "饮料",
+              "pinyin": "yǐnliào"
+            },
+            {
+              "hanzi": "歌",
+              "pinyin": "gē"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "hanzi": "听说",
+          "pinyin": "tīngshuō"
+        },
+        {
+          "hanzi": "告诉",
+          "pinyin": "gàosu"
+        },
+        {
+          "hanzi": "结账",
+          "pinyin": "jié zhàng"
+        },
+        {
+          "hanzi": "请客",
+          "pinyin": "qǐng kè"
+        }
+      ],
+      "answerHanzi": "听说",
+      "answerPinyin": "tīngshuō",
+      "acceptedInputs": [
+        "听说",
+        "tīngshuō",
+        "tingshuo"
+      ],
+      "translationVi": "Nghe nói viết chữ Hán hơi khó, nhưng mà rất thú vị.",
+      "noteVi": "有意思: thú vị, hấp dẫn."
+    }
+  ],
+  "matchingSets": [
+    {
+      "id": "l14-m1",
+      "title": "Lượt 1: Tại nhà hàng",
+      "pairs": [
+        {
+          "id": "p1",
+          "hanzi": "不过",
+          "pinyin": "búguò",
+          "meaningVi": "Nhưng mà, tuy nhiên"
+        },
+        {
+          "id": "p2",
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "meaningVi": "Món ăn, rau"
+        },
+        {
+          "id": "p3",
+          "hanzi": "菜单",
+          "pinyin": "càidān",
+          "meaningVi": "Thực đơn"
+        },
+        {
+          "id": "p4",
+          "hanzi": "餐巾纸",
+          "pinyin": "cānjīnzhǐ",
+          "meaningVi": "Giấy ăn"
+        },
+        {
+          "id": "p5",
+          "hanzi": "唱",
+          "pinyin": "chàng",
+          "meaningVi": "Hát"
+        }
+      ]
+    },
+    {
+      "id": "l14-m2",
+      "title": "Lượt 2: Khẩu vị & Cảm nhận",
+      "pairs": [
+        {
+          "id": "p6",
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "meaningVi": "Gọi món"
+        },
+        {
+          "id": "p7",
+          "hanzi": "服务员",
+          "pinyin": "fúwùyuán",
+          "meaningVi": "Nhân viên phục vụ"
+        },
+        {
+          "id": "p8",
+          "hanzi": "付",
+          "pinyin": "fù",
+          "meaningVi": "Trả tiền, thanh toán"
+        },
+        {
+          "id": "p9",
+          "hanzi": "告诉",
+          "pinyin": "gàosu",
+          "meaningVi": "Nói cho biết, bảo"
+        },
+        {
+          "id": "p10",
+          "hanzi": "歌",
+          "pinyin": "gē",
+          "meaningVi": "Bài hát"
+        }
+      ]
+    }
+  ],
+  "speakingSentences": [
+    {
+      "id": "l14-sp1",
+      "segments": [
+        {
+          "hanzi": "服务员",
+          "pinyin": "fúwùyuán"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "hanzi": "给",
+          "pinyin": "gěi"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "菜单",
+          "pinyin": "càidān"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn"
+        },
+        {
+          "hanzi": "菜",
+          "pinyin": "cài"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Phục vụ ơi, xin đưa tôi thực đơn, tôi muốn gọi món.",
+      "focusTipVi": "Đọc rõ 服务员 (fúwùyuán) và 菜单 (càidān)."
+    },
+    {
+      "id": "l14-sp2",
+      "segments": [
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "最",
+          "pinyin": "zuì"
+        },
+        {
+          "hanzi": "喜欢",
+          "pinyin": "xǐhuan"
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī"
+        },
+        {
+          "hanzi": "鱼香肉丝",
+          "pinyin": "yúxiāng ròusī"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé"
+        },
+        {
+          "hanzi": "麻婆豆腐",
+          "pinyin": "mápó dòufu"
+        },
+        {
+          "hanzi": "。",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Tôi thích ăn nhất thịt xào vị cá và đậu phụ Ma Bà.",
+      "focusTipVi": "Đọc trôi chảy tên hai món ăn Tứ Xuyên quen thuộc."
+    },
+    {
+      "id": "l14-sp3",
+      "segments": [
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "hanzi": "请客",
+          "pinyin": "qǐng kè"
+        },
+        {
+          "hanzi": "，",
+          "pinyin": ""
+        },
+        {
+          "hanzi": "菜",
+          "pinyin": "cài"
+        },
+        {
+          "hanzi": "好吃",
+          "pinyin": "hǎochī"
+        },
+        {
+          "hanzi": "极了",
+          "pinyin": "jí le"
+        },
+        {
+          "hanzi": "！",
+          "pinyin": ""
+        }
+      ],
+      "translationVi": "Hôm nay tôi mời, món ăn ngon vô cùng!",
+      "focusTipVi": "Bật hơi rõ âm q trong 请客 (qǐngkè)."
+    }
+  ],
+  "readingPassage": {
+    "title": "Bữa tối tại nhà hàng Trung Hoa (Hội thoại Bài 14)",
+    "type": "dialogue",
+    "lines": [
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "今天",
+            "pinyin": "jīntiān"
+          },
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "请客",
+            "pinyin": "qǐng kè"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "听说",
+            "pinyin": "tīngshuō"
+          },
+          {
+            "hanzi": "这",
+            "pinyin": "zhè"
+          },
+          {
+            "hanzi": "个",
+            "pinyin": "gè"
+          },
+          {
+            "hanzi": "饭馆",
+            "pinyin": "fànguǎn"
+          },
+          {
+            "hanzi": "的",
+            "pinyin": "de"
+          },
+          {
+            "hanzi": "菜",
+            "pinyin": "cài"
+          },
+          {
+            "hanzi": "最",
+            "pinyin": "zuì"
+          },
+          {
+            "hanzi": "好吃",
+            "pinyin": "hǎochī"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Hôm nay tôi mời! Nghe nói món ăn của quán này ngon nhất."
+      },
+      {
+        "speaker": "服务员",
+        "segments": [
+          {
+            "hanzi": "你好",
+            "pinyin": "nǐ hǎo"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "请",
+            "pinyin": "qǐng"
+          },
+          {
+            "hanzi": "看",
+            "pinyin": "kàn"
+          },
+          {
+            "hanzi": "菜单",
+            "pinyin": "càidān"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "你们",
+            "pinyin": "nǐmen"
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào"
+          },
+          {
+            "hanzi": "点",
+            "pinyin": "diǎn"
+          },
+          {
+            "hanzi": "什么",
+            "pinyin": "shénme"
+          },
+          {
+            "hanzi": "菜",
+            "pinyin": "cài"
+          },
+          {
+            "hanzi": "？",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Xin chào! Mời xem thực đơn, hai bạn muốn gọi món gì?"
+      },
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "我们",
+            "pinyin": "wǒmen"
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "个",
+            "pinyin": "gè"
+          },
+          {
+            "hanzi": "鱼香肉丝",
+            "pinyin": "yúxiāng ròusī"
+          },
+          {
+            "hanzi": "、",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "个",
+            "pinyin": "gè"
+          },
+          {
+            "hanzi": "麻婆豆腐",
+            "pinyin": "mápó dòufu"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "还",
+            "pinyin": "hái"
+          },
+          {
+            "hanzi": "要",
+            "pinyin": "yào"
+          },
+          {
+            "hanzi": "两",
+            "pinyin": "liǎng"
+          },
+          {
+            "hanzi": "碗",
+            "pinyin": "wǎn"
+          },
+          {
+            "hanzi": "酸辣汤",
+            "pinyin": "suānlàtāng"
+          },
+          {
+            "hanzi": "和",
+            "pinyin": "hé"
+          },
+          {
+            "hanzi": "一",
+            "pinyin": "yī"
+          },
+          {
+            "hanzi": "壶",
+            "pinyin": "hú"
+          },
+          {
+            "hanzi": "茶",
+            "pinyin": "chá"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Chúng tôi gọi một đĩa thịt xào vị cá, một đậu phụ Ma Bà, thêm hai bát canh chua cay và một ấm trà."
+      },
+      {
+        "speaker": "B",
+        "segments": [
+          {
+            "hanzi": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "hanzi": "觉得",
+            "pinyin": "juéde"
+          },
+          {
+            "hanzi": "麻婆豆腐",
+            "pinyin": "mápó dòufu"
+          },
+          {
+            "hanzi": "好吃",
+            "pinyin": "hǎochī"
+          },
+          {
+            "hanzi": "极了",
+            "pinyin": "jí le"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "不过",
+            "pinyin": "búguò"
+          },
+          {
+            "hanzi": "有点儿",
+            "pinyin": "yǒudiǎnr"
+          },
+          {
+            "hanzi": "辣",
+            "pinyin": "là"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "也",
+            "pinyin": "yě"
+          },
+          {
+            "hanzi": "不",
+            "pinyin": "bù"
+          },
+          {
+            "hanzi": "太",
+            "pinyin": "tài"
+          },
+          {
+            "hanzi": "咸",
+            "pinyin": "xián"
+          },
+          {
+            "hanzi": "。",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Mình thấy đậu phụ Ma Bà ngon cực kỳ, nhưng mà hơi cay, cũng không quá mặn."
+      },
+      {
+        "speaker": "A",
+        "segments": [
+          {
+            "hanzi": "服务员",
+            "pinyin": "fúwùyuán"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "请",
+            "pinyin": "qǐng"
+          },
+          {
+            "hanzi": "给",
+            "pinyin": "gěi"
+          },
+          {
+            "hanzi": "我们",
+            "pinyin": "wǒmen"
+          },
+          {
+            "hanzi": "餐巾纸",
+            "pinyin": "cānjīnzhǐ"
+          },
+          {
+            "hanzi": "，",
+            "pinyin": ""
+          },
+          {
+            "hanzi": "结账",
+            "pinyin": "jié zhàng"
+          },
+          {
+            "hanzi": "吧",
+            "pinyin": "ba"
+          },
+          {
+            "hanzi": "！",
+            "pinyin": ""
+          }
+        ],
+        "translationVi": "Phục vụ ơi, xin cho chúng tôi giấy ăn và tính tiền nhé!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l14-r1",
+        "question": "Ai là người mời bữa ăn hôm nay?",
+        "options": [
+          "Người A (今天我请客)",
+          "Người B",
+          "Nhân viên phục vụ",
+          "Cả hai chia đôi"
+        ],
+        "answer": "Người A (今天我请客)",
+        "explanation": "Câu 1: 今天我请客！"
+      },
+      {
+        "id": "l14-r2",
+        "question": "Họ gọi loại canh và đồ uống gì?",
+        "options": [
+          "2 bát canh chua cay và 1 ấm trà",
+          "2 lon bia và 1 bát cơm",
+          "1 chai nước khoáng và cà phê",
+          "2 cốc sữa bò"
+        ],
+        "answer": "2 bát canh chua cay và 1 ấm trà",
+        "explanation": "A gọi: 还要两碗酸辣汤和一壶茶。"
+      },
+      {
+        "id": "l14-r3",
+        "question": "Người B cảm nhận món đậu phụ Ma Bà thế nào?",
+        "options": [
+          "Cực kỳ ngon, hơi cay và không quá mặn",
+          "Quá mặn và đắng",
+          "Không ngon",
+          "Quá nhiều dầu"
+        ],
+        "answer": "Cực kỳ ngon, hơi cay và không quá mặn",
+        "explanation": "B nhận xét: 麻婆豆腐好吃极了，不过有点儿辣，也不太咸。"
+      }
+    ]
+  }
+}
