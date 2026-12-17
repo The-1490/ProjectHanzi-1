@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "maxQuestionsPerLesson": 20,
   "repositories": {
-    "github": "https://github.com/The-1490/ProjectHanzi.git",
+    "github": "https://github.com/The-1490/ProjectHanzi-1",
     "googleDrive": "https://drive.google.com/drive/folders/1U6mjIIbo9-iaJBEr8NTAQp00YjO0lhzI?usp=drive_link"
   },
   "vocabularyFile": "vocabulary.json",

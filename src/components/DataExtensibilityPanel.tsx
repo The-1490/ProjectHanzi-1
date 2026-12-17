@@ -165,7 +165,7 @@ export function DataExtensibilityPanel({
           </div>
           <div className="mt-5 pt-4 border-t border-[#F5F5F4] flex items-center justify-between gap-3">
             <span className="font-mono text-xs text-[#78716C] truncate">
-              The-1490/ProjectHanzi
+              The-1490/ProjectHanzi-1
             </span>
             <a
               href={manifest.repositories.github}
@@ -222,7 +222,7 @@ export function DataExtensibilityPanel({
               type="text"
               value={urlInput}
               onChange={(e) => setUrlInput(e.target.value)}
-              placeholder="https://raw.githubusercontent.com/The-1490/ProjectHanzi/main/public/data"
+              placeholder="https://raw.githubusercontent.com/The-1490/ProjectHanzi-1/main/public/data"
               aria-label="Đường dẫn thư mục dữ liệu JSON"
               className="w-full px-3.5 py-2 text-xs font-mono bg-[#FAFAF9] border border-[#D6D3D1] rounded-lg text-[#1C1917] focus:outline-none focus:border-[#B91C1C]"
             />
