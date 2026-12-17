@@ -1,0 +1,290 @@
+{
+  "lessonNumber": 4,
+  "id": "lesson-04",
+  "title": "Bài 4: Số đếm, Lượng từ & Tiền tệ",
+  "subtitle": "Số từ 1–100, lượng từ 个/本/杯/瓶, hỏi giá tiền và đổi tiền",
+  "grammarHighlights": [
+    {
+      "pattern": "Phân biệt 两 (liǎng) và 二 (èr)",
+      "explanation": "Dùng 两 trước lượng từ khi đếm số lượng 2 (两本书、两个包子、两杯茶); dùng 二 khi đọc số thứ tự hoặc số ghép (十二、二十)."
+    },
+    {
+      "pattern": "Số từ + Lượng từ + Danh từ",
+      "explanation": "Lượng từ phổ biến: 本 (sách, từ điển), 杯 (cốc cà phê/trà), 瓶 (chai nước/bia), 个 (bánh bao, bánh mì, cặp sách)."
+    },
+    {
+      "pattern": "Hỏi giá tiền: 多少钱？ & Đơn vị 块 (元) / 毛 (角) / 分",
+      "explanation": "Trong khẩu ngữ dùng 块 (tệ) và 毛 (hào); văn viết dùng 元 và 角. Ví dụ: 六块五毛 (6,5 tệ)."
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "l4-q1",
+      "direction": "hanzi-to-meaning",
+      "prompt": "多少",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": ["Bao nhiêu", "Cái gì", "Đổi tiền", "Muốn, cần"],
+      "answer": "Bao nhiêu",
+      "meaningVi": "Bao nhiêu",
+      "hanzi": "多少",
+      "pinyin": "duōshao"
+    },
+    {
+      "id": "l4-q2",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "美元",
+      "promptSub": "Chọn phiên âm Pinyin đúng",
+      "options": ["měiyuán", "duōshao", "kuài", "liǎng"],
+      "answer": "měiyuán",
+      "meaningVi": "Đô la Mỹ (USD)",
+      "hanzi": "美元",
+      "pinyin": "měiyuán"
+    },
+    {
+      "id": "l4-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Đổi (tiền, đồ vật)",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": ["换", "要", "买", "钱"],
+      "answer": "换",
+      "meaningVi": "Đổi (tiền, đồ vật)",
+      "hanzi": "换",
+      "pinyin": "huàn"
+    },
+    {
+      "id": "l4-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "píng",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": ["瓶", "杯", "本", "个"],
+      "answer": "瓶",
+      "meaningVi": "Chai, bình, lọ",
+      "hanzi": "瓶",
+      "pinyin": "píng"
+    },
+    {
+      "id": "l4-q5",
+      "direction": "hanzi-to-meaning",
+      "prompt": "本",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": ["Quyển, cuốn (lượng từ sách, vở)", "Cốc, ly, tách", "Chai, lọ", "Đồng, tệ"],
+      "answer": "Quyển, cuốn (lượng từ sách, vở)",
+      "meaningVi": "Quyển, cuốn (lượng từ cho sách, vở)",
+      "hanzi": "本",
+      "pinyin": "běn"
+    },
+    {
+      "id": "l4-q6",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "百",
+      "promptSub": "Chọn phiên âm Pinyin đúng",
+      "options": ["bǎi", "bā", "bēi", "běn"],
+      "answer": "bǎi",
+      "meaningVi": "Trăm (100)",
+      "hanzi": "百",
+      "pinyin": "bǎi"
+    },
+    {
+      "id": "l4-q7",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Hai (dùng trước lượng từ)",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": ["两", "二", "七", "九"],
+      "answer": "两",
+      "meaningVi": "Hai (dùng trước lượng từ)",
+      "hanzi": "两",
+      "pinyin": "liǎng"
+    },
+    {
+      "id": "l4-q8",
+      "direction": "hanzi-to-meaning",
+      "prompt": "钱",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": ["Tiền", "Trăm", "Muốn", "Xu"],
+      "answer": "Tiền",
+      "meaningVi": "Tiền",
+      "hanzi": "钱",
+      "pinyin": "qián"
+    }
+  ],
+  "sentenceQuestions": [
+    {
+      "id": "l4-s1",
+      "contextVi": "Hỏi giá tiền: Từ điển bao nhiêu tiền? — Năm mươi tệ",
+      "segments": [
+        { "hanzi": "词典", "pinyin": "cídiǎn" },
+        { "hanzi": "多少", "pinyin": "duōshao", "isBlank": true },
+        { "hanzi": "钱", "pinyin": "qián" },
+        { "hanzi": "？", "pinyin": "" },
+        { "hanzi": "——", "pinyin": "" },
+        { "hanzi": "五", "pinyin": "wǔ" },
+        { "hanzi": "十", "pinyin": "shí" },
+        { "hanzi": "块", "pinyin": "kuài" },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "多少", "pinyin": "duōshao" },
+        { "hanzi": "什么", "pinyin": "shénme" },
+        { "hanzi": "吗", "pinyin": "ma" },
+        { "hanzi": "呢", "pinyin": "ne" }
+      ],
+      "answerHanzi": "多少",
+      "answerPinyin": "duōshao",
+      "acceptedInputs": ["多少", "duōshao", "duoshao"],
+      "translationVi": "Từ điển bao nhiêu tiền? — Năm mươi tệ.",
+      "noteVi": "多少钱？ (duōshao qián?) là mẫu câu chuẩn để hỏi giá."
+    },
+    {
+      "id": "l4-s2",
+      "contextVi": "Tôi muốn mua hai quyển từ điển (lưu ý dùng trước lượng từ 本)",
+      "segments": [
+        { "hanzi": "我", "pinyin": "wǒ" },
+        { "hanzi": "要", "pinyin": "yào" },
+        { "hanzi": "买", "pinyin": "mǎi" },
+        { "hanzi": "两", "pinyin": "liǎng", "isBlank": true },
+        { "hanzi": "本", "pinyin": "běn" },
+        { "hanzi": "词典", "pinyin": "cídiǎn" },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "两", "pinyin": "liǎng" },
+        { "hanzi": "二", "pinyin": "èr" },
+        { "hanzi": "十", "pinyin": "shí" },
+        { "hanzi": "百", "pinyin": "bǎi" }
+      ],
+      "answerHanzi": "两",
+      "answerPinyin": "liǎng",
+      "acceptedInputs": ["两", "liǎng", "liang"],
+      "translationVi": "Tôi muốn mua hai quyển từ điển.",
+      "noteVi": "Trước lượng từ 本 bắt buộc dùng 两 (liǎng), không dùng 二."
+    },
+    {
+      "id": "l4-s3",
+      "contextVi": "Tôi muốn ba cốc cà phê, một chai nước khoáng",
+      "segments": [
+        { "hanzi": "我", "pinyin": "wǒ" },
+        { "hanzi": "要", "pinyin": "yào" },
+        { "hanzi": "三", "pinyin": "sān" },
+        { "hanzi": "杯", "pinyin": "bēi", "isBlank": true },
+        { "hanzi": "咖啡", "pinyin": "kāfēi" },
+        { "hanzi": "，", "pinyin": "" },
+        { "hanzi": "一", "pinyin": "yī" },
+        { "hanzi": "瓶", "pinyin": "píng" },
+        { "hanzi": "矿泉水", "pinyin": "kuàngquánshuǐ" },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "杯", "pinyin": "bēi" },
+        { "hanzi": "本", "pinyin": "běn" },
+        { "hanzi": "块", "pinyin": "kuài" },
+        { "hanzi": "毛", "pinyin": "máo" }
+      ],
+      "answerHanzi": "杯",
+      "answerPinyin": "bēi",
+      "acceptedInputs": ["杯", "bēi", "bei"],
+      "translationVi": "Tôi muốn ba cốc cà phê, một chai nước khoáng.",
+      "noteVi": "Lượng từ cho cà phê pha sẵn là 杯 (cốc, ly)."
+    },
+    {
+      "id": "l4-s4",
+      "contextVi": "Anh trai muốn mua bốn cái bánh bao và hai cái bánh mì",
+      "segments": [
+        { "hanzi": "哥哥", "pinyin": "gēge" },
+        { "hanzi": "要", "pinyin": "yào" },
+        { "hanzi": "买", "pinyin": "mǎi" },
+        { "hanzi": "四", "pinyin": "sì" },
+        { "hanzi": "个", "pinyin": "gè", "isBlank": true },
+        { "hanzi": "包子", "pinyin": "bāozi" },
+        { "hanzi": "、", "pinyin": "" },
+        { "hanzi": "两", "pinyin": "liǎng" },
+        { "hanzi": "个", "pinyin": "gè" },
+        { "hanzi": "面包", "pinyin": "miànbāo" },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "个", "pinyin": "gè" },
+        { "hanzi": "本", "pinyin": "běn" },
+        { "hanzi": "瓶", "pinyin": "píng" },
+        { "hanzi": "分", "pinyin": "fēn" }
+      ],
+      "answerHanzi": "个",
+      "answerPinyin": "gè",
+      "acceptedInputs": ["个", "gè", "ge"],
+      "translationVi": "Anh trai muốn mua bốn cái bánh bao, hai cái bánh mì.",
+      "noteVi": "个 (gè) là lượng từ thông dụng dùng cho bánh bao (包子) và bánh mì (面包)."
+    },
+    {
+      "id": "l4-s5",
+      "contextVi": "Thầy/cô giáo muốn đổi một trăm đô la Mỹ",
+      "segments": [
+        { "hanzi": "老师", "pinyin": "lǎoshī" },
+        { "hanzi": "要", "pinyin": "yào" },
+        { "hanzi": "换", "pinyin": "huàn", "isBlank": true },
+        { "hanzi": "一", "pinyin": "yī" },
+        { "hanzi": "百", "pinyin": "bǎi" },
+        { "hanzi": "美元", "pinyin": "měiyuán" },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "换", "pinyin": "huàn" },
+        { "hanzi": "吃", "pinyin": "chī" },
+        { "hanzi": "喝", "pinyin": "hē" },
+        { "hanzi": "读", "pinyin": "dú" }
+      ],
+      "answerHanzi": "换",
+      "answerPinyin": "huàn",
+      "acceptedInputs": ["换", "huàn", "huan"],
+      "translationVi": "Thầy/cô giáo muốn đổi một trăm đô la Mỹ.",
+      "noteVi": "换 (huàn) kết hợp với 美元 (đô la Mỹ) mang nghĩa đổi ngoại tệ."
+    },
+    {
+      "id": "l4-s6",
+      "contextVi": "Một chai bia giá sáu tệ năm hào",
+      "segments": [
+        { "hanzi": "一", "pinyin": "yī" },
+        { "hanzi": "瓶", "pinyin": "píng" },
+        { "hanzi": "啤酒", "pinyin": "píjiǔ" },
+        { "hanzi": "六", "pinyin": "liù" },
+        { "hanzi": "块", "pinyin": "kuài" },
+        { "hanzi": "五", "pinyin": "wǔ" },
+        { "hanzi": "毛", "pinyin": "máo", "isBlank": true },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "毛", "pinyin": "máo" },
+        { "hanzi": "本", "pinyin": "běn" },
+        { "hanzi": "杯", "pinyin": "bēi" },
+        { "hanzi": "个", "pinyin": "gè" }
+      ],
+      "answerHanzi": "毛",
+      "answerPinyin": "máo",
+      "acceptedInputs": ["毛", "máo", "mao"],
+      "translationVi": "Một chai bia giá sáu tệ năm hào.",
+      "noteVi": "Trong khẩu ngữ, đơn vị liền sau 块 (tệ) là 毛 (hào)."
+    }
+  ],
+  "matchingSets": [
+    {
+      "id": "l4-m1",
+      "title": "Lượt 1: Lượng từ & Tiền tệ",
+      "pairs": [
+        { "id": "p1", "hanzi": "杯", "pinyin": "bēi", "meaningVi": "Cốc, ly" },
+        { "id": "p2", "hanzi": "瓶", "pinyin": "píng", "meaningVi": "Chai, lọ" },
+        { "id": "p3", "hanzi": "本", "pinyin": "běn", "meaningVi": "Quyển, cuốn" },
+        { "id": "p4", "hanzi": "美元", "pinyin": "měiyuán", "meaningVi": "Đô la Mỹ" },
+        { "id": "p5", "hanzi": "换", "pinyin": "huàn", "meaningVi": "Đổi (tiền)" }
+      ]
+    },
+    {
+      "id": "l4-m2",
+      "title": "Lượt 2: Số đếm cơ bản",
+      "pairs": [
+        { "id": "p6", "hanzi": "四", "pinyin": "sì", "meaningVi": "Số bốn (4)" },
+        { "id": "p7", "hanzi": "六", "pinyin": "liù", "meaningVi": "Số sáu (6)" },
+        { "id": "p8", "hanzi": "七", "pinyin": "qī", "meaningVi": "Số bảy (7)" },
+        { "id": "p9", "hanzi": "九", "pinyin": "jiǔ", "meaningVi": "Số chín (9)" },
+        { "id": "p10", "hanzi": "百", "pinyin": "bǎi", "meaningVi": "Trăm (100)" }
+      ]
+    }
+  ]
+}

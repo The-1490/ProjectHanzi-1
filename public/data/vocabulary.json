@@ -1,0 +1,5619 @@
+[
+  {
+    "id": "w001",
+    "group": "A",
+    "hanzi": "啊",
+    "pinyin": "a",
+    "posRaw": "助",
+    "posVi": "Trợ từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w002",
+    "group": "A",
+    "hanzi": "爱人",
+    "pinyin": "àiren",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Vợ / chồng (người bạn đời)"
+  },
+  {
+    "id": "w003",
+    "group": "B",
+    "hanzi": "八",
+    "pinyin": "bā",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Số tám (8)"
+  },
+  {
+    "id": "w004",
+    "group": "B",
+    "hanzi": "爸爸",
+    "pinyin": "bàba",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Bố, ba"
+  },
+  {
+    "id": "w005",
+    "group": "B",
+    "hanzi": "吧",
+    "pinyin": "ba",
+    "posRaw": "助",
+    "posVi": "Trợ từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w006",
+    "group": "B",
+    "hanzi": "白",
+    "pinyin": "bái",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w007",
+    "group": "B",
+    "hanzi": "百",
+    "pinyin": "bǎi",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Trăm (100)"
+  },
+  {
+    "id": "w008",
+    "group": "B",
+    "hanzi": "班",
+    "pinyin": "bān",
+    "posRaw": "名/量",
+    "posVi": "Danh từ / Lượng từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Lớp học"
+  },
+  {
+    "id": "w009",
+    "group": "B",
+    "hanzi": "办公楼",
+    "pinyin": "bàngōnglóu",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w010",
+    "group": "B",
+    "hanzi": "办公室",
+    "pinyin": "bàngōngshì",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Văn phòng"
+  },
+  {
+    "id": "w011",
+    "group": "B",
+    "hanzi": "半",
+    "pinyin": "bàn",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w012",
+    "group": "B",
+    "hanzi": "包子",
+    "pinyin": "bāozi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Bánh bao"
+  },
+  {
+    "id": "w013",
+    "group": "B",
+    "hanzi": "杯",
+    "pinyin": "bēi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Cốc, ly, tách"
+  },
+  {
+    "id": "w014",
+    "group": "B",
+    "hanzi": "北边",
+    "pinyin": "běibian",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w015",
+    "group": "B",
+    "hanzi": "本",
+    "pinyin": "běn",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Quyển, cuốn (lượng từ cho sách, vở)"
+  },
+  {
+    "id": "w016",
+    "group": "B",
+    "hanzi": "本子",
+    "pinyin": "běnzi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Quyển vở, sổ tay"
+  },
+  {
+    "id": "w017",
+    "group": "B",
+    "hanzi": "比较",
+    "pinyin": "bǐjiào",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w018",
+    "group": "B",
+    "hanzi": "笔",
+    "pinyin": "bǐ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Bút"
+  },
+  {
+    "id": "w019",
+    "group": "B",
+    "hanzi": "别的",
+    "pinyin": "bié de",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w020",
+    "group": "B",
+    "hanzi": "不错",
+    "pinyin": "búcuò",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w021",
+    "group": "B",
+    "hanzi": "不过",
+    "pinyin": "búguò",
+    "posRaw": "连",
+    "posVi": "Liên từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w022",
+    "group": "B",
+    "hanzi": "不客气",
+    "pinyin": "bú kèqi",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Đừng khách sáo, không có gì"
+  },
+  {
+    "id": "w023",
+    "group": "B",
+    "hanzi": "不",
+    "pinyin": "bù",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Không (phó từ phủ định)"
+  },
+  {
+    "id": "w024",
+    "group": "C",
+    "hanzi": "菜",
+    "pinyin": "cài",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w025",
+    "group": "C",
+    "hanzi": "菜单",
+    "pinyin": "càidān",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w026",
+    "group": "C",
+    "hanzi": "餐巾纸",
+    "pinyin": "cānjīnzhǐ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w027",
+    "group": "C",
+    "hanzi": "茶",
+    "pinyin": "chá",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Trà"
+  },
+  {
+    "id": "w028",
+    "group": "C",
+    "hanzi": "差",
+    "pinyin": "chà",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w029",
+    "group": "C",
+    "hanzi": "长",
+    "pinyin": "cháng",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w030",
+    "group": "C",
+    "hanzi": "尝",
+    "pinyin": "cháng",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w031",
+    "group": "C",
+    "hanzi": "常常",
+    "pinyin": "chángcháng",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w032",
+    "group": "C",
+    "hanzi": "唱",
+    "pinyin": "chàng",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w033",
+    "group": "C",
+    "hanzi": "超市",
+    "pinyin": "chāoshì",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w034",
+    "group": "C",
+    "hanzi": "车",
+    "pinyin": "chē",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w035",
+    "group": "C",
+    "hanzi": "衬衣",
+    "pinyin": "chènyī",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w036",
+    "group": "C",
+    "hanzi": "成绩",
+    "pinyin": "chéngjì",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w037",
+    "group": "C",
+    "hanzi": "吃",
+    "pinyin": "chī",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Ăn"
+  },
+  {
+    "id": "w038",
+    "group": "C",
+    "hanzi": "抽屉",
+    "pinyin": "chōuti",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w039",
+    "group": "C",
+    "hanzi": "出发",
+    "pinyin": "chūfā",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w040",
+    "group": "C",
+    "hanzi": "出租车",
+    "pinyin": "chūzūchē",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w041",
+    "group": "C",
+    "hanzi": "床",
+    "pinyin": "chuáng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w042",
+    "group": "C",
+    "hanzi": "词典",
+    "pinyin": "cídiǎn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Từ điển"
+  },
+  {
+    "id": "w043",
+    "group": "C",
+    "hanzi": "聪明",
+    "pinyin": "cōngming",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Thông minh"
+  },
+  {
+    "id": "w044",
+    "group": "C",
+    "hanzi": "从……到……",
+    "pinyin": "cóng……dào……",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w045",
+    "group": "D",
+    "hanzi": "大",
+    "pinyin": "dà",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "To, lớn"
+  },
+  {
+    "id": "w046",
+    "group": "D",
+    "hanzi": "大后天",
+    "pinyin": "dàhòutiān",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w047",
+    "group": "D",
+    "hanzi": "大前天",
+    "pinyin": "dàqiántiān",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w048",
+    "group": "D",
+    "hanzi": "带",
+    "pinyin": "dài",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w049",
+    "group": "D",
+    "hanzi": "当然",
+    "pinyin": "dāngrán",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w050",
+    "group": "D",
+    "hanzi": "到",
+    "pinyin": "dào",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w051",
+    "group": "D",
+    "hanzi": "的",
+    "pinyin": "de",
+    "posRaw": "助",
+    "posVi": "Trợ từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Của (trợ từ kết cấu)"
+  },
+  {
+    "id": "w052",
+    "group": "D",
+    "hanzi": "等",
+    "pinyin": "děng",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w053",
+    "group": "D",
+    "hanzi": "地铁",
+    "pinyin": "dìtiě",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w054",
+    "group": "D",
+    "hanzi": "弟弟",
+    "pinyin": "dìdi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Em trai"
+  },
+  {
+    "id": "w055",
+    "group": "D",
+    "hanzi": "点",
+    "pinyin": "diǎn",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w056",
+    "group": "D",
+    "hanzi": "点",
+    "pinyin": "diǎn",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w057",
+    "group": "D",
+    "hanzi": "电话",
+    "pinyin": "diànhuà",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w058",
+    "group": "D",
+    "hanzi": "电脑",
+    "pinyin": "diànnǎo",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w059",
+    "group": "D",
+    "hanzi": "电视",
+    "pinyin": "diànshì",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w060",
+    "group": "D",
+    "hanzi": "电影",
+    "pinyin": "diànyǐng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w061",
+    "group": "D",
+    "hanzi": "电影院",
+    "pinyin": "diànyǐngyuàn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w062",
+    "group": "D",
+    "hanzi": "东边",
+    "pinyin": "dōngbian",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w063",
+    "group": "D",
+    "hanzi": "东西",
+    "pinyin": "dōngxi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w064",
+    "group": "D",
+    "hanzi": "都",
+    "pinyin": "dōu",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Đều (phó từ)"
+  },
+  {
+    "id": "w065",
+    "group": "D",
+    "hanzi": "独生女",
+    "pinyin": "dúshēngnǚ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w066",
+    "group": "D",
+    "hanzi": "读",
+    "pinyin": "dú",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Đọc"
+  },
+  {
+    "id": "w067",
+    "group": "D",
+    "hanzi": "短",
+    "pinyin": "duǎn",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w068",
+    "group": "D",
+    "hanzi": "对不起",
+    "pinyin": "duìbuqǐ",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Xin lỗi"
+  },
+  {
+    "id": "w069",
+    "group": "D",
+    "hanzi": "对面",
+    "pinyin": "duìmiàn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w070",
+    "group": "D",
+    "hanzi": "多",
+    "pinyin": "duō",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w071",
+    "group": "D",
+    "hanzi": "多",
+    "pinyin": "duō",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w072",
+    "group": "D",
+    "hanzi": "多少",
+    "pinyin": "duōshao",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Bao nhiêu"
+  },
+  {
+    "id": "w073",
+    "group": "E",
+    "hanzi": "饿",
+    "pinyin": "è",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Đói"
+  },
+  {
+    "id": "w074",
+    "group": "E",
+    "hanzi": "儿子",
+    "pinyin": "érzi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w075",
+    "group": "E",
+    "hanzi": "二",
+    "pinyin": "èr",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Số hai (2)"
+  },
+  {
+    "id": "w076",
+    "group": "F",
+    "hanzi": "饭馆",
+    "pinyin": "fànguǎn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w077",
+    "group": "F",
+    "hanzi": "房间",
+    "pinyin": "fángjiān",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w078",
+    "group": "F",
+    "hanzi": "飞机",
+    "pinyin": "fēijī",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w079",
+    "group": "F",
+    "hanzi": "非常",
+    "pinyin": "fēicháng",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w080",
+    "group": "F",
+    "hanzi": "分",
+    "pinyin": "fēn",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 4,
+    "lessons": [
+      4,
+      10
+    ],
+    "meaningVi": "Xu (đơn vị tiền tệ) / Phút"
+  },
+  {
+    "id": "w081",
+    "group": "F",
+    "hanzi": "服务员",
+    "pinyin": "fúwùyuán",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w082",
+    "group": "F",
+    "hanzi": "父母",
+    "pinyin": "fùmǔ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w083",
+    "group": "F",
+    "hanzi": "父亲",
+    "pinyin": "fùqin",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w084",
+    "group": "F",
+    "hanzi": "付",
+    "pinyin": "fù",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w085",
+    "group": "F",
+    "hanzi": "附近",
+    "pinyin": "fùjìn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w086",
+    "group": "G",
+    "hanzi": "高",
+    "pinyin": "gāo",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w087",
+    "group": "G",
+    "hanzi": "高兴",
+    "pinyin": "gāoxìng",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Vui vẻ, phấn khởi"
+  },
+  {
+    "id": "w088",
+    "group": "G",
+    "hanzi": "告诉",
+    "pinyin": "gàosu",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w089",
+    "group": "G",
+    "hanzi": "哥哥",
+    "pinyin": "gēge",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Anh trai"
+  },
+  {
+    "id": "w090",
+    "group": "G",
+    "hanzi": "歌",
+    "pinyin": "gē",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w091",
+    "group": "G",
+    "hanzi": "个",
+    "pinyin": "gè",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Cái, chiếc, người (lượng từ chung)"
+  },
+  {
+    "id": "w092",
+    "group": "G",
+    "hanzi": "个子",
+    "pinyin": "gèzi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w093",
+    "group": "G",
+    "hanzi": "给",
+    "pinyin": "gěi",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w094",
+    "group": "G",
+    "hanzi": "给",
+    "pinyin": "gěi",
+    "posRaw": "介",
+    "posVi": "Giới từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w095",
+    "group": "G",
+    "hanzi": "跟",
+    "pinyin": "gēn",
+    "posRaw": "介/连",
+    "posVi": "Giới từ / Liên từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w096",
+    "group": "G",
+    "hanzi": "工作",
+    "pinyin": "gōngzuò",
+    "posRaw": "动/名",
+    "posVi": "Động từ / Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w097",
+    "group": "G",
+    "hanzi": "公共汽车",
+    "pinyin": "gōnggòng qìchē",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w098",
+    "group": "G",
+    "hanzi": "公里",
+    "pinyin": "gōnglǐ",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w099",
+    "group": "G",
+    "hanzi": "公司",
+    "pinyin": "gōngsī",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w100",
+    "group": "G",
+    "hanzi": "拐",
+    "pinyin": "guǎi",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w101",
+    "group": "G",
+    "hanzi": "贵",
+    "pinyin": "guì",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w102",
+    "group": "G",
+    "hanzi": "贵姓",
+    "pinyin": "guìxìng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w103",
+    "group": "G",
+    "hanzi": "国",
+    "pinyin": "guó",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w104",
+    "group": "G",
+    "hanzi": "过",
+    "pinyin": "guò",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w105",
+    "group": "H",
+    "hanzi": "还",
+    "pinyin": "hái",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w106",
+    "group": "H",
+    "hanzi": "还是",
+    "pinyin": "háishi",
+    "posRaw": "连",
+    "posVi": "Liên từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w107",
+    "group": "H",
+    "hanzi": "还是",
+    "pinyin": "háishi",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w108",
+    "group": "H",
+    "hanzi": "孩子",
+    "pinyin": "háizi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w109",
+    "group": "H",
+    "hanzi": "汉语",
+    "pinyin": "Hànyǔ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Tiếng Hán"
+  },
+  {
+    "id": "w110",
+    "group": "H",
+    "hanzi": "汉字",
+    "pinyin": "Hànzì",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w111",
+    "group": "H",
+    "hanzi": "好",
+    "pinyin": "hǎo",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Tốt, khỏe, hay"
+  },
+  {
+    "id": "w112",
+    "group": "H",
+    "hanzi": "好吃",
+    "pinyin": "hǎochī",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w113",
+    "group": "H",
+    "hanzi": "好看",
+    "pinyin": "hǎokàn",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w114",
+    "group": "H",
+    "hanzi": "号",
+    "pinyin": "hào",
+    "posRaw": "名/量",
+    "posVi": "Danh từ / Lượng từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Số (số phòng, số tòa nhà)"
+  },
+  {
+    "id": "w115",
+    "group": "H",
+    "hanzi": "号",
+    "pinyin": "hào",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w116",
+    "group": "H",
+    "hanzi": "号（日）",
+    "pinyin": "hào (rì)",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w117",
+    "group": "H",
+    "hanzi": "号码",
+    "pinyin": "hàomǎ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w118",
+    "group": "H",
+    "hanzi": "喝",
+    "pinyin": "hē",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Uống"
+  },
+  {
+    "id": "w119",
+    "group": "H",
+    "hanzi": "合适",
+    "pinyin": "héshì",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w120",
+    "group": "H",
+    "hanzi": "和",
+    "pinyin": "hé",
+    "posRaw": "连/介",
+    "posVi": "Liên từ / Giới từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Và, cùng với"
+  },
+  {
+    "id": "w121",
+    "group": "H",
+    "hanzi": "很",
+    "pinyin": "hěn",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Rất"
+  },
+  {
+    "id": "w122",
+    "group": "H",
+    "hanzi": "红",
+    "pinyin": "hóng",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w123",
+    "group": "H",
+    "hanzi": "后边",
+    "pinyin": "hòubian",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w124",
+    "group": "H",
+    "hanzi": "后天",
+    "pinyin": "hòutiān",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w125",
+    "group": "H",
+    "hanzi": "厚",
+    "pinyin": "hòu",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Dày"
+  },
+  {
+    "id": "w126",
+    "group": "H",
+    "hanzi": "壶",
+    "pinyin": "hú",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w127",
+    "group": "H",
+    "hanzi": "花",
+    "pinyin": "huā",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w128",
+    "group": "H",
+    "hanzi": "换",
+    "pinyin": "huàn",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Đổi (tiền, đồ vật)"
+  },
+  {
+    "id": "w129",
+    "group": "H",
+    "hanzi": "火车",
+    "pinyin": "huǒchē",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w130",
+    "group": "H",
+    "hanzi": "或者",
+    "pinyin": "huòzhě",
+    "posRaw": "连",
+    "posVi": "Liên từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w131",
+    "group": "J",
+    "hanzi": "极了",
+    "pinyin": "jí le",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Vô cùng, cực kỳ"
+  },
+  {
+    "id": "w132",
+    "group": "J",
+    "hanzi": "几",
+    "pinyin": "jǐ",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w133",
+    "group": "J",
+    "hanzi": "记者",
+    "pinyin": "jìzhě",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w134",
+    "group": "J",
+    "hanzi": "技术",
+    "pinyin": "jìshù",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w135",
+    "group": "J",
+    "hanzi": "家",
+    "pinyin": "jiā",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w136",
+    "group": "J",
+    "hanzi": "价钱",
+    "pinyin": "jiàqian",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w137",
+    "group": "J",
+    "hanzi": "见面",
+    "pinyin": "jiàn miàn",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w138",
+    "group": "J",
+    "hanzi": "件",
+    "pinyin": "jiàn",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w139",
+    "group": "J",
+    "hanzi": "教",
+    "pinyin": "jiāo",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w140",
+    "group": "J",
+    "hanzi": "饺子",
+    "pinyin": "jiǎozi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Bánh chẻo (sủi cảo)"
+  },
+  {
+    "id": "w141",
+    "group": "J",
+    "hanzi": "叫",
+    "pinyin": "jiào",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w142",
+    "group": "J",
+    "hanzi": "教室",
+    "pinyin": "jiàoshì",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Phòng học"
+  },
+  {
+    "id": "w143",
+    "group": "J",
+    "hanzi": "教学楼",
+    "pinyin": "jiàoxuélóu",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w144",
+    "group": "J",
+    "hanzi": "结账",
+    "pinyin": "jié zhàng",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w145",
+    "group": "J",
+    "hanzi": "姐姐",
+    "pinyin": "jiějie",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Chị gái"
+  },
+  {
+    "id": "w146",
+    "group": "J",
+    "hanzi": "姐妹",
+    "pinyin": "jiěmèi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w147",
+    "group": "J",
+    "hanzi": "介绍",
+    "pinyin": "jièshào",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Giới thiệu"
+  },
+  {
+    "id": "w148",
+    "group": "J",
+    "hanzi": "斤",
+    "pinyin": "jīn",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w149",
+    "group": "J",
+    "hanzi": "今年",
+    "pinyin": "jīnnián",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w150",
+    "group": "J",
+    "hanzi": "今天",
+    "pinyin": "jīntiān",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w151",
+    "group": "J",
+    "hanzi": "进",
+    "pinyin": "jìn",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Vào, tiến vào"
+  },
+  {
+    "id": "w152",
+    "group": "J",
+    "hanzi": "近",
+    "pinyin": "jìn",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w153",
+    "group": "J",
+    "hanzi": "经理",
+    "pinyin": "jīnglǐ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w154",
+    "group": "J",
+    "hanzi": "九",
+    "pinyin": "jiǔ",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Số chín (9)"
+  },
+  {
+    "id": "w155",
+    "group": "J",
+    "hanzi": "就",
+    "pinyin": "jiù",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Chính là, ngay (phó từ nhấn mạnh)"
+  },
+  {
+    "id": "w156",
+    "group": "J",
+    "hanzi": "就是",
+    "pinyin": "jiùshi",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w157",
+    "group": "J",
+    "hanzi": "橘子",
+    "pinyin": "júzi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w158",
+    "group": "J",
+    "hanzi": "觉得",
+    "pinyin": "juéde",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w159",
+    "group": "K",
+    "hanzi": "咖啡",
+    "pinyin": "kāfēi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Cà phê"
+  },
+  {
+    "id": "w160",
+    "group": "K",
+    "hanzi": "看",
+    "pinyin": "kàn",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Nhìn, xem, đọc"
+  },
+  {
+    "id": "w161",
+    "group": "K",
+    "hanzi": "可爱",
+    "pinyin": "kě'ài",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Đáng yêu"
+  },
+  {
+    "id": "w162",
+    "group": "K",
+    "hanzi": "可是",
+    "pinyin": "kěshì",
+    "posRaw": "连",
+    "posVi": "Liên từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w163",
+    "group": "K",
+    "hanzi": "可以",
+    "pinyin": "kěyǐ",
+    "posRaw": "助动",
+    "posVi": "Động từ năng nguyện",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w164",
+    "group": "K",
+    "hanzi": "渴",
+    "pinyin": "kě",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Khát"
+  },
+  {
+    "id": "w165",
+    "group": "K",
+    "hanzi": "刻",
+    "pinyin": "kè",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w166",
+    "group": "K",
+    "hanzi": "客气",
+    "pinyin": "kèqi",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Khách sáo, lịch sự"
+  },
+  {
+    "id": "w167",
+    "group": "K",
+    "hanzi": "空调",
+    "pinyin": "kōngtiáo",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w168",
+    "group": "K",
+    "hanzi": "口",
+    "pinyin": "kǒu",
+    "posRaw": "量/名",
+    "posVi": "Lượng từ / Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w169",
+    "group": "K",
+    "hanzi": "苦",
+    "pinyin": "kǔ",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w170",
+    "group": "K",
+    "hanzi": "裤子",
+    "pinyin": "kùzi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w171",
+    "group": "K",
+    "hanzi": "块",
+    "pinyin": "kuài",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w172",
+    "group": "K",
+    "hanzi": "块（元）",
+    "pinyin": "kuài (yuán)",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Đồng, tệ (đơn vị tiền tệ)"
+  },
+  {
+    "id": "w173",
+    "group": "K",
+    "hanzi": "快",
+    "pinyin": "kuài",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w174",
+    "group": "K",
+    "hanzi": "宽",
+    "pinyin": "kuān",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w175",
+    "group": "K",
+    "hanzi": "矿泉水",
+    "pinyin": "kuàngquánshuǐ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Nước khoáng"
+  },
+  {
+    "id": "w176",
+    "group": "L",
+    "hanzi": "辣",
+    "pinyin": "là",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w177",
+    "group": "L",
+    "hanzi": "来",
+    "pinyin": "lái",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Đến, tới"
+  },
+  {
+    "id": "w178",
+    "group": "L",
+    "hanzi": "蓝",
+    "pinyin": "lán",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w179",
+    "group": "L",
+    "hanzi": "老",
+    "pinyin": "lǎo",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w180",
+    "group": "L",
+    "hanzi": "老师",
+    "pinyin": "lǎoshī",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Thầy giáo, cô giáo"
+  },
+  {
+    "id": "w181",
+    "group": "L",
+    "hanzi": "了",
+    "pinyin": "le",
+    "posRaw": "助",
+    "posVi": "Trợ từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w182",
+    "group": "L",
+    "hanzi": "累",
+    "pinyin": "lèi",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Mệt"
+  },
+  {
+    "id": "w183",
+    "group": "L",
+    "hanzi": "离",
+    "pinyin": "lí",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w184",
+    "group": "L",
+    "hanzi": "礼物",
+    "pinyin": "lǐwù",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w185",
+    "group": "L",
+    "hanzi": "里边",
+    "pinyin": "lǐbian",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w186",
+    "group": "L",
+    "hanzi": "里",
+    "pinyin": "li",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w187",
+    "group": "L",
+    "hanzi": "凉",
+    "pinyin": "liáng",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w188",
+    "group": "L",
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Hai (dùng trước lượng từ)"
+  },
+  {
+    "id": "w189",
+    "group": "L",
+    "hanzi": "辆",
+    "pinyin": "liàng",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w190",
+    "group": "L",
+    "hanzi": "零（〇）",
+    "pinyin": "líng",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w191",
+    "group": "L",
+    "hanzi": "零钱",
+    "pinyin": "língqián",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w192",
+    "group": "L",
+    "hanzi": "留学生",
+    "pinyin": "liúxuéshēng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Lưu học sinh"
+  },
+  {
+    "id": "w193",
+    "group": "L",
+    "hanzi": "六",
+    "pinyin": "liù",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Số sáu (6)"
+  },
+  {
+    "id": "w194",
+    "group": "L",
+    "hanzi": "楼",
+    "pinyin": "lóu",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Tòa nhà, tầng lầu"
+  },
+  {
+    "id": "w195",
+    "group": "L",
+    "hanzi": "路",
+    "pinyin": "lù",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w196",
+    "group": "L",
+    "hanzi": "路口",
+    "pinyin": "lùkǒu",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w197",
+    "group": "L",
+    "hanzi": "乱",
+    "pinyin": "luàn",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w198",
+    "group": "M",
+    "hanzi": "妈妈",
+    "pinyin": "māma",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Mẹ, má"
+  },
+  {
+    "id": "w199",
+    "group": "M",
+    "hanzi": "麻婆豆腐",
+    "pinyin": "mápó dòufu",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w200",
+    "group": "M",
+    "hanzi": "马路",
+    "pinyin": "mǎlù",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w201",
+    "group": "M",
+    "hanzi": "马马虎虎",
+    "pinyin": "mǎmǎhūhū",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w202",
+    "group": "M",
+    "hanzi": "吗",
+    "pinyin": "ma",
+    "posRaw": "助",
+    "posVi": "Trợ từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Không? (trợ từ nghi vấn cuối câu)"
+  },
+  {
+    "id": "w203",
+    "group": "M",
+    "hanzi": "买",
+    "pinyin": "mǎi",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Mua"
+  },
+  {
+    "id": "w204",
+    "group": "M",
+    "hanzi": "卖",
+    "pinyin": "mài",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w205",
+    "group": "M",
+    "hanzi": "忙",
+    "pinyin": "máng",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Bận, bận rộn"
+  },
+  {
+    "id": "w206",
+    "group": "M",
+    "hanzi": "毛（角）",
+    "pinyin": "máo (jiǎo)",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Hào (1/10 tệ)"
+  },
+  {
+    "id": "w207",
+    "group": "M",
+    "hanzi": "没（有）",
+    "pinyin": "méi (yǒu)",
+    "posRaw": "动/副",
+    "posVi": "Động từ / Phó từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w208",
+    "group": "M",
+    "hanzi": "没关系",
+    "pinyin": "méi guānxi",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Không sao đâu, không có gì"
+  },
+  {
+    "id": "w209",
+    "group": "M",
+    "hanzi": "每",
+    "pinyin": "měi",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w210",
+    "group": "M",
+    "hanzi": "美元",
+    "pinyin": "měiyuán",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Đô la Mỹ (USD)"
+  },
+  {
+    "id": "w211",
+    "group": "M",
+    "hanzi": "妹妹",
+    "pinyin": "mèimei",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Em gái"
+  },
+  {
+    "id": "w212",
+    "group": "M",
+    "hanzi": "门口",
+    "pinyin": "ménkǒu",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w213",
+    "group": "M",
+    "hanzi": "们",
+    "pinyin": "men",
+    "posRaw": "尾",
+    "posVi": "Hậu tố",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w214",
+    "group": "M",
+    "hanzi": "米",
+    "pinyin": "mǐ",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w215",
+    "group": "M",
+    "hanzi": "米饭",
+    "pinyin": "mǐfàn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Cơm"
+  },
+  {
+    "id": "w216",
+    "group": "M",
+    "hanzi": "秘密",
+    "pinyin": "mìmì",
+    "posRaw": "名/形",
+    "posVi": "Danh từ / Tính từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w217",
+    "group": "M",
+    "hanzi": "面包",
+    "pinyin": "miànbāo",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Bánh mì"
+  },
+  {
+    "id": "w218",
+    "group": "M",
+    "hanzi": "面条",
+    "pinyin": "miàntiáo",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Mì sợi"
+  },
+  {
+    "id": "w219",
+    "group": "M",
+    "hanzi": "名片",
+    "pinyin": "míngpiàn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w220",
+    "group": "M",
+    "hanzi": "名字",
+    "pinyin": "míngzi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w221",
+    "group": "M",
+    "hanzi": "明天",
+    "pinyin": "míngtiān",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w222",
+    "group": "M",
+    "hanzi": "母亲",
+    "pinyin": "mǔqin",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w223",
+    "group": "N",
+    "hanzi": "哪",
+    "pinyin": "nǎ",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w224",
+    "group": "N",
+    "hanzi": "哪儿",
+    "pinyin": "nǎr",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Ở đâu, chỗ nào"
+  },
+  {
+    "id": "w225",
+    "group": "N",
+    "hanzi": "那",
+    "pinyin": "nà",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Kia, đó"
+  },
+  {
+    "id": "w226",
+    "group": "N",
+    "hanzi": "那儿",
+    "pinyin": "nàr",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Ở kia, chỗ kia"
+  },
+  {
+    "id": "w227",
+    "group": "N",
+    "hanzi": "奶奶",
+    "pinyin": "nǎinai",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w228",
+    "group": "N",
+    "hanzi": "男",
+    "pinyin": "nán",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w229",
+    "group": "N",
+    "hanzi": "男朋友",
+    "pinyin": "nánpéngyou",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w230",
+    "group": "N",
+    "hanzi": "南边",
+    "pinyin": "nánbian",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w231",
+    "group": "N",
+    "hanzi": "难",
+    "pinyin": "nán",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w232",
+    "group": "N",
+    "hanzi": "闹钟",
+    "pinyin": "nàozhōng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w233",
+    "group": "N",
+    "hanzi": "呢",
+    "pinyin": "ne",
+    "posRaw": "助",
+    "posVi": "Trợ từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Thì sao? Còn... thì sao? (trợ từ)"
+  },
+  {
+    "id": "w234",
+    "group": "N",
+    "hanzi": "你",
+    "pinyin": "nǐ",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Bạn, anh, chị"
+  },
+  {
+    "id": "w235",
+    "group": "N",
+    "hanzi": "你好",
+    "pinyin": "nǐ hǎo",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Xin chào"
+  },
+  {
+    "id": "w236",
+    "group": "N",
+    "hanzi": "你们",
+    "pinyin": "nǐmen",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Các bạn"
+  },
+  {
+    "id": "w237",
+    "group": "N",
+    "hanzi": "年",
+    "pinyin": "nián",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w238",
+    "group": "N",
+    "hanzi": "年纪",
+    "pinyin": "niánjì",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w239",
+    "group": "N",
+    "hanzi": "您",
+    "pinyin": "nín",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Ngài, ông, bà (kính trọng)"
+  },
+  {
+    "id": "w240",
+    "group": "N",
+    "hanzi": "牛奶",
+    "pinyin": "niúnǎi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Sữa bò"
+  },
+  {
+    "id": "w241",
+    "group": "N",
+    "hanzi": "努力",
+    "pinyin": "nǔlì",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w242",
+    "group": "N",
+    "hanzi": "女儿",
+    "pinyin": "nǚ'ér",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Con gái"
+  },
+  {
+    "id": "w243",
+    "group": "P",
+    "hanzi": "牌子",
+    "pinyin": "páizi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w244",
+    "group": "P",
+    "hanzi": "旁边",
+    "pinyin": "pángbiān",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w245",
+    "group": "P",
+    "hanzi": "朋友",
+    "pinyin": "péngyou",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Bạn bè"
+  },
+  {
+    "id": "w246",
+    "group": "P",
+    "hanzi": "啤酒",
+    "pinyin": "píjiǔ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Bia"
+  },
+  {
+    "id": "w247",
+    "group": "P",
+    "hanzi": "便宜",
+    "pinyin": "piányi",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w248",
+    "group": "P",
+    "hanzi": "漂亮",
+    "pinyin": "piàoliang",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Xinh đẹp"
+  },
+  {
+    "id": "w249",
+    "group": "P",
+    "hanzi": "苹果",
+    "pinyin": "píngguǒ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w250",
+    "group": "P",
+    "hanzi": "瓶",
+    "pinyin": "píng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Chai, bình, lọ"
+  },
+  {
+    "id": "w251",
+    "group": "Q",
+    "hanzi": "七",
+    "pinyin": "qī",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Số bảy (7)"
+  },
+  {
+    "id": "w252",
+    "group": "Q",
+    "hanzi": "骑",
+    "pinyin": "qí",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w253",
+    "group": "Q",
+    "hanzi": "起",
+    "pinyin": "qǐ",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w254",
+    "group": "Q",
+    "hanzi": "汽车",
+    "pinyin": "qìchē",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w255",
+    "group": "Q",
+    "hanzi": "千",
+    "pinyin": "qiān",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w256",
+    "group": "Q",
+    "hanzi": "铅笔",
+    "pinyin": "qiānbǐ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w257",
+    "group": "Q",
+    "hanzi": "前边",
+    "pinyin": "qiánbian",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w258",
+    "group": "Q",
+    "hanzi": "前天",
+    "pinyin": "qiántiān",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w259",
+    "group": "Q",
+    "hanzi": "钱",
+    "pinyin": "qián",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Tiền"
+  },
+  {
+    "id": "w260",
+    "group": "Q",
+    "hanzi": "巧克力",
+    "pinyin": "qiǎokèlì",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w261",
+    "group": "Q",
+    "hanzi": "请",
+    "pinyin": "qǐng",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Mời, xin mời"
+  },
+  {
+    "id": "w262",
+    "group": "Q",
+    "hanzi": "请客",
+    "pinyin": "qǐng kè",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w263",
+    "group": "Q",
+    "hanzi": "请问",
+    "pinyin": "qǐngwèn",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Xin hỏi"
+  },
+  {
+    "id": "w264",
+    "group": "Q",
+    "hanzi": "去",
+    "pinyin": "qù",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Đi"
+  },
+  {
+    "id": "w265",
+    "group": "R",
+    "hanzi": "然后",
+    "pinyin": "ránhòu",
+    "posRaw": "连",
+    "posVi": "Liên từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w266",
+    "group": "R",
+    "hanzi": "热",
+    "pinyin": "rè",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w267",
+    "group": "R",
+    "hanzi": "人",
+    "pinyin": "rén",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Người"
+  },
+  {
+    "id": "w268",
+    "group": "R",
+    "hanzi": "认识",
+    "pinyin": "rènshi",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Quen biết"
+  },
+  {
+    "id": "w269",
+    "group": "S",
+    "hanzi": "三",
+    "pinyin": "sān",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Số ba (3)"
+  },
+  {
+    "id": "w270",
+    "group": "S",
+    "hanzi": "商店",
+    "pinyin": "shāngdiàn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Cửa hàng"
+  },
+  {
+    "id": "w271",
+    "group": "S",
+    "hanzi": "上边",
+    "pinyin": "shàngbian",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w272",
+    "group": "S",
+    "hanzi": "上课",
+    "pinyin": "shàng kè",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w273",
+    "group": "S",
+    "hanzi": "上午",
+    "pinyin": "shàngwǔ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w274",
+    "group": "S",
+    "hanzi": "稍",
+    "pinyin": "shāo",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w275",
+    "group": "S",
+    "hanzi": "谁",
+    "pinyin": "shéi/shuí",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w276",
+    "group": "S",
+    "hanzi": "身体",
+    "pinyin": "shēntǐ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w277",
+    "group": "S",
+    "hanzi": "什么",
+    "pinyin": "shénme",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Cái gì, gì"
+  },
+  {
+    "id": "w278",
+    "group": "S",
+    "hanzi": "生日",
+    "pinyin": "shēngrì",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w279",
+    "group": "S",
+    "hanzi": "十",
+    "pinyin": "shí",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Số mười (10)"
+  },
+  {
+    "id": "w280",
+    "group": "S",
+    "hanzi": "时候",
+    "pinyin": "shíhou",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w281",
+    "group": "S",
+    "hanzi": "食堂",
+    "pinyin": "shítáng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Nhà ăn, căng tin"
+  },
+  {
+    "id": "w282",
+    "group": "S",
+    "hanzi": "事",
+    "pinyin": "shì",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w283",
+    "group": "S",
+    "hanzi": "试",
+    "pinyin": "shì",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w284",
+    "group": "S",
+    "hanzi": "是",
+    "pinyin": "shì",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Là"
+  },
+  {
+    "id": "w285",
+    "group": "S",
+    "hanzi": "手机",
+    "pinyin": "shǒujī",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w286",
+    "group": "S",
+    "hanzi": "售货员",
+    "pinyin": "shòuhuòyuán",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w287",
+    "group": "S",
+    "hanzi": "书",
+    "pinyin": "shū",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Sách"
+  },
+  {
+    "id": "w288",
+    "group": "S",
+    "hanzi": "书包",
+    "pinyin": "shūbāo",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 3,
+    "lessons": [
+      3
+    ],
+    "meaningVi": "Cặp sách, ba lô"
+  },
+  {
+    "id": "w289",
+    "group": "S",
+    "hanzi": "书店",
+    "pinyin": "shūdiàn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Hiệu sách"
+  },
+  {
+    "id": "w290",
+    "group": "S",
+    "hanzi": "舒服",
+    "pinyin": "shūfu",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w291",
+    "group": "S",
+    "hanzi": "数",
+    "pinyin": "shǔ",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w292",
+    "group": "S",
+    "hanzi": "帅",
+    "pinyin": "shuài",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Đẹp trai"
+  },
+  {
+    "id": "w293",
+    "group": "S",
+    "hanzi": "双",
+    "pinyin": "shuāng",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w294",
+    "group": "S",
+    "hanzi": "睡觉",
+    "pinyin": "shuì jiào",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w295",
+    "group": "S",
+    "hanzi": "说",
+    "pinyin": "shuō",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Nói"
+  },
+  {
+    "id": "w296",
+    "group": "S",
+    "hanzi": "司机",
+    "pinyin": "sījī",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w297",
+    "group": "S",
+    "hanzi": "四",
+    "pinyin": "sì",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Số bốn (4)"
+  },
+  {
+    "id": "w298",
+    "group": "S",
+    "hanzi": "送",
+    "pinyin": "sòng",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w299",
+    "group": "S",
+    "hanzi": "宿舍",
+    "pinyin": "sùshè",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Ký túc xá"
+  },
+  {
+    "id": "w300",
+    "group": "S",
+    "hanzi": "酸",
+    "pinyin": "suān",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w301",
+    "group": "S",
+    "hanzi": "酸辣汤",
+    "pinyin": "suānlàtāng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w302",
+    "group": "S",
+    "hanzi": "算",
+    "pinyin": "suàn",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w303",
+    "group": "S",
+    "hanzi": "岁",
+    "pinyin": "suì",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w304",
+    "group": "T",
+    "hanzi": "他",
+    "pinyin": "tā",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Anh ấy, ông ấy"
+  },
+  {
+    "id": "w305",
+    "group": "T",
+    "hanzi": "他们",
+    "pinyin": "tāmen",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Họ, các anh ấy"
+  },
+  {
+    "id": "w306",
+    "group": "T",
+    "hanzi": "她",
+    "pinyin": "tā",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Cô ấy, chị ấy"
+  },
+  {
+    "id": "w307",
+    "group": "T",
+    "hanzi": "台灯",
+    "pinyin": "táidēng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w308",
+    "group": "T",
+    "hanzi": "太",
+    "pinyin": "tài",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w309",
+    "group": "T",
+    "hanzi": "汤",
+    "pinyin": "tāng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w310",
+    "group": "T",
+    "hanzi": "天",
+    "pinyin": "tiān",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w311",
+    "group": "T",
+    "hanzi": "甜",
+    "pinyin": "tián",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w312",
+    "group": "T",
+    "hanzi": "条",
+    "pinyin": "tiáo",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w313",
+    "group": "T",
+    "hanzi": "听",
+    "pinyin": "tīng",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Nghe"
+  },
+  {
+    "id": "w314",
+    "group": "T",
+    "hanzi": "听",
+    "pinyin": "tīng",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w315",
+    "group": "T",
+    "hanzi": "听说",
+    "pinyin": "tīngshuō",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w316",
+    "group": "T",
+    "hanzi": "挺",
+    "pinyin": "tǐng",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w317",
+    "group": "T",
+    "hanzi": "同屋",
+    "pinyin": "tóngwū",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w318",
+    "group": "T",
+    "hanzi": "同学",
+    "pinyin": "tóngxué",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Bạn học"
+  },
+  {
+    "id": "w319",
+    "group": "T",
+    "hanzi": "头发",
+    "pinyin": "tóufa",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w320",
+    "group": "T",
+    "hanzi": "图书馆",
+    "pinyin": "túshūguǎn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Thư viện"
+  },
+  {
+    "id": "w321",
+    "group": "W",
+    "hanzi": "晚饭",
+    "pinyin": "wǎnfàn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w322",
+    "group": "W",
+    "hanzi": "晚上",
+    "pinyin": "wǎnshang",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w323",
+    "group": "W",
+    "hanzi": "碗",
+    "pinyin": "wǎn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w324",
+    "group": "W",
+    "hanzi": "往",
+    "pinyin": "wǎng",
+    "posRaw": "介",
+    "posVi": "Giới từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w325",
+    "group": "W",
+    "hanzi": "位",
+    "pinyin": "wèi",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w326",
+    "group": "W",
+    "hanzi": "问",
+    "pinyin": "wèn",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w327",
+    "group": "W",
+    "hanzi": "问题",
+    "pinyin": "wèntí",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w328",
+    "group": "W",
+    "hanzi": "我",
+    "pinyin": "wǒ",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Tôi, mình"
+  },
+  {
+    "id": "w329",
+    "group": "W",
+    "hanzi": "我们",
+    "pinyin": "wǒmen",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Chúng tôi, chúng ta"
+  },
+  {
+    "id": "w330",
+    "group": "W",
+    "hanzi": "五",
+    "pinyin": "wǔ",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Số năm (5)"
+  },
+  {
+    "id": "w331",
+    "group": "W",
+    "hanzi": "午饭",
+    "pinyin": "wǔfàn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w332",
+    "group": "X",
+    "hanzi": "西边",
+    "pinyin": "xībian",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w333",
+    "group": "X",
+    "hanzi": "西红柿",
+    "pinyin": "xīhóngshì",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w334",
+    "group": "X",
+    "hanzi": "喜欢",
+    "pinyin": "xǐhuan",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w335",
+    "group": "X",
+    "hanzi": "下边",
+    "pinyin": "xiàbian",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w336",
+    "group": "X",
+    "hanzi": "下课",
+    "pinyin": "xià kè",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w337",
+    "group": "X",
+    "hanzi": "下午",
+    "pinyin": "xiàwǔ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w338",
+    "group": "X",
+    "hanzi": "先",
+    "pinyin": "xiān",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w339",
+    "group": "X",
+    "hanzi": "咸",
+    "pinyin": "xián",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w340",
+    "group": "X",
+    "hanzi": "现在",
+    "pinyin": "xiànzài",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w341",
+    "group": "X",
+    "hanzi": "想",
+    "pinyin": "xiǎng",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w342",
+    "group": "X",
+    "hanzi": "想",
+    "pinyin": "xiǎng",
+    "posRaw": "助动",
+    "posVi": "Động từ năng nguyện",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w343",
+    "group": "X",
+    "hanzi": "小",
+    "pinyin": "xiǎo",
+    "posRaw": "形/头",
+    "posVi": "Tính từ / Tiền tố",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Nhỏ, bé"
+  },
+  {
+    "id": "w344",
+    "group": "X",
+    "hanzi": "小姐",
+    "pinyin": "xiǎojiě",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w345",
+    "group": "X",
+    "hanzi": "鞋",
+    "pinyin": "xié",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w346",
+    "group": "X",
+    "hanzi": "写",
+    "pinyin": "xiě",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Viết"
+  },
+  {
+    "id": "w347",
+    "group": "X",
+    "hanzi": "谢谢",
+    "pinyin": "xièxie",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Cảm ơn"
+  },
+  {
+    "id": "w348",
+    "group": "X",
+    "hanzi": "新",
+    "pinyin": "xīn",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Mới"
+  },
+  {
+    "id": "w349",
+    "group": "X",
+    "hanzi": "新鲜",
+    "pinyin": "xīnxiān",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w350",
+    "group": "X",
+    "hanzi": "星期",
+    "pinyin": "xīngqī",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w351",
+    "group": "X",
+    "hanzi": "星期天（星期日）",
+    "pinyin": "xīngqītiān (xīngqīrì)",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w352",
+    "group": "X",
+    "hanzi": "行",
+    "pinyin": "xíng",
+    "posRaw": "动/形",
+    "posVi": "Động từ / Tính từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w353",
+    "group": "X",
+    "hanzi": "姓",
+    "pinyin": "xìng",
+    "posRaw": "动/名",
+    "posVi": "Động từ / Danh từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w354",
+    "group": "X",
+    "hanzi": "兄弟",
+    "pinyin": "xiōngdì",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w355",
+    "group": "X",
+    "hanzi": "休息",
+    "pinyin": "xiūxi",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w356",
+    "group": "X",
+    "hanzi": "学生",
+    "pinyin": "xuésheng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Học sinh, sinh viên"
+  },
+  {
+    "id": "w357",
+    "group": "X",
+    "hanzi": "学习",
+    "pinyin": "xuéxí",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Học tập"
+  },
+  {
+    "id": "w358",
+    "group": "X",
+    "hanzi": "学校",
+    "pinyin": "xuéxiào",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w359",
+    "group": "Y",
+    "hanzi": "呀",
+    "pinyin": "ya",
+    "posRaw": "助",
+    "posVi": "Trợ từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w360",
+    "group": "Y",
+    "hanzi": "颜色",
+    "pinyin": "yánsè",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w361",
+    "group": "Y",
+    "hanzi": "眼镜",
+    "pinyin": "yǎnjìng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w362",
+    "group": "Y",
+    "hanzi": "眼睛",
+    "pinyin": "yǎnjing",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w363",
+    "group": "Y",
+    "hanzi": "样",
+    "pinyin": "yàng",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w364",
+    "group": "Y",
+    "hanzi": "样子",
+    "pinyin": "yàngzi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w365",
+    "group": "Y",
+    "hanzi": "药店",
+    "pinyin": "yàodiàn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w366",
+    "group": "Y",
+    "hanzi": "要",
+    "pinyin": "yào",
+    "posRaw": "助动/动",
+    "posVi": "Động từ năng nguyện / Động từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Muốn, cần"
+  },
+  {
+    "id": "w367",
+    "group": "Y",
+    "hanzi": "爷爷",
+    "pinyin": "yéye",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w368",
+    "group": "Y",
+    "hanzi": "也",
+    "pinyin": "yě",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 2,
+    "lessons": [
+      2
+    ],
+    "meaningVi": "Cũng"
+  },
+  {
+    "id": "w369",
+    "group": "Y",
+    "hanzi": "一",
+    "pinyin": "yī",
+    "posRaw": "数",
+    "posVi": "Số từ",
+    "lesson": 4,
+    "lessons": [
+      4
+    ],
+    "meaningVi": "Số một (1)"
+  },
+  {
+    "id": "w370",
+    "group": "Y",
+    "hanzi": "医生",
+    "pinyin": "yīshēng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w371",
+    "group": "Y",
+    "hanzi": "医院",
+    "pinyin": "yīyuàn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Bệnh viện"
+  },
+  {
+    "id": "w372",
+    "group": "Y",
+    "hanzi": "一共",
+    "pinyin": "yígòng",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w373",
+    "group": "Y",
+    "hanzi": "一下儿",
+    "pinyin": "yíxiàr",
+    "posRaw": "数量",
+    "posVi": "Số lượng từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Một chút, một lát"
+  },
+  {
+    "id": "w374",
+    "group": "Y",
+    "hanzi": "以后",
+    "pinyin": "yǐhòu",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w375",
+    "group": "Y",
+    "hanzi": "一点儿",
+    "pinyin": "yìdiǎnr",
+    "posRaw": "数量",
+    "posVi": "Số lượng từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w376",
+    "group": "Y",
+    "hanzi": "一起",
+    "pinyin": "yìqǐ",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w377",
+    "group": "Y",
+    "hanzi": "一直",
+    "pinyin": "yìzhí",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w378",
+    "group": "Y",
+    "hanzi": "银行",
+    "pinyin": "yínháng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Ngân hàng"
+  },
+  {
+    "id": "w379",
+    "group": "Y",
+    "hanzi": "饮料",
+    "pinyin": "yǐnliào",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w380",
+    "group": "Y",
+    "hanzi": "应该",
+    "pinyin": "yīnggāi",
+    "posRaw": "助动",
+    "posVi": "Động từ năng nguyện",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w381",
+    "group": "Y",
+    "hanzi": "用",
+    "pinyin": "yòng",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w382",
+    "group": "Y",
+    "hanzi": "邮局",
+    "pinyin": "yóujú",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Bưu điện"
+  },
+  {
+    "id": "w383",
+    "group": "Y",
+    "hanzi": "油",
+    "pinyin": "yóu",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w384",
+    "group": "Y",
+    "hanzi": "有",
+    "pinyin": "yǒu",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w385",
+    "group": "Y",
+    "hanzi": "有点儿",
+    "pinyin": "yǒudiǎnr",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w386",
+    "group": "Y",
+    "hanzi": "有时候",
+    "pinyin": "yǒu shíhou",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w387",
+    "group": "Y",
+    "hanzi": "有意思",
+    "pinyin": "yǒu yìsi",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w388",
+    "group": "Y",
+    "hanzi": "又……又……",
+    "pinyin": "yòu……yòu……",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w389",
+    "group": "Y",
+    "hanzi": "右边",
+    "pinyin": "yòubian",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w390",
+    "group": "Y",
+    "hanzi": "鱼香肉丝",
+    "pinyin": "yúxiāng ròusī",
+    "posRaw": "",
+    "posVi": "Cụm từ cố định",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w391",
+    "group": "Y",
+    "hanzi": "雨伞",
+    "pinyin": "yǔsǎn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w392",
+    "group": "Y",
+    "hanzi": "圆珠笔",
+    "pinyin": "yuánzhūbǐ",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w393",
+    "group": "Y",
+    "hanzi": "远",
+    "pinyin": "yuǎn",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w394",
+    "group": "Y",
+    "hanzi": "月",
+    "pinyin": "yuè",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w395",
+    "group": "Z",
+    "hanzi": "再",
+    "pinyin": "zài",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w396",
+    "group": "Z",
+    "hanzi": "再见",
+    "pinyin": "zàijiàn",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Tạm biệt"
+  },
+  {
+    "id": "w397",
+    "group": "Z",
+    "hanzi": "在",
+    "pinyin": "zài",
+    "posRaw": "动/介",
+    "posVi": "Động từ / Giới từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Ở, tại"
+  },
+  {
+    "id": "w398",
+    "group": "Z",
+    "hanzi": "咱们",
+    "pinyin": "zánmen",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w399",
+    "group": "Z",
+    "hanzi": "早饭",
+    "pinyin": "zǎofàn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w400",
+    "group": "Z",
+    "hanzi": "早上",
+    "pinyin": "zǎoshang",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w401",
+    "group": "Z",
+    "hanzi": "怎么",
+    "pinyin": "zěnme",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w402",
+    "group": "Z",
+    "hanzi": "怎么样",
+    "pinyin": "zěnmeyàng",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w403",
+    "group": "Z",
+    "hanzi": "摘",
+    "pinyin": "zhāi",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w404",
+    "group": "Z",
+    "hanzi": "站",
+    "pinyin": "zhàn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w405",
+    "group": "Z",
+    "hanzi": "张",
+    "pinyin": "zhāng",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w406",
+    "group": "Z",
+    "hanzi": "找（钱）",
+    "pinyin": "zhǎo (qián)",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w407",
+    "group": "Z",
+    "hanzi": "照片",
+    "pinyin": "zhàopiàn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w408",
+    "group": "Z",
+    "hanzi": "这",
+    "pinyin": "zhè",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 6,
+    "lessons": [
+      6
+    ],
+    "meaningVi": "Này, đây"
+  },
+  {
+    "id": "w409",
+    "group": "Z",
+    "hanzi": "这儿",
+    "pinyin": "zhèr",
+    "posRaw": "代",
+    "posVi": "Đại từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w410",
+    "group": "Z",
+    "hanzi": "真",
+    "pinyin": "zhēn",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w411",
+    "group": "Z",
+    "hanzi": "真丝",
+    "pinyin": "zhēnsī",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w412",
+    "group": "Z",
+    "hanzi": "支",
+    "pinyin": "zhī",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w413",
+    "group": "Z",
+    "hanzi": "知道",
+    "pinyin": "zhīdào",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 5,
+    "lessons": [
+      5
+    ],
+    "meaningVi": "Biết"
+  },
+  {
+    "id": "w414",
+    "group": "Z",
+    "hanzi": "职员",
+    "pinyin": "zhíyuán",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 9,
+    "lessons": [
+      9
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w415",
+    "group": "Z",
+    "hanzi": "只",
+    "pinyin": "zhǐ",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w416",
+    "group": "Z",
+    "hanzi": "质量",
+    "pinyin": "zhìliàng",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w417",
+    "group": "Z",
+    "hanzi": "中间",
+    "pinyin": "zhōngjiān",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w418",
+    "group": "Z",
+    "hanzi": "种",
+    "pinyin": "zhǒng",
+    "posRaw": "量",
+    "posVi": "Lượng từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w419",
+    "group": "Z",
+    "hanzi": "重",
+    "pinyin": "zhòng",
+    "posRaw": "形",
+    "posVi": "Tính từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w420",
+    "group": "Z",
+    "hanzi": "周末",
+    "pinyin": "zhōumò",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w421",
+    "group": "Z",
+    "hanzi": "住",
+    "pinyin": "zhù",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w422",
+    "group": "Z",
+    "hanzi": "桌子",
+    "pinyin": "zhuōzi",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w423",
+    "group": "Z",
+    "hanzi": "自行车",
+    "pinyin": "zìxíngchē",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 12,
+    "lessons": [
+      12
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w424",
+    "group": "Z",
+    "hanzi": "字",
+    "pinyin": "zì",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w425",
+    "group": "Z",
+    "hanzi": "走",
+    "pinyin": "zǒu",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 15,
+    "lessons": [
+      15
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w426",
+    "group": "Z",
+    "hanzi": "最",
+    "pinyin": "zuì",
+    "posRaw": "副",
+    "posVi": "Phó từ",
+    "lesson": 14,
+    "lessons": [
+      14
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w427",
+    "group": "Z",
+    "hanzi": "最近",
+    "pinyin": "zuìjìn",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 7,
+    "lessons": [
+      7
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w428",
+    "group": "Z",
+    "hanzi": "昨天",
+    "pinyin": "zuótiān",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 10,
+    "lessons": [
+      10
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w429",
+    "group": "Z",
+    "hanzi": "左边",
+    "pinyin": "zuǒbian",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 11,
+    "lessons": [
+      11
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w430",
+    "group": "Z",
+    "hanzi": "左右",
+    "pinyin": "zuǒyòu",
+    "posRaw": "名",
+    "posVi": "Danh từ",
+    "lesson": 13,
+    "lessons": [
+      13
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  },
+  {
+    "id": "w431",
+    "group": "Z",
+    "hanzi": "坐",
+    "pinyin": "zuò",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 1,
+    "lessons": [
+      1
+    ],
+    "meaningVi": "Ngồi"
+  },
+  {
+    "id": "w432",
+    "group": "Z",
+    "hanzi": "做",
+    "pinyin": "zuò",
+    "posRaw": "动",
+    "posVi": "Động từ",
+    "lesson": 8,
+    "lessons": [
+      8
+    ],
+    "meaningVi": "(Chưa cập nhật nghĩa — thuộc bài mở rộng)"
+  }
+]

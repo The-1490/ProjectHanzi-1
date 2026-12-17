@@ -1,0 +1,280 @@
+{
+  "lessonNumber": 2,
+  "id": "lesson-02",
+  "title": "Bài 2: Gia đình & Trạng thái",
+  "subtitle": "Thành viên gia đình, câu hỏi với 吗 / 呢 và phó từ 很, 也, 都",
+  "grammarHighlights": [
+    {
+      "pattern": "Chủ ngữ + 很 / 不 + Tính từ (我很好、他不忙)",
+      "explanation": "Trong câu vị ngữ tính từ tiếng Trung, thường đặt phó từ mức độ 很 (rất) trước tính từ khẳng định, và dùng 不 để phủ định."
+    },
+    {
+      "pattern": "Câu hỏi với 吗 (ma) và 呢 (ne)",
+      "explanation": "Thêm 吗 cuối câu trần thuật để hỏi Có... không?; thêm 呢 sau danh từ/đại từ để hỏi ngược lại (Còn... thì sao?)."
+    },
+    {
+      "pattern": "Phó từ 也 (cũng) và 都 (đều)",
+      "explanation": "也 và 都 đứng trước động từ/tính từ (ví dụ: 我们都很忙, 弟弟也很饿). Khi dùng cùng nhau: 也 đứng trước 都."
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "l2-q1",
+      "direction": "hanzi-to-meaning",
+      "prompt": "爱人",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": ["Vợ / chồng (bạn đời)", "Chị gái", "Anh trai", "Mẹ"],
+      "answer": "Vợ / chồng (bạn đời)",
+      "meaningVi": "Vợ / chồng (người bạn đời)",
+      "hanzi": "爱人",
+      "pinyin": "àiren"
+    },
+    {
+      "id": "l2-q2",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "妹妹",
+      "promptSub": "Chọn phiên âm Pinyin đúng",
+      "options": ["mèimei", "jiějie", "dìdi", "gēge"],
+      "answer": "mèimei",
+      "meaningVi": "Em gái",
+      "hanzi": "妹妹",
+      "pinyin": "mèimei"
+    },
+    {
+      "id": "l2-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Khát",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": ["渴", "饿", "累", "忙"],
+      "answer": "渴",
+      "meaningVi": "Khát",
+      "hanzi": "渴",
+      "pinyin": "kě"
+    },
+    {
+      "id": "l2-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "tāmen",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": ["他们", "她", "他", "你们"],
+      "answer": "他们",
+      "meaningVi": "Họ, các anh ấy",
+      "hanzi": "他们",
+      "pinyin": "tāmen"
+    },
+    {
+      "id": "l2-q5",
+      "direction": "hanzi-to-meaning",
+      "prompt": "累",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": ["Mệt", "Bận", "Đói", "Khát"],
+      "answer": "Mệt",
+      "meaningVi": "Mệt",
+      "hanzi": "累",
+      "pinyin": "lèi"
+    },
+    {
+      "id": "l2-q6",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "哥哥",
+      "promptSub": "Chọn phiên âm Pinyin đúng",
+      "options": ["gēge", "bàba", "māma", "dìdi"],
+      "answer": "gēge",
+      "meaningVi": "Anh trai",
+      "hanzi": "哥哥",
+      "pinyin": "gēge"
+    },
+    {
+      "id": "l2-q7",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Đều (phó từ)",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": ["都", "也", "很", "吗"],
+      "answer": "都",
+      "meaningVi": "Đều",
+      "hanzi": "都",
+      "pinyin": "dōu"
+    },
+    {
+      "id": "l2-q8",
+      "direction": "hanzi-to-meaning",
+      "prompt": "饿",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": ["Đói", "Khát", "Mệt", "Bận"],
+      "answer": "Đói",
+      "meaningVi": "Đói",
+      "hanzi": "饿",
+      "pinyin": "è"
+    }
+  ],
+  "sentenceQuestions": [
+    {
+      "id": "l2-s1",
+      "contextVi": "Nói rằng bố và mẹ đều rất khỏe",
+      "segments": [
+        { "hanzi": "爸爸", "pinyin": "bàba" },
+        { "hanzi": "、", "pinyin": "" },
+        { "hanzi": "妈妈", "pinyin": "māma" },
+        { "hanzi": "都", "pinyin": "dōu", "isBlank": true },
+        { "hanzi": "很", "pinyin": "hěn" },
+        { "hanzi": "好", "pinyin": "hǎo" },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "都", "pinyin": "dōu" },
+        { "hanzi": "吗", "pinyin": "ma" },
+        { "hanzi": "呢", "pinyin": "ne" },
+        { "hanzi": "不", "pinyin": "bù" }
+      ],
+      "answerHanzi": "都",
+      "answerPinyin": "dōu",
+      "acceptedInputs": ["都", "dōu", "dou"],
+      "translationVi": "Bố và mẹ đều rất khỏe.",
+      "noteVi": "Chủ ngữ số nhiều (爸爸、妈妈) dùng với phó từ 都 (đều)."
+    },
+    {
+      "id": "l2-s2",
+      "contextVi": "Đặt câu hỏi: Bạn có bận không?",
+      "segments": [
+        { "hanzi": "你", "pinyin": "nǐ" },
+        { "hanzi": "忙", "pinyin": "máng" },
+        { "hanzi": "吗", "pinyin": "ma", "isBlank": true },
+        { "hanzi": "？", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "吗", "pinyin": "ma" },
+        { "hanzi": "呢", "pinyin": "ne" },
+        { "hanzi": "都", "pinyin": "dōu" },
+        { "hanzi": "也", "pinyin": "yě" }
+      ],
+      "answerHanzi": "吗",
+      "answerPinyin": "ma",
+      "acceptedInputs": ["吗", "ma"],
+      "translationVi": "Bạn có bận không?",
+      "noteVi": "吗 (ma) đặt ở cuối câu trần thuật để biến thành câu hỏi Có... không?."
+    },
+    {
+      "id": "l2-s3",
+      "contextVi": "Hỏi ngược lại: Tôi rất mệt, còn bạn thì sao?",
+      "segments": [
+        { "hanzi": "我", "pinyin": "wǒ" },
+        { "hanzi": "很", "pinyin": "hěn" },
+        { "hanzi": "累", "pinyin": "lèi" },
+        { "hanzi": "，", "pinyin": "" },
+        { "hanzi": "你", "pinyin": "nǐ" },
+        { "hanzi": "呢", "pinyin": "ne", "isBlank": true },
+        { "hanzi": "？", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "呢", "pinyin": "ne" },
+        { "hanzi": "吗", "pinyin": "ma" },
+        { "hanzi": "很", "pinyin": "hěn" },
+        { "hanzi": "都", "pinyin": "dōu" }
+      ],
+      "answerHanzi": "呢",
+      "answerPinyin": "ne",
+      "acceptedInputs": ["呢", "ne"],
+      "translationVi": "Tôi rất mệt, còn bạn thì sao?",
+      "noteVi": "你呢？ (Còn bạn thì sao?) dùng 呢 thay cho việc lặp lại toàn bộ câu hỏi."
+    },
+    {
+      "id": "l2-s4",
+      "contextVi": "Anh trai rất đói, em trai cũng rất đói",
+      "segments": [
+        { "hanzi": "哥哥", "pinyin": "gēge" },
+        { "hanzi": "很", "pinyin": "hěn" },
+        { "hanzi": "饿", "pinyin": "è" },
+        { "hanzi": "，", "pinyin": "" },
+        { "hanzi": "弟弟", "pinyin": "dìdi" },
+        { "hanzi": "也", "pinyin": "yě", "isBlank": true },
+        { "hanzi": "很", "pinyin": "hěn" },
+        { "hanzi": "饿", "pinyin": "è" },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "也", "pinyin": "yě" },
+        { "hanzi": "吗", "pinyin": "ma" },
+        { "hanzi": "呢", "pinyin": "ne" },
+        { "hanzi": "不", "pinyin": "bù" }
+      ],
+      "answerHanzi": "也",
+      "answerPinyin": "yě",
+      "acceptedInputs": ["也", "yě", "ye"],
+      "translationVi": "Anh trai rất đói, em trai cũng rất đói.",
+      "noteVi": "Phó từ 也 (cũng) đứng ngay sau chủ ngữ 弟弟 và trước 很饿."
+    },
+    {
+      "id": "l2-s5",
+      "contextVi": "Chị gái không đói, chị ấy rất khát",
+      "segments": [
+        { "hanzi": "姐姐", "pinyin": "jiějie" },
+        { "hanzi": "不", "pinyin": "bù" },
+        { "hanzi": "饿", "pinyin": "è" },
+        { "hanzi": "，", "pinyin": "" },
+        { "hanzi": "她", "pinyin": "tā" },
+        { "hanzi": "很", "pinyin": "hěn" },
+        { "hanzi": "渴", "pinyin": "kě", "isBlank": true },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "渴", "pinyin": "kě" },
+        { "hanzi": "忙", "pinyin": "máng" },
+        { "hanzi": "累", "pinyin": "lèi" },
+        { "hanzi": "好", "pinyin": "hǎo" }
+      ],
+      "answerHanzi": "渴",
+      "answerPinyin": "kě",
+      "acceptedInputs": ["渴", "kě", "ke"],
+      "translationVi": "Chị gái không đói, chị ấy rất khát.",
+      "noteVi": "渴 (kě) có bộ Thủy (氵) biểu thị nước — nghĩa là khát."
+    },
+    {
+      "id": "l2-s6",
+      "contextVi": "Hỏi thăm vợ/chồng của thầy/cô giáo",
+      "segments": [
+        { "hanzi": "老师", "pinyin": "lǎoshī" },
+        { "hanzi": "，", "pinyin": "" },
+        { "hanzi": "你", "pinyin": "nǐ" },
+        { "hanzi": "爱人", "pinyin": "àiren", "isBlank": true },
+        { "hanzi": "好", "pinyin": "hǎo" },
+        { "hanzi": "吗", "pinyin": "ma" },
+        { "hanzi": "？", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "爱人", "pinyin": "àiren" },
+        { "hanzi": "妹妹", "pinyin": "mèimei" },
+        { "hanzi": "弟弟", "pinyin": "dìdi" },
+        { "hanzi": "哥哥", "pinyin": "gēge" }
+      ],
+      "answerHanzi": "爱人",
+      "answerPinyin": "àiren",
+      "acceptedInputs": ["爱人", "àiren", "airen"],
+      "translationVi": "Thưa thầy/cô, vợ/chồng của thầy/cô có khỏe không?",
+      "noteVi": "Trong tiếng Trung phổ thông, 爱人 (àiren) dùng chỉ vợ hoặc chồng."
+    }
+  ],
+  "matchingSets": [
+    {
+      "id": "l2-m1",
+      "title": "Lượt 1: Thành viên gia đình",
+      "pairs": [
+        { "id": "p1", "hanzi": "爸爸", "pinyin": "bàba", "meaningVi": "Bố, ba" },
+        { "id": "p2", "hanzi": "妈妈", "pinyin": "māma", "meaningVi": "Mẹ, má" },
+        { "id": "p3", "hanzi": "哥哥", "pinyin": "gēge", "meaningVi": "Anh trai" },
+        { "id": "p4", "hanzi": "姐姐", "pinyin": "jiějie", "meaningVi": "Chị gái" },
+        { "id": "p5", "hanzi": "弟弟", "pinyin": "dìdi", "meaningVi": "Em trai" }
+      ]
+    },
+    {
+      "id": "l2-m2",
+      "title": "Lượt 2: Tính từ trạng thái & Phó từ",
+      "pairs": [
+        { "id": "p6", "hanzi": "忙", "pinyin": "máng", "meaningVi": "Bận rộn" },
+        { "id": "p7", "hanzi": "累", "pinyin": "lèi", "meaningVi": "Mệt" },
+        { "id": "p8", "hanzi": "饿", "pinyin": "è", "meaningVi": "Đói" },
+        { "id": "p9", "hanzi": "渴", "pinyin": "kě", "meaningVi": "Khát" },
+        { "id": "p10", "hanzi": "也", "pinyin": "yě", "meaningVi": "Cũng" }
+      ]
+    }
+  ]
+}

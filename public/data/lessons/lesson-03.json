@@ -1,0 +1,295 @@
+{
+  "lessonNumber": 3,
+  "id": "lesson-03",
+  "title": "Bài 3: Ăn uống & Đồ dùng học tập",
+  "subtitle": "Đồ ăn, thức uống, mua sắm cơ bản và câu hỏi với 什么",
+  "grammarHighlights": [
+    {
+      "pattern": "Động từ + 什么 (吃什么、喝什么、买什么)",
+      "explanation": "Đại từ nghi vấn 什么 (cái gì) đứng ở vị trí tân ngữ ngay sau động từ; không cần thêm 吗 ở cuối câu."
+    },
+    {
+      "pattern": "Phân biệt 吃 (ăn) và 喝 (uống)",
+      "explanation": "Dùng 吃 với đồ ăn (米饭、包子、饺子、面包、面条) và dùng 喝 với đồ uống (茶、咖啡、牛奶、啤酒、矿泉水)."
+    },
+    {
+      "pattern": "Đồ dùng học tập: 书、词典、本子、笔、书包",
+      "explanation": "Kết hợp với động từ 买 (mua) để diễn đạt nhu cầu mua sắm dụng cụ học tập."
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "l3-q1",
+      "direction": "hanzi-to-meaning",
+      "prompt": "饺子",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": ["Bánh chẻo (sủi cảo)", "Bánh bao", "Bánh mì", "Mì sợi"],
+      "answer": "Bánh chẻo (sủi cảo)",
+      "meaningVi": "Bánh chẻo (sủi cảo)",
+      "hanzi": "饺子",
+      "pinyin": "jiǎozi"
+    },
+    {
+      "id": "l3-q2",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "矿泉水",
+      "promptSub": "Chọn phiên âm Pinyin đúng",
+      "options": ["kuàngquánshuǐ", "kāfēi", "niúnǎi", "píjiǔ"],
+      "answer": "kuàngquánshuǐ",
+      "meaningVi": "Nước khoáng",
+      "hanzi": "矿泉水",
+      "pinyin": "kuàngquánshuǐ"
+    },
+    {
+      "id": "l3-q3",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Từ điển",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": ["词典", "本子", "书包", "书"],
+      "answer": "词典",
+      "meaningVi": "Từ điển",
+      "hanzi": "词典",
+      "pinyin": "cídiǎn"
+    },
+    {
+      "id": "l3-q4",
+      "direction": "pinyin-to-hanzi",
+      "prompt": "miàntiáo",
+      "promptSub": "Chọn chữ Hán khớp với phiên âm Pinyin",
+      "options": ["面条", "面包", "米饭", "包子"],
+      "answer": "面条",
+      "meaningVi": "Mì sợi",
+      "hanzi": "面条",
+      "pinyin": "miàntiáo"
+    },
+    {
+      "id": "l3-q5",
+      "direction": "hanzi-to-meaning",
+      "prompt": "牛奶",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": ["Sữa bò", "Trà", "Cà phê", "Bia"],
+      "answer": "Sữa bò",
+      "meaningVi": "Sữa bò",
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi"
+    },
+    {
+      "id": "l3-q6",
+      "direction": "hanzi-to-pinyin",
+      "prompt": "什么",
+      "promptSub": "Chọn phiên âm Pinyin đúng",
+      "options": ["shénme", "mǐfàn", "běnzi", "shūbāo"],
+      "answer": "shénme",
+      "meaningVi": "Cái gì, gì",
+      "hanzi": "什么",
+      "pinyin": "shénme"
+    },
+    {
+      "id": "l3-q7",
+      "direction": "meaning-to-hanzi",
+      "prompt": "Cặp sách, ba lô",
+      "promptSub": "Chọn chữ Hán tương ứng",
+      "options": ["书包", "书", "笔", "本子"],
+      "answer": "书包",
+      "meaningVi": "Cặp sách, ba lô",
+      "hanzi": "书包",
+      "pinyin": "shūbāo"
+    },
+    {
+      "id": "l3-q8",
+      "direction": "hanzi-to-meaning",
+      "prompt": "啤酒",
+      "promptSub": "Chọn nghĩa tiếng Việt đúng",
+      "options": ["Bia", "Cà phê", "Nước khoáng", "Trà"],
+      "answer": "Bia",
+      "meaningVi": "Bia",
+      "hanzi": "啤酒",
+      "pinyin": "píjiǔ"
+    }
+  ],
+  "sentenceQuestions": [
+    {
+      "id": "l3-s1",
+      "contextVi": "Hỏi bạn ăn món gì: Bạn ăn gì? — Tôi ăn bánh chẻo",
+      "segments": [
+        { "hanzi": "你", "pinyin": "nǐ" },
+        { "hanzi": "吃", "pinyin": "chī", "isBlank": true },
+        { "hanzi": "什么", "pinyin": "shénme" },
+        { "hanzi": "？", "pinyin": "" },
+        { "hanzi": "——", "pinyin": "" },
+        { "hanzi": "我", "pinyin": "wǒ" },
+        { "hanzi": "吃", "pinyin": "chī" },
+        { "hanzi": "饺子", "pinyin": "jiǎozi" },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "吃", "pinyin": "chī" },
+        { "hanzi": "喝", "pinyin": "hē" },
+        { "hanzi": "读", "pinyin": "dú" },
+        { "hanzi": "写", "pinyin": "xiě" }
+      ],
+      "answerHanzi": "吃",
+      "answerPinyin": "chī",
+      "acceptedInputs": ["吃", "chī", "chi"],
+      "translationVi": "Bạn ăn gì? — Tôi ăn bánh chẻo.",
+      "noteVi": "Câu trả lời dùng 吃饺子 nên câu hỏi dùng động từ 吃 (ăn)."
+    },
+    {
+      "id": "l3-s2",
+      "contextVi": "Tôi rất khát, tôi uống nước khoáng",
+      "segments": [
+        { "hanzi": "我", "pinyin": "wǒ" },
+        { "hanzi": "很", "pinyin": "hěn" },
+        { "hanzi": "渴", "pinyin": "kě" },
+        { "hanzi": "，", "pinyin": "" },
+        { "hanzi": "我", "pinyin": "wǒ" },
+        { "hanzi": "喝", "pinyin": "hē" },
+        { "hanzi": "矿泉水", "pinyin": "kuàngquánshuǐ", "isBlank": true },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "矿泉水", "pinyin": "kuàngquánshuǐ" },
+        { "hanzi": "米饭", "pinyin": "mǐfàn" },
+        { "hanzi": "面包", "pinyin": "miànbāo" },
+        { "hanzi": "包子", "pinyin": "bāozi" }
+      ],
+      "answerHanzi": "矿泉水",
+      "answerPinyin": "kuàngquánshuǐ",
+      "acceptedInputs": ["矿泉水", "kuàngquánshuǐ", "kuangquanshui"],
+      "translationVi": "Tôi rất khát, tôi uống nước khoáng.",
+      "noteVi": "Sau động từ 喝 (uống) phải là danh từ chỉ thức uống."
+    },
+    {
+      "id": "l3-s3",
+      "contextVi": "Bố uống trà, mẹ uống cà phê",
+      "segments": [
+        { "hanzi": "爸爸", "pinyin": "bàba" },
+        { "hanzi": "喝", "pinyin": "hē" },
+        { "hanzi": "茶", "pinyin": "chá" },
+        { "hanzi": "，", "pinyin": "" },
+        { "hanzi": "妈妈", "pinyin": "māma" },
+        { "hanzi": "喝", "pinyin": "hē", "isBlank": true },
+        { "hanzi": "咖啡", "pinyin": "kāfēi" },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "喝", "pinyin": "hē" },
+        { "hanzi": "吃", "pinyin": "chī" },
+        { "hanzi": "写", "pinyin": "xiě" },
+        { "hanzi": "听", "pinyin": "tīng" }
+      ],
+      "answerHanzi": "喝",
+      "answerPinyin": "hē",
+      "acceptedInputs": ["喝", "hē", "he"],
+      "translationVi": "Bố uống trà, mẹ uống cà phê.",
+      "noteVi": "咖啡 (cà phê) là đồ uống nên dùng động từ 喝 (hē)."
+    },
+    {
+      "id": "l3-s4",
+      "contextVi": "Hỏi anh trai mua đồ gì: Anh trai mua gì? — Anh ấy mua từ điển",
+      "segments": [
+        { "hanzi": "哥哥", "pinyin": "gēge" },
+        { "hanzi": "买", "pinyin": "mǎi" },
+        { "hanzi": "什么", "pinyin": "shénme", "isBlank": true },
+        { "hanzi": "？", "pinyin": "" },
+        { "hanzi": "——", "pinyin": "" },
+        { "hanzi": "他", "pinyin": "tā" },
+        { "hanzi": "买", "pinyin": "mǎi" },
+        { "hanzi": "词典", "pinyin": "cídiǎn" },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "什么", "pinyin": "shénme" },
+        { "hanzi": "吗", "pinyin": "ma" },
+        { "hanzi": "呢", "pinyin": "ne" },
+        { "hanzi": "都", "pinyin": "dōu" }
+      ],
+      "answerHanzi": "什么",
+      "answerPinyin": "shénme",
+      "acceptedInputs": ["什么", "shénme", "shenme"],
+      "translationVi": "Anh trai mua gì? — Anh ấy mua từ điển.",
+      "noteVi": "买什么？ (Mua cái gì?) đặt 什么 trực tiếp sau động từ 买."
+    },
+    {
+      "id": "l3-s5",
+      "contextVi": "Em gái mua bút, vở, cặp sách và cũng mua sách",
+      "segments": [
+        { "hanzi": "妹妹", "pinyin": "mèimei" },
+        { "hanzi": "买", "pinyin": "mǎi" },
+        { "hanzi": "笔", "pinyin": "bǐ" },
+        { "hanzi": "、", "pinyin": "" },
+        { "hanzi": "本子", "pinyin": "běnzi" },
+        { "hanzi": "、", "pinyin": "" },
+        { "hanzi": "书包", "pinyin": "shūbāo" },
+        { "hanzi": "，", "pinyin": "" },
+        { "hanzi": "也", "pinyin": "yě" },
+        { "hanzi": "买", "pinyin": "mǎi" },
+        { "hanzi": "书", "pinyin": "shū", "isBlank": true },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "书", "pinyin": "shū" },
+        { "hanzi": "茶", "pinyin": "chá" },
+        { "hanzi": "牛奶", "pinyin": "niúnǎi" },
+        { "hanzi": "啤酒", "pinyin": "píjiǔ" }
+      ],
+      "answerHanzi": "书",
+      "answerPinyin": "shū",
+      "acceptedInputs": ["书", "shū", "shu"],
+      "translationVi": "Em gái mua bút, vở, cặp sách, và cũng mua sách.",
+      "noteVi": "书 (shū) nghĩa là sách, cùng nhóm đồ dùng học tập với 笔、本子、书包."
+    },
+    {
+      "id": "l3-s6",
+      "contextVi": "Tôi đói, tôi ăn bánh bao, em trai ăn mì sợi",
+      "segments": [
+        { "hanzi": "我", "pinyin": "wǒ" },
+        { "hanzi": "饿", "pinyin": "è" },
+        { "hanzi": "，", "pinyin": "" },
+        { "hanzi": "我", "pinyin": "wǒ" },
+        { "hanzi": "吃", "pinyin": "chī" },
+        { "hanzi": "包子", "pinyin": "bāozi", "isBlank": true },
+        { "hanzi": "，", "pinyin": "" },
+        { "hanzi": "弟弟", "pinyin": "dìdi" },
+        { "hanzi": "吃", "pinyin": "chī" },
+        { "hanzi": "面条", "pinyin": "miàntiáo" },
+        { "hanzi": "。", "pinyin": "" }
+      ],
+      "options": [
+        { "hanzi": "包子", "pinyin": "bāozi" },
+        { "hanzi": "咖啡", "pinyin": "kāfēi" },
+        { "hanzi": "牛奶", "pinyin": "niúnǎi" },
+        { "hanzi": "本子", "pinyin": "běnzi" }
+      ],
+      "answerHanzi": "包子",
+      "answerPinyin": "bāozi",
+      "acceptedInputs": ["包子", "bāozi", "baozi"],
+      "translationVi": "Tôi đói, tôi ăn bánh bao, em trai ăn mì sợi.",
+      "noteVi": "包子 (bāozi) là bánh bao, đi cùng động từ 吃 (ăn)."
+    }
+  ],
+  "matchingSets": [
+    {
+      "id": "l3-m1",
+      "title": "Lượt 1: Món ăn & Đồ uống",
+      "pairs": [
+        { "id": "p1", "hanzi": "米饭", "pinyin": "mǐfàn", "meaningVi": "Cơm" },
+        { "id": "p2", "hanzi": "包子", "pinyin": "bāozi", "meaningVi": "Bánh bao" },
+        { "id": "p3", "hanzi": "面包", "pinyin": "miànbāo", "meaningVi": "Bánh mì" },
+        { "id": "p4", "hanzi": "茶", "pinyin": "chá", "meaningVi": "Trà" },
+        { "id": "p5", "hanzi": "咖啡", "pinyin": "kāfēi", "meaningVi": "Cà phê" }
+      ]
+    },
+    {
+      "id": "l3-m2",
+      "title": "Lượt 2: Đồ dùng học tập & Mua sắm",
+      "pairs": [
+        { "id": "p6", "hanzi": "词典", "pinyin": "cídiǎn", "meaningVi": "Từ điển" },
+        { "id": "p7", "hanzi": "本子", "pinyin": "běnzi", "meaningVi": "Quyển vở" },
+        { "id": "p8", "hanzi": "笔", "pinyin": "bǐ", "meaningVi": "Bút" },
+        { "id": "p9", "hanzi": "书包", "pinyin": "shūbāo", "meaningVi": "Cặp sách" },
+        { "id": "p10", "hanzi": "买", "pinyin": "mǎi", "meaningVi": "Mua" }
+      ]
+    }
+  ]
+}
